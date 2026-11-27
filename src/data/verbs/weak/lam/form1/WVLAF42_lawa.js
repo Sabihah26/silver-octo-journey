@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: ""
+  notes: "",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 3:153",
+      arabic: "إِذْ تُصْعِدُونَ وَلَا تَلْوُۥنَ عَلَىٰٓ أَحَدٍ وَٱلرَّسُولُ يَدْعُوكُمْ فِىٓ أُخْرَىٰكُمْ فَأَثَٰبَكُمْ …",
+      focusWord: "تَلْوُۥنَ",
+      lemma: "لَوَى",
+      use: "verb",
+      morphology: "Form I imperfect, second-person masculine plural",
+      translation: "When you were running uphill and not casting a glance on anyone while the Messenger was calling you [in] (from) behind you. So (He) repaid you …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=153"
+    }
+  ]
 };
