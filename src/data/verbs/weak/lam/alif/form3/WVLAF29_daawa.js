@@ -68,7 +68,7 @@ export default {
     present: "يُفَاعِلُ"
   },
 
-  verbType: "weak",
+  verbType: "defective",
 
   difficulty: {
     cefr: "A2",
