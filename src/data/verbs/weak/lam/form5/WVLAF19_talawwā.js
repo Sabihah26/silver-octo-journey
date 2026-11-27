@@ -1,5 +1,5 @@
 export default {
-  id: "WVLAF19_talawā",
+  id: "WVLAF19_talawwā",
   type: "verb",
 
   arabic: {
@@ -7,8 +7,8 @@ export default {
   },
 
   transliteration: {
-    past: "talawaa",
-    present: "yatalawwaa",
+    past: "talawwā",
+    present: "yatalawwā",
 
     "passive-past": "",
     "passive-present": "",
@@ -19,15 +19,15 @@ export default {
     "active-participle": "mutalawwin",
     "passive-participle": "",
 
-    subjunctive: "yatalawwaa",
+    subjunctive: "yatalawwā",
     jussive: "yatalawwa",
 
-    "negative-past": "mā talawaa",
-    "negative-present": "lā yatalawwaa",
-    "negative-future": "lan yatalawwaa",
+    "negative-past": "mā talawwā",
+    "negative-present": "lā yatalawwā",
+    "negative-future": "lan yatalawwā",
 
-    "future-sa": "sayatalawwaa",
-    "future-sawfa": "sawfa yatalawwaa"
+    "future-sa": "sayatalawwā",
+    "future-sawfa": "sawfa yatalawwā"
   },
 
   english: {
@@ -158,21 +158,21 @@ export default {
     simple: {
       ar: "تَلَوَّى الحَبْلُ عَلَى الغُصْنِ.",
       en: "The rope twisted around the branch.",
-      tr: "talawwaa al-ḥablu ʿalā al-ghuṣni",
+      tr: "talawwā al-ḥablu ʿalā al-ghuṣni",
       audio: ""
     },
 
     natural: {
       ar: "تَلَوَّى الرَّجُلُ مِنَ الأَلَمِ.",
       en: "The man writhed in pain.",
-      tr: "talawwaa ar-rajulu mina al-alami",
+      tr: "talawwā ar-rajulu mina al-alami",
       audio: ""
     },
 
     rich: {
       ar: "تَلَوَّى جِذْعُ الشَّجَرَةِ بِفِعْلِ الرِّيَاحِ القَوِيَّةِ.",
       en: "The tree trunk twisted in the strong winds.",
-      tr: "talawwaa jidhʿu ash-shajarati bi-fiʿli ar-riyāḥi al-qawiyyati",
+      tr: "talawwā jidhʿu ash-shajarati bi-fiʿli ar-riyāḥi al-qawiyyati",
       audio: ""
     }
   },
