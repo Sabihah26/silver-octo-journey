@@ -178,5 +178,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form X of و-ل-ي, with an initial weak wāw and a final weak yāʾ. It means to seize or take control of something and usually takes عَلَى. The Quranic Arabic Corpus search did not return this Form X verb, so no Quran example is attached."
+  notes: "Form X of و-ل-ي, with an initial weak wāw and a final weak yāʾ. It means to seize or take control of something and usually takes عَلَى. This Form X verb does not occur in the Qur'an, so the Quran example shows the related Form V verb تَوَلَّى from the same root.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 53:33",
+      arabic: "أَفَرَءَيْتَ ٱلَّذِى تَوَلَّىٰ",
+      focusWord: "تَوَلَّىٰ",
+      lemma: "اِسْتَوْلَى",
+      use: "related word",
+      morphology: "Form V perfect, third-person masculine singular, a related verb from the same root و-ل-ي",
+      translation: "Did you see the one who turned away",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=53&verse=33"
+    }
+  ]
 };

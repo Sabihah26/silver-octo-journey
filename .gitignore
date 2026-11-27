@@ -36,3 +36,6 @@ Thumbs.db
 *.tmp
 *.swp
 *.swo
+
+# Quran source data (downloaded locally, see scripts/quran/README.md)
+scripts/quran/data/

@@ -1,0 +1,23 @@
+# Quran example scripts
+
+These fill in `quranExamples` on verb files in `src/data/verbs/`.
+
+| Command | What it does |
+| --- | --- |
+| `npm run quran:examples` | Finds a verse for every verb that has no Quran example yet (same root and verb form, or a related word from the root) and adds it. |
+| `npm run quran:translations` | Adds the Quranic Arabic Corpus word-by-word English to any example whose `translation` is empty. Downloads one Corpus page per verse (cached in `data/wbw/`). |
+| `npm run quran:check` | Checks every example: Arabic copied word for word, focus word present, translation filled in. |
+| `npm run quran:update` | Runs all three in order. |
+
+Run them from the project folder. Review the changes in git before committing.
+
+## One-time setup: data files
+
+Put these in `scripts/quran/data/` (that folder is not committed):
+
+1. **`quranic-corpus-morphology-0.4.txt`**: from https://corpus.quran.com/download/ (enter an email address, unzip).
+2. **`quran-uthmani.txt`**: from https://tanzil.net/download/ choose *Uthmani* text, format *Text (with aya numbers)*. The lines look like `1|1|بِسْمِ ...`.
+
+## Licence
+
+Both sources allow use in websites and apps as long as the text is copied verbatim and credited with a link. The examples page credits the Quranic Arabic Corpus and links to its usage terms. Never edit the Arabic of a Quran example by hand; `npm run quran:check` catches changes.

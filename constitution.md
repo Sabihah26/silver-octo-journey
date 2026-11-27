@@ -44,10 +44,14 @@ npm start
 ```powershell
 npm run build
 ```
+```powershell
+npm run quran:update
+```
+After adding verbs, `npm run quran:update` adds a Quran example (verse, word-by-word English from the Quranic Arabic Corpus) to any verb missing one and checks every quote is copied word for word. It needs two data files in `scripts/quran/data/` (not committed); see [scripts/quran/README.md](scripts/quran/README.md). Never hand-edit the Arabic of a Quran example.
 
 ### Environment
 - `.env.local` (git-ignored) must define `REACT_APP_SUPABASE_ANON_KEY` (and optionally `REACT_APP_SUPABASE_URL`). See `.env.example`.
-- `src/supabase.js` **throws at import time** if the anon key is missing, so the whole app goes blank without it.
+- If the anon key is missing, `src/supabase.js` exports `isSupabaseConfigured = false`. The dictionary still works, but sign-in, Premium and reports are off and a yellow banner shows. The hosting service needs the same `REACT_APP_SUPABASE_ANON_KEY` variable, and the site must be redeployed after setting it (CRA bakes it in at build time).
 - Edge Function secrets live in Supabase, never in the repo: `STRIPE_SECRET_KEY`, `STRIPE_PRICE_ID`, `STRIPE_WEBHOOK_SECRET`, `SUPABASE_SERVICE_ROLE_KEY`, `ALLOWED_ORIGINS`, `RESEND_API_KEY`.
 
 ---
