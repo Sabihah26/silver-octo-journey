@@ -106,7 +106,7 @@ Stray items: `check-ids.js/` is an **empty directory**. `src/pages/src/pages/` i
 `src/data/verbs.js` uses webpack `require.context("./verbs", true, /\.js$/)` to import **every** `.js` file under `src/data/verbs/**`. It keeps each `default` export whose `type === "verb"`.
 
 - **Adding a verb = dropping a new file in the right folder.** No registry to update.
-- Any `.js` file under that tree is imported, so don't put helpers there. **Empty files** are imported harmlessly but are clutter (currently `weak/lam/form5/TKHL_takhallaa.js` and `TWLY_tawallaa.js` are 0 bytes).
+- Any `.js` file under that tree is imported, so don't put helpers there. **Empty files** are imported harmlessly but are clutter (currently `weak/lam/form5/TKHL_takhallaa.js` is 0 bytes).
 - ~131 real verbs as of this survey.
 
 Folder layout:
@@ -286,7 +286,7 @@ Rules:
 3. Stale ID list: `verbTopics.js` uses numeric IDs. (`freeVerbs.js`/`premium.js` were removed and replaced by `freeWords.js`.)
 4. `schema.js` doesn't match the real data.
 5. Inconsistent field names across nouns, adjectives and adverbs.
-6. Two empty verb files in `weak/lam/form5/`. The `Form Iq (quadriliteral)` form is unsupported by `conjugate()`.
+6. One empty verb file (`weak/lam/form5/TKHL_takhallaa.js`). The `Form Iq (quadriliteral)` form is unsupported by `conjugate()`.
 7. `VerbPage` calls `conjugate()` without using the result, and many tense pages ignore `overrides`.
 8. `/admin` and `/dev/*` are now admin-only in the app, but this is client-side; any data they read needs its own RLS. `ga4.js` returns placeholders.
 14. ~~`/flashcards` crashed ("Objects are not valid as a React child")~~ Fixed 2026-11-25: verb cards now use `arabic.past` / `english.simple`, and `?start=<id>` matches string IDs.
