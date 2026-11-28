@@ -112,14 +112,16 @@ Stray items: `check-ids.js/` is an **empty directory**. `src/pages/src/pages/` i
 Folder layout:
 ```
 src/data/verbs/
-├── form1 … form10/                 ← sound verbs by derived form
+├── form1 … form10/                 ← sound verbs by derived form (no sound/ or strong/ folders)
 └── weak/
-    ├── fa/form1, fa/form4          ← assimilated (first-radical weak, و/ي)
-    ├── ain/form1, ain/form4        ← hollow (middle-radical weak)
-    ├── lam/form1, /form4, /form5, /form8   ← defective (final-radical weak)
-    ├── hamza/form1,2,3,4,5,6,8,10  ← hamzated
-    └── doubled/                    ← geminate verbs
+    ├── fa/formN                    ← assimilated (first-radical weak, و/ي)
+    ├── ain/formN                   ← hollow (middle-radical weak)
+    ├── lam/formN                   ← defective (final-radical weak), including lafīf (أَوْحَى, تَوَلَّى, كَوَى)
+    ├── lam/alif/form3              ← Form III defective verbs (دَاوَى, سَاوَى), the user's choice
+    ├── hamza/formN                 ← any root containing a hamza, even if it is also weak (جَاءَ, أَتَى, أَوَى)
+    └── doubled/                    ← geminate verbs, all forms
 ```
+The folder follows the root and `verbType`: a hamza in the root wins, then doubled, hollow, defective, assimilated, sound. The `formN` subfolder must match the `form` field. Quadriliterals (Form Iq: وَسْوَسَ, وَلْوَلَ, أَوْرَبَ) have no settled place yet.
 
 File naming and ID conventions (the **ID must match the filename stem's identity** and be globally unique):
 - Sound verbs: `V<n>-<ROOT>_<translit>.js` → `id: "V1_akala"` (older files vary, e.g. `V16-adraka.js`)

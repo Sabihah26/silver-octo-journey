@@ -59,7 +59,7 @@ export default {
   root: "ه-ب-ب",
   rootFamily: "هَبَّ، هُبُوب",
 
-  form: "Form I (doubled/geminate)",
+  form: "Form I",
   wazan: "فَعَلَ (geminated: فَعَّ)",
 
   formFamily: {
