@@ -1,5 +1,5 @@
 export default {
-  id: "WVF24_awṣala",
+  id: "WVF27_awṣala",
   type: "verb",
 
   arabic: {
