@@ -121,7 +121,7 @@ src/data/verbs/
     ├── hamza/formN                 ← any root containing a hamza, even if it is also weak (جَاءَ, أَتَى, أَوَى)
     └── doubled/                    ← geminate verbs, all forms
 ```
-The folder follows the root and `verbType`: a hamza in the root wins, then doubled, hollow, defective, assimilated, sound. The `formN` subfolder must match the `form` field. Quadriliterals (Form Iq: وَسْوَسَ, وَلْوَلَ, أَوْرَبَ) have no settled place yet.
+The folder follows the root and `verbType`: a hamza in the root wins, then doubled, hollow, defective, assimilated, sound. The `formN` subfolder must match the `form` field. Quadriliterals (Form Iq: وَسْوَسَ, وَلْوَلَ, أَوْرَبَ) have no settled place yet. V126 أُفّ is an interjection (اسم فعل), not a verb: it sits in `weak/hamza/` with `form: "Interjection (اسم فعل)"`, so `conjugate()` returns empty tables for it on purpose.
 
 File naming and ID conventions (the **ID must match the filename stem's identity** and be globally unique):
 - Sound verbs: `V<n>-<ROOT>_<translit>.js` → `id: "V1_akala"` (older files vary, e.g. `V16-adraka.js`)

@@ -68,7 +68,7 @@ export default {
     present: "يَفْتَعِلُ"
   },
 
-  verbType: "defective (final-weak)",
+  verbType: "defective",
 
   difficulty: {
     cefr: "A1",
@@ -173,5 +173,19 @@ export default {
   },
 
   audio: "",
-  notes: ""
+  notes: "",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 2:16",
+      arabic: "أُو۟لَٰٓئِكَ ٱلَّذِينَ ٱشْتَرَوُا۟ ٱلضَّلَٰلَةَ بِٱلْهُدَىٰ فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ",
+      focusWord: "ٱشْتَرَوُا۟",
+      lemma: "اِشْتَرَى",
+      use: "verb",
+      morphology: "Form VIII perfect, third-person masculine plural",
+      translation: "Those (are) the ones who bought [the] astraying for [the] guidance. So not profited their commerce and not were they guided-ones.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=2&verse=16"
+    }
+  ]
 };
