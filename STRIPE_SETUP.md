@@ -17,7 +17,7 @@ How Premium works end to end, and what is still needed to switch it on. Status a
 | Stripe webhook endpoint | ✅ `we_1UeZvzCzGEol4uq8FmYsmt1V` (live, API version `2026-07-29.dahlia`; the code re-fetches subscriptions with the SDK's pinned version, so this is fine) |
 | DB migrations (`profiles`, RLS, trigger, grant) | ✅ applied to remote |
 | Edge Functions deployed | ✅ `create-checkout-session`, `create-customer-portal`, `stripe-webhook` deployed 2026-11-22 |
-| Edge Function secrets | ✅ `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_ID`, `ALLOWED_ORIGINS` (currently only `http://localhost:3000`; add the production domain when there is one) |
+| Edge Function secrets | ✅ `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_ID`, `ALLOWED_ORIGINS` (`http://localhost:3000`, `http://localhost:3001`, `https://www.arabicdictionary.online`, `https://arabicdictionary.online`, set 2026-11-29) |
 | Front end (`BillingPage`, `AuthPage`, `PremiumModal`, `PremiumContext`) | ✅ wired, build passes |
 | Auth: email + password sign-up/sign-in, email-link login, forgot/reset password | ✅ in `/auth`; email confirmation is required (`mailer_autoconfirm: false`) |
 
