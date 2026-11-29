@@ -183,7 +183,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of the lafīf root و-ل-ي (تَوَلَّى – يَتَوَلَّى). In modern Arabic, to take charge of or assume (a post, power) with a direct object; in classical and Quranic Arabic, often to turn away (عَنْ). Related: وَلِيّ “guardian”, وِلَايَة “state; mandate”. Note: تَوَلَّى also has an older entry, WVLAF21_tawallā.",
+  notes: "Form V of the lafīf root و-ل-ي (تَوَلَّى – يَتَوَلَّى). In modern Arabic, to take charge of or assume (a post, power) with a direct object; in classical and Quranic Arabic, often to turn away (عَنْ). Related: وَلِيّ “guardian”, وِلَايَة “state; mandate”.",
 
   quranExamples: [
     {

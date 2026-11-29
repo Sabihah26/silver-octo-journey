@@ -74,7 +74,7 @@ export default {
     cefr: "A1",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "One of the most common verbs: رَأَيْتُ صَدِيقِي فِي السُّوقِ “I saw my friend at the market”, هَلْ رَأَيْتَ مِفْتَاحِي؟ “have you seen my key?”. It also means “to think”: أَرَى أَنَّ الفِكْرَةَ جَيِّدَةٌ “I think the idea is good”, مَا رَأْيُكَ؟ “what do you think?”. In everyday speech شَافَ is used in many dialects.",
+    usage: "One of the most common verbs: رَأَيْتُ صَدِيقِي فِي السُّوقِ “I saw my friend at the market”, هَلْ رَأَيْتَ مِفْتَاحِي؟ “have you seen my key?”. It also means “to think”: أَرَى أَنَّ الفِكْرَةَ جَيِّدَةٌ “I think the idea is good”, مَا رَأْيُكَ؟ “what do you think?”. Synonyms: شَاهَدَ “to watch, see”, أَبْصَرَ “to see, perceive”.",
     learnerNotes: "Very irregular: hamza in the middle and a weak final letter. The present drops the hamza completely: يَرَى, أَرَى, تَرَى (not يَرْأَى). The jussive is لَمْ يَرَ and the imperative is just رَ (usually written رَهْ). In the past the hamza stays: رَأَيْتُ “I saw”. Note the masdars: رُؤْيَة “seeing, vision”, رُؤْيَا “a dream”, and رَأْي “opinion” (plural آرَاء). Form IV أَرَى (يُرِي) means “to show”, and مِرْآة means “mirror”.",
     corpusRank: 80
   },

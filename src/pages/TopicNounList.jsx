@@ -3,6 +3,7 @@ import React from "react";
 import { Link, useParams } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import WordLink from "../components/WordLink";
+import { wordColour } from "../styles/wordTypeColours";
 import FreeTierBanner from "../components/FreeTierBanner";
 
 export default function TopicNounList() {
@@ -72,7 +73,7 @@ export default function TopicNounList() {
             <div style={{ fontSize: "20px", fontWeight: "bold" }}>
               {noun.english}
             </div>
-            <div style={{ fontSize: "18px", opacity: 0.8 }}>
+            <div style={{ fontSize: "18px", opacity: 0.9, color: wordColour("noun", undefined, { onDark: true }) }}>
               {noun.arabic}
             </div>
           </WordLink>

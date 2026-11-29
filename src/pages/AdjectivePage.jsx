@@ -2,6 +2,9 @@
 import React from "react";
 import { useParams, Link } from "react-router-dom";
 import adjectives from "../data/adjectives";
+import QuranExampleCards from "../components/QuranExampleCards";
+import HighlightedText, { wordBases } from "../components/HighlightedText";
+import { wordColour } from "../styles/wordTypeColours";
 
 export default function AdjectivePage() {
   const { id } = useParams();
@@ -22,6 +25,26 @@ export default function AdjectivePage() {
     );
   }
 
+  const forms = adjective.forms || {};
+  const bases = wordBases([adjective.ar, forms.feminine, forms.masculinePlural, forms.femininePlural]);
+  const formRows = [
+    ["Feminine", forms.feminine],
+    ["Plural (masculine / human)", forms.masculinePlural],
+    ["Plural (feminine)", forms.femininePlural],
+    ["Comparative", forms.comparative],
+    ["Opposite", adjective.opposite],
+    ["Root", adjective.root],
+    ["Pattern", adjective.pattern],
+  ].filter(([, value]) => value);
+
+  // New files use an examples array; older entries used example_ar / example_en.
+  const examples =
+    adjective.examples && adjective.examples.length
+      ? adjective.examples
+      : adjective.example_ar || adjective.example_en
+      ? [{ ar: adjective.example_ar, en: adjective.example_en }]
+      : [];
+
   return (
     <div style={styles.page}>
       {/* Back to list */}
@@ -32,7 +55,7 @@ export default function AdjectivePage() {
       <div style={styles.card}>
         {/* Arabic + Audio */}
         <div style={{ textAlign: "center" }}>
-          <div style={styles.arabic}>{adjective.ar}</div>
+          <div style={{ ...styles.arabic, color: wordColour("adjective", styles.arabic.color) }}>{adjective.ar}</div>
 
           {/* SPEECH SYNTHESIS BUTTON */}
           <button
@@ -59,22 +82,49 @@ export default function AdjectivePage() {
           <div style={styles.categoryBadge}>{adjective.category}</div>
         )}
 
-        {/* Example Section */}
-        {(adjective.example_ar || adjective.example_en) && (
+        {/* Forms */}
+        {formRows.length > 0 && (
           <div style={styles.section}>
+            <h3 style={styles.sectionTitle}>Forms</h3>
+            <table style={styles.formsTable}>
+              <tbody>
+                {formRows.map(([label, value]) => (
+                  <tr key={label}>
+                    <td style={styles.formLabel}>{label}</td>
+                    <td
+                      style={{
+                        ...styles.formValue,
+                        // the forms are adjectives too; root and pattern stay plain
+                        color: ["Root", "Pattern"].includes(label) ? undefined : wordColour("adjective"),
+                      }}
+                    >
+                      {value}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+
+        {/* Example Section */}
+        {examples.map((ex, i) => (
+          <div key={i} style={styles.section}>
             <h3 style={styles.sectionTitle}>Example</h3>
 
-            {adjective.example_ar && (
-              <div style={styles.exampleAr}>{adjective.example_ar}</div>
+            {ex.ar && (
+              <div style={styles.exampleAr}>
+                <HighlightedText text={ex.ar} bases={bases} type="adjective" />
+              </div>
             )}
 
-            {adjective.example_en && (
-              <div style={styles.exampleEn}>{adjective.example_en}</div>
-            )}
+            {ex.tr && <div style={styles.exampleTr}>{ex.tr}</div>}
+
+            {ex.en && <div style={styles.exampleEn}>{ex.en}</div>}
 
             {/* SPEECH SYNTHESIS FOR EXAMPLE */}
             <button
-              onClick={() => speak(adjective.example_ar)}
+              onClick={() => speak(ex.ar)}
               style={{
                 marginTop: 10,
                 border: "none",
@@ -92,13 +142,21 @@ export default function AdjectivePage() {
               🔊
             </button>
           </div>
-        )}
+        ))}
 
         {/* Notes */}
         {adjective.notes && adjective.notes.trim() !== "" && (
           <div style={styles.section}>
             <h3 style={styles.sectionTitle}>Notes</h3>
             <div style={styles.notes}>{adjective.notes}</div>
+          </div>
+        )}
+
+        {/* Quran */}
+        {adjective.quranExamples?.length > 0 && (
+          <div style={styles.section}>
+            <h3 style={styles.sectionTitle}>In the Quran</h3>
+            <QuranExampleCards examples={adjective.quranExamples} compact />
           </div>
         )}
       </div>
@@ -198,6 +256,34 @@ const styles = {
     fontSize: "30px",
     fontWeight: "bold",
     marginBottom: "6px",
+  },
+
+  exampleTr: {
+    fontSize: "17px",
+    fontStyle: "italic",
+    opacity: 0.7,
+    marginBottom: "4px",
+  },
+
+  formsTable: {
+    width: "100%",
+    borderCollapse: "collapse",
+  },
+
+  formLabel: {
+    padding: "8px 6px",
+    fontSize: "16px",
+    opacity: 0.75,
+    borderBottom: "1px solid #e5e7eb",
+  },
+
+  formValue: {
+    padding: "8px 6px",
+    fontSize: "24px",
+    fontWeight: "bold",
+    textAlign: "right",
+    direction: "rtl",
+    borderBottom: "1px solid #e5e7eb",
   },
 
   exampleEn: {

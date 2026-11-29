@@ -1,5 +1,6 @@
 // src/pages/HomePage.jsx
 import React, { useState, useEffect, useMemo } from "react";
+import BookIcon from "../components/BookIcon";
 import { Link, useNavigate } from "react-router-dom";
 import { loadStudyProgress } from "../utils/studyStorage";
 import logo from "../assets/logo.png";
@@ -336,7 +337,7 @@ export default function HomePage() {
                 fontWeight: "bold",
               }}
             >
-              📘
+              <BookIcon type="verb" size={44} onDark />
             </div>
             <h3 style={{ fontSize: 30, color: "#111827", marginBottom: 12 }}>
               Verbs
@@ -376,7 +377,7 @@ export default function HomePage() {
                 fontWeight: "bold",
               }}
             >
-              📗
+              <BookIcon type="noun" size={44} onDark />
             </div>
             <h3 style={{ fontSize: 30, color: "#111827", marginBottom: 12 }}>
               Nouns
@@ -416,7 +417,7 @@ export default function HomePage() {
                 fontWeight: "bold",
               }}
             >
-              🎨
+              <BookIcon type="adjective" size={44} onDark />
             </div>
             <h3 style={{ fontSize: 30, color: "#111827", marginBottom: 12 }}>
               Adjectives
@@ -456,7 +457,7 @@ export default function HomePage() {
                 fontWeight: "bold",
               }}
             >
-              📙
+              <BookIcon type="adverb" size={44} onDark />
             </div>
             <h3 style={{ fontSize: 30, color: "#111827", marginBottom: 12 }}>
               Adverbs

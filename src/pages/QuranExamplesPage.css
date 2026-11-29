@@ -78,6 +78,36 @@
   font-size: 14px;
 }
 
+/* Inside a word's own page (noun, adjective, adverb): one column, smaller text */
+.quran-examples-compact .quran-example-card {
+  color: #111827;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding: 18px;
+  background: #f8fafc;
+  box-shadow: none;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.quran-examples-compact .quran-example-details h2 {
+  display: none;
+}
+
+.quran-examples-compact .quran-example-details p {
+  margin: 2px 0;
+  font-size: 15px;
+}
+
+.quran-examples-compact .quran-arabic {
+  font-size: 28px;
+  text-align: right;
+}
+
+.quran-examples-compact a {
+  color: #1061e4;
+}
+
 .quran-examples-page a {
   color: #1061e4;
 }

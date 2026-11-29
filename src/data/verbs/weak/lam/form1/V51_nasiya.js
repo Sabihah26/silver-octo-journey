@@ -178,7 +178,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, final-weak, pattern فَعِلَ – يَفْعَلُ (نَسِيَ – يَنْسَى). It means to forget, or to leave something behind by mistake. لَا تَنْسَ “don't forget”. Opposite: تَذَكَّرَ “to remember”. Note: نَسِيَ also has an older entry, WVL6_nasiya.",
+  notes: "Form I, final-weak, pattern فَعِلَ – يَفْعَلُ (نَسِيَ – يَنْسَى). It means to forget, or to leave something behind by mistake. لَا تَنْسَ “don't forget”. Opposite: تَذَكَّرَ “to remember”.",
 
   quranExamples: [
     {

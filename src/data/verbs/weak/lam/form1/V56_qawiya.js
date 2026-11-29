@@ -179,7 +179,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, lafīf maqrūn (ق-و-ي), pattern فَعِلَ – يَفْعَلُ (قَوِيَ – يَقْوَى). It means to be or grow strong, and with عَلَى to be able to bear. Intransitive. قُوَّة “strength” and قَوِيّ “strong” are the everyday words. Note: قَوِيَ also has an older entry, WVLAF40_qawiya.",
+  notes: "Form I, lafīf maqrūn (ق-و-ي), pattern فَعِلَ – يَفْعَلُ (قَوِيَ – يَقْوَى). It means to be or grow strong, and with عَلَى to be able to bear. Intransitive. قُوَّة “strength” and قَوِيّ “strong” are the everyday words.",
 
   quranExamples: [
     {

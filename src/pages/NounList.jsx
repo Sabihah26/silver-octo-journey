@@ -1,5 +1,6 @@
 // src/pages/NounList.jsx
 import React, { useState, useMemo } from "react";
+import { wordColour } from "../styles/wordTypeColours";
 import { Link, useParams } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import WordLink from "../components/WordLink";
@@ -56,7 +57,7 @@ export default function NounList() {
             style={styles.card}
           >
             <div style={styles.id}>{n.id}</div>
-            <div style={styles.arabic}>{n.arabic}</div>
+            <div style={{ ...styles.arabic, color: wordColour("noun", styles.arabic.color) }}>{n.arabic}</div>
             <div style={styles.english}>{n.english}</div>
           </WordLink>
         ))}

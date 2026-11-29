@@ -141,6 +141,7 @@ export default function SearchPage() {
         item.arabic?.past ||
         item.past ||
         item.arabic || // ⭐ NEW — supports adverbs
+        item.ar || // adjectives
         "";
 
       /* ⭐ SAFE English extraction (AMENDED FOR ADVERBS) */
@@ -148,6 +149,7 @@ export default function SearchPage() {
         item.english?.simple ||
         item.english?.detailed ||
         item.english || // ⭐ NEW — supports adverbs
+        item.en || // adjectives
         "";
 
       /* ⭐ SAFE transliteration extraction */

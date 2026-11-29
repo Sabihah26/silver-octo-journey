@@ -157,12 +157,38 @@ export default {
 - `verbType` values in use: sound, hollow, defective, assimilated, hamzated, doubled, plus a few non-standard ones (`weak-initial`, `weak-medial`, `reduplicated-quadriliteral`). Prefer the six standard values.
 - `overrides` is how the data corrects the engine. **Always pass `verb.overrides` to `conjugate()`.**
 
-### 4.2 Nouns, adjectives, adverbs: single array files
-| File | Count | ID | Field names |
-|---|---|---|---|
-| `data/nouns.js` | ~124 | `"N1"`… | `arabic, transliteration, english, root, gender, singular, dual, plural, category, topics[], notes, examples.{beginner,medium,advanced}[]{ar,en,tr}` |
-| `data/adjectives.js` | ~19 | `"A1"`… | ⚠️ `ar, en, tr`, `key`, `category`, `example_ar/en` |
-| `data/Adverbs.js` (capital A) | ~20 | `"D1"`… | `key, arabic, transliteration, english, category, example_ar/en`, optional `premium: true` |
+### 4.2 Adjectives: one file per adjective, auto-loaded
+- Files live in `src/data/adjectives/<category>/A<n>_<translit>.js` (e.g. `size/A1_kabīr.js`). `data/adjectives.js` gathers them with `require.context` (like `verbs.js`), keeps entries with `type: "adjective"`, and sorts them by ID. There's no registry: add a file and it appears.
+- The `id` stays the short `"A1"` form (used in URLs and `freeWords.js`). Only the filename carries the transliteration. The folder must match the `category` field: size, appearance, quality, emotion, colour, personality, age-condition, speed-time, distance, state-status, temperature-weather, shape-texture, number-order (one, first, second, last…), or origin (nationality and language adjectives such as آرَامِيّ). Also operation-power (آلِيّ “automatic”). Use the tile ids from `AdjectiveCategoryPage.jsx` (taste-flavor is still empty). Measurements (heavy, wide, deep, high…) go under size. Prices (غَالٍ, رَخِيص) go under quality. A new category needs a tile there, plus an icon and label in `AdjectiveList.jsx`.
+- Object shape: `id, type: "adjective", key, ar` (fully vowelled)`, tr` (scholarly, with ʾ/ʿ)`, en, category, root, pattern, forms.{feminine, masculinePlural, femininePlural, comparative}, opposite, examples[]{ar, tr, en}, notes`. Leave a form `""` when it isn't used (e.g. no human plural for وَاسِع); colours use أَشَدُّ … for the comparative.
+- `AdjectivePage.jsx` shows the forms table and every example. It still falls back to the old `example_ar/en` fields.
+
+### 4.2a Adverbs: one file per adverb, auto-loaded
+- Files live in `src/data/adverbs/<category>/D<n>_<translit>.js` (spaces in the transliteration become `_`, e.g. `frequency/D17_fī_al-ghālibi.js`). `data/Adverbs.js` (capital A, still the import path everywhere) gathers them with `require.context`, keeps entries with `type: "adverb"`, and sorts them by ID.
+- The `id` stays `"D1"`… (used in URLs and `freeWords.js`). The folder must match `category`: time, place, manner, frequency, degree (تَقْرِيبًا, تَمَامًا), or linking (connectors such as كَذٰلِكَ, أَوَّلًا, مَعَ ذٰلِكَ, لِذٰلِكَ). Each has a filter button on `AdverbList`. Question words (أَيْنَ, مَتَى, كَيْفَ, لِمَاذَا) go under place/time/manner.
+- Object shape: `id, type: "adverb", key, arabic` (fully vowelled)`, transliteration` (scholarly)`, english, category, root` (`""` for particles like هُنَا, مَعًا)`, examples[]{ar, tr, en}, notes`. Adverbs keep the `arabic/english/transliteration` names because the adverb pages, search and flashcards read them.
+- `AdverbPage.jsx` shows the root and every example. It still falls back to the old `example_ar/en` fields.
+
+### 4.2b Nouns: one file per noun, auto-loaded
+- Files live in `src/data/nouns/<category>/N<n>_<translit>.js` (e.g. `school/N1_kitaab.js`; spaces and `/` become `_`, apostrophes are dropped). `data/nouns.js` gathers them with `require.context`, keeps entries with `type: "noun"`, and sorts them by ID. It's still the import path for every page.
+- The `id` stays `"N1"`… (used in URLs and `freeWords.js`). The folder must match `category` (household, people, food, nature, school, places, abstract, tools, work).
+- Object shape: `id, type: "noun", arabic, transliteration, english, root, gender, singular, dual, plural, singularTr, dualTr, pluralTr, pluralType, pluralPattern, definite, definiteTr, category, topics[], notes, examples.{beginner,medium,advanced}[]{ar,en,tr}`, optional `quranExamples`.
+  - `pluralType` is `broken | sound feminine | sound masculine | collective` (or `""` when there's no plural). For `broken`, `pluralPattern` is the فعل pattern (`أَفْعَال`, `مَفَاعِل`…), or `"irregular"` (مَرَايَا). `collective` means `singular` is "one item" (تُفَّاحَة) and `plural` is the collective (تُفَّاح).
+  - `definite` / `definiteTr` give the word with ال (`الشَّمْس` / `ash-shams`). They're only set for one-word nouns; phrases explain this in `notes`.
+  - `root`: fill it in for every noun that has an Arabic root (loan words like طَمَاطِم, دُولَاب may stay `""`). The noun page uses it for "From the same root".
+  - `dual`: leave it `""` only for mass/abstract nouns (مَاء, حَلِيب, صَبْر). The page then says "No dual in normal use".
+  - `notes`: a real learner note (pattern, gender quirks, common phrases, Quran sense), not a definition.
+  - Every example must contain the noun in some form; the page highlights it.
+- `NounPage.jsx` sections, top to bottom: header (word, transliteration, English, root, gender badge, “with the” line plus a sun-letter hint, clickable category/topic chips) → Number Forms (with transliterations and plural type) → Notes → Examples (level tabs, noun highlighted, two columns that stack on phones) → In the Quran → From the same root (verbs, nouns, adjectives, adverbs sharing the root, via `WordLink`) → previous / next in the category → ID + “Report an error” (small, at the bottom).
+- The route `/nouns/category/:category/topic/:topic` now shows `NounList` filtered by topic (it used to show the topic picker, whose buttons linked back to themselves). The picker `NounTopicPage` is at `/nouns/category/:category/topics`.
+- Transliterations (headword and every example `tr`) were regenerated on 2026-11-29 from the vowelled Arabic, in the scholarly style: `kitāb`, `mirʾāh`, `mudīr al-madrasa`, `huwa yaqraʾu kitāban jadīdan`. They follow the Arabic exactly, case endings included. When adding a noun, write the Arabic fully vowelled and keep `tr` consistent with it.
+
+### 4.2c Quran examples on nouns, adjectives and adverbs
+- Same `quranExamples` shape as verbs, filled by `npm run quran:word-examples` (`scripts/quran/add-word-examples.cjs`). It only adds an example when the word itself occurs (same Corpus lemma, same vowels), never a mere root relative. 44 words have one (25 nouns, 10 adjectives, 9 adverbs). Most food, household, job and modern words don't occur in the Quran.
+- `morphology` notes say when the Quranic sense differs from the modern one (ٱلسَّيَّارَة “the caravan”, ٱلطَّالِب “the seeker”), or when only the base word occurs (دَائِم for دَائِمًا).
+- `quranExamples: []` means "checked, nothing suitable" (N35 شَوْكَة, D9 مَعًا, D13 قَبْلًا): the script skips those files.
+- `components/QuranExampleCards.jsx` renders the cards with the required Corpus credit. It's used by `QuranExamplesPage` (verbs) and, with `compact`, inline on `NounPage`, `AdjectivePage` and `AdverbPage` under "In the Quran".
+- `quran:translations` and `quran:check` now scan all four word folders.
 
 Noun categories: household, people, food, nature, school, places, abstract, tools, work.
 ⚠️ Field naming is **inconsistent across types** (adjectives use `ar/en/tr`, while the others use `arabic/english/transliteration`). Pages written for one shape break on another, so check before reusing.
@@ -266,6 +292,9 @@ Rules:
 - Function components and hooks only. Files are `.jsx` for pages/components, with a few `.js`.
 - Comments use a "⭐ NEW / ← ADDED / ❌ REMOVED" annotation style (from earlier AI-assisted edits). It's fine to keep, but don't let it pile up.
 - Arabic text is always **fully vowelled** (with ḥarakāt) in data. Roots use hyphens `ف-ع-ل`. Transliteration uses scholarly diacritics in newer files (ā ī ū ḥ ṣ ḍ ṭ ẓ ʿ ʾ) and ASCII-ish forms in older ones (`kitaab`, `daa'iman`).
+- **Word-type colours (trial, 2026-11-29):** UK Shape Coding colours: verbs blue, nouns red, adjectives green, adverbs brown. They're defined once in `src/styles/wordTypeColours.js`; `wordColour(type, fallback, { onDark })` gives the text colour and `wordTint(type)` the soft highlight background. Used for headwords on the four detail pages (the verb page's headword button), noun number forms and the “with the” form, adjective forms, list cards (`VerbList`, `NounList`, `TopicNounList`, `AdjectiveList`, `AdjectiveCategoryList`, `AdverbList`), `SearchCard`, and “From the same root”. `components/HighlightedText.jsx` highlights the entry word inside example sentences in its colour. Only the Arabic word is coloured; transliteration and English stay neutral. **To revert, set `WORD_COLOURS_ON = false`**: every call then falls back to the old colours. The section icons are drawn books (`components/BookIcon.jsx`, `<BookIcon type="noun" onDark />`) in the same colours, used in `Navbar`, `TopNav`, the home page tiles and `SearchCard` in place of the 📘📗🎨📙 emoji. Don't go back to emoji books for word types: there's no brown one, and they look different on each device.
+- **No exact duplicates (from 2026-11-29).** If a new word already exists with the same vowelled Arabic, the same type/form and the same meaning, don't create it: say which ID it is, and give the next new word that number so IDs stay gapless. Similar words (غَالِبًا vs فِي الغَالِبِ) are fine, with a note linking them. This replaces the earlier "create duplicates anyway" practice for verbs. The 17 older exact verb duplicates were deleted on 2026-11-29, keeping the newer V entries (and WVA19 أَتَى over WVL49). The free list swapped WVL10_ishtara for V36 (still “to buy”). No duplicate groups remain (same Arabic + same form). Adverbs use the D prefix even when the owner types "A".
+- **Modern Standard Arabic only.** The dictionary teaches MSA (plus Quranic Arabic in the Quran examples). Don't add dialect words, dialect senses, or "in some countries / in the Levant / in speech people say X" notes. When a learner needs an alternative, give an MSA synonym (e.g. زُجَاجَة for قِنِّينَة). The 2026-11-29 cleanup removed dialect mentions from nouns and verbs. The one deliberate exception is WVA11 شَافَ (يِشُوف), which the owner chose to keep. It's clearly labelled as colloquial and points to the MSA رَأَى / شَاهَدَ, so leave it as it is.
 - Pages look items up with `items.find(x => String(x.id) === String(id))`, so IDs are strings.
 - Styling is mostly inline style objects plus some Tailwind and CSS files. The dark navy background is global and forced.
 - **Screen sizes:** the app must work on phones (≤600px), iPads/tablets (≤1024px), laptops and desktops. `src/styles/responsive.css` (imported in `index.js`) adapts inline-styled pages by matching their inline style text (e.g. `[style*="grid-template-columns: repeat(5"]`), so fixed grids collapse to 3 columns on tablets and 2 or 1 on phones, and flex button rows wrap. The navbar becomes a swipeable row below 1240px (`Navbar.css`). For new grids prefer `repeat(auto-fit, minmax(180px, 1fr))`, and check new pages at 375px and 768px wide.
@@ -290,6 +319,7 @@ Rules:
 5. Inconsistent field names across nouns, adjectives and adverbs.
 6. The `Form Iq (quadriliteral)` form is unsupported by `conjugate()`.
 7. `VerbPage` calls `conjugate()` without using the result, and many tense pages ignore `overrides`.
+15. ~~`/adjectives` (`pages/AdjectiveList.jsx`) was a copy of the adverb list~~ Fixed 2026-11-29: it now lists adjectives, with search (Arabic, transliteration, English) and category filters built from the data. The category page also gained the missing "Appearance" tile.
 8. `/admin` and `/dev/*` are now admin-only in the app, but this is client-side; any data they read needs its own RLS. `ga4.js` returns placeholders.
 14. ~~`/flashcards` crashed ("Objects are not valid as a React child")~~ Fixed 2026-11-25: verb cards now use `arabic.past` / `english.simple`, and `?start=<id>` matches string IDs.
 9. The `reports` table has no migration. `send-report-email` is unauthenticated.

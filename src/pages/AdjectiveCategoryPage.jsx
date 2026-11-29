@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 const categories = [
   { id: "size", label: "Size", emoji: "🔵" },
   { id: "colour", label: "Colour", emoji: "🎨" },
+  { id: "appearance", label: "Appearance", emoji: "🌸" },
   { id: "shape-texture", label: "Shape & Texture", emoji: "🟪" },
   { id: "age-condition", label: "Age & Condition", emoji: "🕰️" },
   { id: "quality", label: "Quality", emoji: "⭐" },
@@ -14,6 +15,9 @@ const categories = [
   { id: "operation-power", label: "Operation & Power", emoji: "⚙️" },
   { id: "state-status", label: "State & Status", emoji: "🔒" },
   { id: "speed-time", label: "Speed & Time", emoji: "🏃‍♂️" },
+  { id: "distance", label: "Distance", emoji: "📏" },
+  { id: "number-order", label: "Number & Order", emoji: "🔢" },
+  { id: "origin", label: "Origin & Language", emoji: "🌍" },
 ];
 
 export default function AdjectiveCategoryPage() {

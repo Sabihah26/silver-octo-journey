@@ -10,9 +10,10 @@
     "test": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-scripts test",
     "eject": "react-scripts eject",
     "quran:examples": "node scripts/quran/add-examples.cjs --apply",
+    "quran:word-examples": "node scripts/quran/add-word-examples.cjs --apply",
     "quran:translations": "node scripts/quran/add-translations.cjs --apply",
     "quran:check": "node scripts/quran/check-quotes.cjs",
-    "quran:update": "npm run quran:examples && npm run quran:translations && npm run quran:check"
+    "quran:update": "npm run quran:examples && npm run quran:word-examples && npm run quran:translations && npm run quran:check"
   },
   "dependencies": {
     "@fontsource/cairo": "^5.2.7",

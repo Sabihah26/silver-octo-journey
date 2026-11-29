@@ -2,6 +2,9 @@
 import React from "react";
 import { useParams, Link } from "react-router-dom";
 import adverbs from "../data/Adverbs";
+import QuranExampleCards from "../components/QuranExampleCards";
+import HighlightedText, { wordBases } from "../components/HighlightedText";
+import { wordColour } from "../styles/wordTypeColours";
 
 export default function AdverbPage() {
   const { id } = useParams();
@@ -22,6 +25,14 @@ export default function AdverbPage() {
     );
   }
 
+  // New files use an examples array; older entries used example_ar / example_en.
+  const examples =
+    adverb.examples && adverb.examples.length
+      ? adverb.examples
+      : adverb.example_ar || adverb.example_en
+      ? [{ ar: adverb.example_ar, en: adverb.example_en }]
+      : [];
+
   // Locked adverbs never reach this page: PremiumGate wraps the route.
   return (
     <div style={styles.page}>
@@ -33,7 +44,7 @@ export default function AdverbPage() {
       <div style={styles.card}>
         {/* Arabic + Audio */}
         <div style={{ textAlign: "center", direction: "rtl" }}>
-          <div style={styles.arabic}>{adverb.arabic}</div>
+          <div style={{ ...styles.arabic, color: wordColour("adverb", styles.arabic.color) }}>{adverb.arabic}</div>
 
           {/* SPEECH SYNTHESIS BUTTON */}
           <button
@@ -67,23 +78,30 @@ export default function AdverbPage() {
           </Link>
         )}
 
+        {/* Root */}
+        {adverb.root && (
+          <div style={styles.root}>Root: <span style={styles.rootAr}>{adverb.root}</span></div>
+        )}
+
         {/* Example Section */}
-        {(adverb.example_ar || adverb.example_en) && (
-          <div style={styles.section}>
+        {examples.map((ex, i) => (
+          <div key={i} style={styles.section}>
             <h3 style={styles.sectionTitle}>Example</h3>
 
-            {adverb.example_ar && (
-              <div style={styles.exampleAr}>{adverb.example_ar}</div>
+            {ex.ar && (
+              <div style={styles.exampleAr}>
+                <HighlightedText text={ex.ar} bases={wordBases([adverb.arabic])} type="adverb" />
+              </div>
             )}
 
-            {adverb.example_en && (
-              <div style={styles.exampleEn}>{adverb.example_en}</div>
-            )}
+            {ex.tr && <div style={styles.exampleTr}>{ex.tr}</div>}
+
+            {ex.en && <div style={styles.exampleEn}>{ex.en}</div>}
 
             {/* SPEECH SYNTHESIS FOR EXAMPLE */}
-            {adverb.example_ar && (
+            {ex.ar && (
               <button
-                onClick={() => speak(adverb.example_ar)}
+                onClick={() => speak(ex.ar)}
                 style={styles.exampleAudioButton}
                 title="Play example"
                 onMouseEnter={(e) => (e.currentTarget.style.transform = "scale(1.2)")}
@@ -93,13 +111,21 @@ export default function AdverbPage() {
               </button>
             )}
           </div>
-        )}
+        ))}
 
         {/* Notes */}
         {adverb.notes && adverb.notes.trim() !== "" && (
           <div style={styles.section}>
             <h3 style={styles.sectionTitle}>Notes</h3>
             <div style={styles.notes}>{adverb.notes}</div>
+          </div>
+        )}
+
+        {/* Quran */}
+        {adverb.quranExamples?.length > 0 && (
+          <div style={styles.section}>
+            <h3 style={styles.sectionTitle}>In the Quran</h3>
+            <QuranExampleCards examples={adverb.quranExamples} compact />
           </div>
         )}
       </div>
@@ -219,6 +245,25 @@ const styles = {
     fontWeight: "bold",
     marginBottom: "6px",
     direction: "rtl",
+  },
+
+  exampleTr: {
+    fontSize: "17px",
+    fontStyle: "italic",
+    opacity: 0.7,
+    marginBottom: "4px",
+  },
+
+  root: {
+    textAlign: "center",
+    marginTop: "14px",
+    fontSize: "16px",
+    opacity: 0.8,
+  },
+
+  rootAr: {
+    fontSize: "22px",
+    fontWeight: "bold",
   },
 
   exampleEn: {

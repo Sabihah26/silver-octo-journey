@@ -9,6 +9,7 @@ export default function AdverbCategoryList() {
     { id: "manner", name: "Manner" },
     { id: "frequency", name: "Frequency" },
     { id: "degree", name: "Degree" },
+    { id: "linking", name: "Linking" },
   ];
 
   return (

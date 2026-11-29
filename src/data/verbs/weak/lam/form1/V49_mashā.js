@@ -182,7 +182,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, final-weak (ي), present vowel i (يَمْشِي). It means to walk or go on foot, and figuratively to follow (عَلَى a path). Intransitive. Note: مَشَى also has an older entry, WVL3_masha.",
+  notes: "Form I, final-weak (ي), present vowel i (يَمْشِي). It means to walk or go on foot, and figuratively to follow (عَلَى a path). Intransitive.",
 
   quranExamples: [
     {

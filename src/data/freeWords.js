@@ -23,7 +23,7 @@ export const FREE_IDS = {
     "V5_darrasa",
     "WVF49_tawaddada",
     "WVA87_ista'a",
-    "WVL10_ishtara",
+    "V36",
     "WVA423_nawaa",
     "WVL11_abda",
     "WVF41_tawāṭaʾa",

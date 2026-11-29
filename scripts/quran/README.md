@@ -1,10 +1,11 @@
 # Quran example scripts
 
-These fill in `quranExamples` on verb files in `src/data/verbs/`.
+These fill in `quranExamples` on the word files in `src/data/verbs/`, `nouns/`, `adjectives/` and `adverbs/`.
 
 | Command | What it does |
 | --- | --- |
 | `npm run quran:examples` | Finds a verse for every verb that has no Quran example yet (same root and verb form, or a related word from the root) and adds it. |
+| `npm run quran:word-examples` | Same for nouns, adjectives and adverbs, but only when the word itself occurs (same Corpus lemma, same vowels). Words that only share a root are left out. Options: `--skip=N35,D9` (leave out), `--alias=N52:nahar` (match this Corpus lemma instead), `--pick=N16:10:45` (use this verse). Report: `data/word-report.json`. To keep a word without an example for good, give it `quranExamples: []`. |
 | `npm run quran:translations` | Adds the Quranic Arabic Corpus word-by-word English to any example whose `translation` is empty. Downloads one Corpus page per verse (cached in `data/wbw/`). |
 | `npm run quran:check` | Checks every example: Arabic copied word for word, focus word present, translation filled in. |
 | `npm run quran:update` | Runs all three in order. |

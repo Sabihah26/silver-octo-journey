@@ -75,7 +75,7 @@ export default {
     english: "Elementary",
     arabicLevel: "beginner",
     usage: "An everyday verb: أَوْصَلَنِي أَبِي إِلَى المَدْرَسَةِ “my father took me to school”, هَلْ يُمْكِنُ أَنْ تُوصِلَنِي إِلَى المَحَطَّةِ؟ “could you give me a lift to the station?”, أَوْصِلْ سَلَامِي إِلَى عَائِلَتِكَ “give my regards to your family”. In shops and services, إِيصَال is a “receipt” (اِحْتَفِظْ بِالإِيصَالِ) and خِدْمَةُ التَّوْصِيلِ “delivery service”. In physics, مُوصِل means “conductor”.",
-    learnerNotes: "Form IV of وَصَلَ “to arrive” (causative: “to make arrive”). Assimilated: the و is a consonant in the past (أَوْصَلَ) but merges with the u into a long ū in the present and participles (يُوصِلُ, مُوصِل), and becomes ī in the masdar (إِيصَال). Compare Form II وَصَّلَ, which means almost the same and is common in speech (وَصَّلْتُهُ “I dropped him off”).",
+    learnerNotes: "Form IV of وَصَلَ “to arrive” (causative: “to make arrive”). Assimilated: the و is a consonant in the past (أَوْصَلَ) but merges with the u into a long ū in the present and participles (يُوصِلُ, مُوصِل), and becomes ī in the masdar (إِيصَال). Compare Form II وَصَّلَ, which means almost the same (وَصَّلَهُ إِلَى البَيْتِ “he took him home”).",
     corpusRank: 1500
   },
 
@@ -182,7 +182,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of وَصَلَ, assimilated (أَوْصَلَ – يُوصِلُ, masdar إِيصَال). It means to take someone to (إِلَى), deliver, pass on (a message) or connect. إِيصَال also means “receipt”. Spoken Arabic often uses وَصَّلَ. Note: أَوْصَلَ also has an older entry, WVF27_awṣala.",
+  notes: "Form IV of وَصَلَ, assimilated (أَوْصَلَ – يُوصِلُ, masdar إِيصَال). It means to take someone to (إِلَى), deliver, pass on (a message) or connect. إِيصَال also means “receipt”. Form II وَصَّلَ is a close synonym.",
 
   quranExamples: [
     {

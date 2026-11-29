@@ -1,4 +1,5 @@
 import React from "react";
+import BookIcon from "./BookIcon";
 import { NavLink } from "react-router-dom";
 import { usePremium } from "../context/PremiumContext";
 import "./Navbar.css";
@@ -25,7 +26,7 @@ export default function Navbar() {
           to="/verbs/categories"
           className={({ isActive }) => isActive ? "nav-btn active" : "nav-btn"}
         >
-          <span className="nav-icon">📘</span>
+          <span className="nav-icon"><BookIcon type="verb" onDark /></span>
           <span>Verbs</span>
         </NavLink>
 
@@ -34,7 +35,7 @@ export default function Navbar() {
           to="/nouns/categories"
           className={({ isActive }) => isActive ? "nav-btn active" : "nav-btn"}
         >
-          <span className="nav-icon">📗</span>
+          <span className="nav-icon"><BookIcon type="noun" onDark /></span>
           <span>Nouns</span>
         </NavLink>
 
@@ -43,7 +44,7 @@ export default function Navbar() {
           to="/adjectives/category" 
           className={({ isActive }) => isActive ? "nav-btn active" : "nav-btn"}
         >
-          <span className="nav-icon">🎨</span>
+          <span className="nav-icon"><BookIcon type="adjective" onDark /></span>
           <span>Adjectives</span>
         </NavLink>
 
@@ -52,7 +53,7 @@ export default function Navbar() {
           to="/adverbs"
           className={({ isActive }) => isActive ? "nav-btn active" : "nav-btn"}
         >
-          <span className="nav-icon">📙</span>
+          <span className="nav-icon"><BookIcon type="adverb" onDark /></span>
           <span>Adverbs</span>
         </NavLink>
 

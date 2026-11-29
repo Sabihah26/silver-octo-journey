@@ -32,7 +32,7 @@ export default {
 
   english: {
     simple: "to drink",
-    detailed: "to drink (water, tea, coffee, etc.); to drink from (مِنْ a cup, a spring); to absorb or soak up (a liquid); (colloquial) to smoke (شَرِبَ سِيجَارَةً)"
+    detailed: "to drink (water, tea, coffee, etc.); to drink from (مِنْ a cup, a spring); to absorb or soak up (a liquid)"
   },
 
   englishByType: {

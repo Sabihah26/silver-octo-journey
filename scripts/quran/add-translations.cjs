@@ -61,7 +61,7 @@ function walk(d) {
 
 (async () => {
   const report = [];
-  for (const file of walk(path.join(repo, "src/data/verbs"))) {
+  for (const file of ["verbs", "nouns", "adjectives", "adverbs"].flatMap((d) => walk(path.join(repo, "src/data", d)))) {
     let src = fs.readFileSync(file, "utf8");
     if (!src.includes("quranExamples")) continue;
     const re = /(reference: "Qur'an (\d+):(\d+)",\s*arabic: "([^"]*)"[^}]*?translation: )""/g;

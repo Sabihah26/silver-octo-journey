@@ -74,7 +74,7 @@ export default {
     cefr: "A1",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "One of the most frequent verbs in Arabic: جَاءَ صَدِيقِي أَمْسِ “my friend came yesterday”, جَاءَ إِلَى البَيْتِ “he came home”. With بِـ it means “to bring”: جَاءَ بِالطَّعَامِ “he brought the food”. In formal writing it introduces quotations: جَاءَ فِي البَيَانِ أَنَّ… “the statement said that…”. In speech أَتَى is a formal synonym, and dialects use other verbs (إِجَا, جَهْ).",
+    usage: "One of the most frequent verbs in Arabic: جَاءَ صَدِيقِي أَمْسِ “my friend came yesterday”, جَاءَ إِلَى البَيْتِ “he came home”. With بِـ it means “to bring”: جَاءَ بِالطَّعَامِ “he brought the food”. In formal writing it introduces quotations: جَاءَ فِي البَيَانِ أَنَّ… “the statement said that…”. أَتَى is a more literary synonym.",
     learnerNotes: "Doubly weak: hollow (middle ي) and ending in hamza. The middle ي becomes a long ā in the past (جَاءَ) and a long ī in the present (يَجِيءُ). When the ending has a sukūn the long vowel shortens: جِئْتُ “I came”, جِئْنَا “we came”, لَمْ يَجِئْ “he didn't come”, imperative جِئْ. The hamza sits on the line after a long vowel (جَاءَ, يَجِيءُ) and on a yāʾ seat after i (جِئْتُ). To bring is جَاءَ بِـ, not a separate verb.",
     corpusRank: 60
   },
@@ -181,7 +181,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, hollow (ي) with a final hamza. It means to come, and with بِـ to bring. The long vowel shortens before a sukūn: جِئْتُ, لَمْ يَجِئْ, جِئْ. Note: جَاءَ also has older entries, WVA11_jāʾa and WVA215_jaa.",
+  notes: "Form I, hollow (ي) with a final hamza. It means to come, and with بِـ to bring. The long vowel shortens before a sukūn: جِئْتُ, لَمْ يَجِئْ, جِئْ.",
 
   quranExamples: [
     {

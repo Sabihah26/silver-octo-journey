@@ -2,6 +2,7 @@ import React from "react";
 import { useParams, Link } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import WordLink from "../components/WordLink";
+import { wordColour } from "../styles/wordTypeColours";
 
 export default function AdjectiveCategoryList() {
   const { allAdjectives: adjectives } = useWordAccess();
@@ -19,7 +20,11 @@ export default function AdjectiveCategoryList() {
   return (
     <div style={{ padding: 20, textAlign: "center" }}>
       <h1 style={{ fontSize: 27, marginBottom: 20, color: "#e7ebf3" }}>
-        {category.charAt(0).toUpperCase() + category.slice(1)} Adjectives
+        {category
+          .split("-")
+          .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+          .join(" & ")}{" "}
+        Adjectives
       </h1>
 
       <div
@@ -62,6 +67,7 @@ export default function AdjectiveCategoryList() {
                 fontSize: 35,
                 marginBottom: 2,
                 marginTop: 0,
+                color: wordColour("adjective"),
               }}
             >
               {adj.ar}

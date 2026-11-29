@@ -75,7 +75,7 @@ export default {
     english: "Elementary",
     arabicLevel: "beginner",
     usage: "Common in daily life, school and work: أَكْمَلْتُ وَاجِبِي “I finished my homework”, أَكْمَلَ دِرَاسَتَهُ فِي فَرَنْسَا “he completed his studies in France”, أَكْمِلْ، أَنَا أَسْمَعُكَ “go on, I'm listening”, سَنُكْمِلُ غَدًا “we'll continue tomorrow”. It covers both finishing and continuing. Related: كَامِل “complete, whole” (بِالكَامِلِ “completely”), تَكْمِلَة “continuation, supplement”, إِكْمَال “completion”.",
-    learnerNotes: "Form IV of كَمُلَ “to be complete”, sound: أَكْمَلَ – يُكْمِلُ, imperative أَكْمِلْ. The thing completed is a direct object. Compare أَنْهَى “to finish, end” (stresses ending), اِسْتَمَرَّ “to continue” (intransitive), and Form II كَمَّلَ, which is common in dialects for “to carry on”. Form X اِسْتَكْمَلَ means “to complete (the remaining part)”.",
+    learnerNotes: "Form IV of كَمُلَ “to be complete”, sound: أَكْمَلَ – يُكْمِلُ, imperative أَكْمِلْ. The thing completed is a direct object. Compare أَنْهَى “to finish, end” (stresses ending), اِسْتَمَرَّ “to continue” (intransitive), and Form II كَمَّلَ “to complete, make whole”. Form X اِسْتَكْمَلَ means “to complete (the remaining part)”.",
     corpusRank: 1300
   },
 

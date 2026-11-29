@@ -32,7 +32,7 @@ export default {
 
   english: {
     simple: "to make aware; to enlighten; to show",
-    detailed: "to make someone see or aware of something (بِـ), open someone's eyes to; to enlighten or inform; (passive, classical) to be shown, be made to see; (colloquial تَبْصِير) to tell fortunes"
+    detailed: "to make someone see or aware of something (بِـ), open someone's eyes to; to enlighten or inform; (passive, classical) to be shown, be made to see"
   },
 
   englishByType: {
@@ -53,11 +53,11 @@ export default {
     "active-participle": "enlightening; one who makes aware",
     "passive-participle": "made aware; enlightened",
 
-    masdar: "enlightening; making aware; (colloquial) fortune-telling"
+    masdar: "enlightening; making aware"
   },
 
   root: "ب-ص-ر",
-  rootFamily: "بَصُرَ، بَصَّرَ، يُبَصِّرُ، أَبْصَرَ، تَبَصَّرَ، اِسْتَبْصَرَ، بَصَر، بَصِيرَة، بَصِير، أَبْصَار، تَبْصِير، تَبَصُّر، مُبْصِر، بَصَّارَة",
+  rootFamily: "بَصُرَ، بَصَّرَ، يُبَصِّرُ، أَبْصَرَ، تَبَصَّرَ، اِسْتَبْصَرَ، بَصَر، بَصِيرَة، بَصِير، أَبْصَار، تَبْصِير، تَبَصُّر، مُبْصِر",
 
   form: "Form II",
   wazan: "فَعَّلَ",
@@ -74,7 +74,7 @@ export default {
     cefr: "C1",
     english: "Advanced",
     arabicLevel: "advanced",
-    usage: "Formal and literary: بَصَّرَهُ بِعُيُوبِهِ “he made him aware of his faults”, بَصَّرَ النَّاسَ بِحُقُوقِهِمْ “he made people aware of their rights”, بَصَّرَنَا اللهُ بِالحَقِّ “may God show us the truth”. In everyday Arabic, عَرَّفَ بِـ or نَبَّهَ إِلَى / وَعَّى are more usual. In some dialects بَصَّرَ / تَبْصِير means “to read fortunes” (بَصَّارَة “fortune-teller”).",
+    usage: "Formal and literary: بَصَّرَهُ بِعُيُوبِهِ “he made him aware of his faults”, بَصَّرَ النَّاسَ بِحُقُوقِهِمْ “he made people aware of their rights”, بَصَّرَنَا اللهُ بِالحَقِّ “may God show us the truth”. More common synonyms are عَرَّفَ بِـ and نَبَّهَ إِلَى.",
     learnerNotes: "Form II of بَصُرَ “to see”: the causative, “to make someone see”. Sound: بَصَّرَ – يُبَصِّرُ, imperative بَصِّرْ. The person is a direct object and the thing they are made aware of takes بِـ. Compare Form IV أَبْصَرَ “to see, behold”, Form V تَبَصَّرَ “to reflect, consider carefully”, and the nouns بَصَر “eyesight” and بَصِيرَة “insight”.",
     corpusRank: 8000
   },

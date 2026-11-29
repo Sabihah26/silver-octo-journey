@@ -1,5 +1,6 @@
 // src/pages/AdverbList.jsx
 import React, { useState } from "react";
+import { wordColour } from "../styles/wordTypeColours";
 import { Link, useParams } from "react-router-dom";   // ⭐ ADDED useParams
 import useWordAccess from "../hooks/useWordAccess";
 
@@ -43,6 +44,7 @@ export default function AdverbList() {
     manner: "#F59E0B",     // orange
     frequency: "#8B5CF6",  // purple
     degree: "#EC4899",     // pink
+    linking: "#14B8A6",    // teal
   };
 
   return (
@@ -71,6 +73,7 @@ export default function AdverbList() {
           { id: "manner", label: "Manner", icon: "⚡" },
           { id: "frequency", label: "Frequency", icon: "🔄" },
           { id: "degree", label: "Degree", icon: "✨" },
+          { id: "linking", label: "Linking", icon: "🔗" },
         ].map((cat) => (
           <button
             key={cat.id}
@@ -139,7 +142,7 @@ export default function AdverbList() {
   {a.id}
 </div>
 
-<div style={styles.arabic}>{a.arabic}</div>
+<div style={{ ...styles.arabic, color: wordColour("adverb", styles.arabic.color) }}>{a.arabic}</div>
                 <div
   style={{
     fontSize: "16px",

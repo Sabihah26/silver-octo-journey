@@ -185,7 +185,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, final-weak (ي), present vowel i (يَجْرِي). It means to run, to flow, and to happen or be under way. جَارٍ “current” (الشَّهْرُ الجَارِي) is very common. Note: جَرَى also has an older entry, WVL4_jara.",
+  notes: "Form I, final-weak (ي), present vowel i (يَجْرِي). It means to run, to flow, and to happen or be under way. جَارٍ “current” (الشَّهْرُ الجَارِي) is very common.",
 
   quranExamples: [
     {

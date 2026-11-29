@@ -1,12 +1,7 @@
 // src/components/SearchCard.jsx
 import React from "react";
-
-const typeIcon = {
-  verb: "📘",
-  noun: "📗",
-  adverb: "📙",
-  adjective: "🎨",
-};
+import BookIcon from "./BookIcon";
+import { wordColour } from "../styles/wordTypeColours";
 
 /* ⭐ SAFE normalizeArabic */
 function normalizeArabic(str) {
@@ -46,7 +41,6 @@ function highlight(text, query) {
 }
 
 export default function SearchCard({ item, type, searchTerm, index }) {
-  const icon = typeIcon[type] || "📘";
 
   /* ⭐ SAFE Arabic extraction */
   const arabicText =
@@ -54,6 +48,7 @@ export default function SearchCard({ item, type, searchTerm, index }) {
     item.arabic?.past ||
     item.past ||
     (typeof item.arabic === "string" ? item.arabic : "") ||
+    item.ar ||
     "";
 
   /* ⭐ SAFE English extraction */
@@ -61,6 +56,7 @@ export default function SearchCard({ item, type, searchTerm, index }) {
     item.english?.simple ||
     item.english?.detailed ||
     (typeof item.english === "string" ? item.english : "") ||
+    item.en ||
     "";
 
   const style = {
@@ -90,7 +86,7 @@ export default function SearchCard({ item, type, searchTerm, index }) {
       }}
     >
       <div style={{ fontSize: 16, marginBottom: 10, opacity: 0.7 }}>
-        {icon} {type.toUpperCase()}
+        <BookIcon type={type} /> {type.toUpperCase()}
       </div>
 
       {/* ⭐ Arabic */}
@@ -99,7 +95,7 @@ export default function SearchCard({ item, type, searchTerm, index }) {
           fontSize: 35,
           marginBottom: 12,
           fontWeight: 700,
-          color: "#0A1A3A",
+          color: wordColour(type, "#0A1A3A"),
           lineHeight: "1.3",
           direction: "rtl",
         }}

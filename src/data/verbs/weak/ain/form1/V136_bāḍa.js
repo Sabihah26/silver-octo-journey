@@ -32,7 +32,7 @@ export default {
 
   english: {
     simple: "to lay eggs",
-    detailed: "(of a bird, fish, insect or reptile) to lay eggs, to produce and discharge eggs; (figuratively, colloquial) to come up with, produce"
+    detailed: "(of a bird, fish, insect or reptile) to lay eggs, to produce and discharge eggs"
   },
 
   englishByType: {

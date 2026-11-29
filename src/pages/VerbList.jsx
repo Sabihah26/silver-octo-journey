@@ -1,5 +1,6 @@
 // src/pages/VerbList.jsx
 import React, { useState } from "react";
+import { wordColour } from "../styles/wordTypeColours";
 import { Link, useParams } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import WordLink from "../components/WordLink";
@@ -148,7 +149,7 @@ export default function VerbList() {
               <div style={styles.id}>{v.id}</div>
 
               {/* Arabic verb */}
-              <div style={styles.arabic}>{v.arabic?.past}</div>
+              <div style={{ ...styles.arabic, color: wordColour("verb", styles.arabic.color) }}>{v.arabic?.past}</div>
 
               {/* English meaning */}
               <div style={styles.english}>

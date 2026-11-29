@@ -75,7 +75,7 @@ export default {
     english: "Easy",
     arabicLevel: "beginner",
     usage: "An everyday verb: أَشْكُرُكَ عَلَى مُسَاعَدَتِكَ “thank you for your help”, شَكَرْتُهُ عَلَى الهَدِيَّةِ “I thanked him for the present”. What you thank someone for takes عَلَى. The masdar شُكْرًا means “thank you”, and شُكْرًا جَزِيلًا “thank you very much”. مَشْكُور is a common reply or compliment: مَشْكُور! “thanks; much appreciated”. In religious language, الحَمْدُ وَالشُّكْرُ لِلَّهِ “praise and thanks be to God”.",
-    learnerNotes: "Form I with the present vowel u: شَكَرَ – يَشْكُرُ, imperative اُشْكُرْ. The person thanked is a direct object (شَكَرَهُ), not with لِـ, but with God both شَكَرَ اللهَ and شَكَرَ لِلَّهِ are used. Its opposite is كَفَرَ (بِـ) النِّعْمَةَ “to be ungrateful for a blessing”. Form V تَشَكَّرَ also means “to thank” in some dialects.",
+    learnerNotes: "Form I with the present vowel u: شَكَرَ – يَشْكُرُ, imperative اُشْكُرْ. The person thanked is a direct object (شَكَرَهُ), not with لِـ, but with God both شَكَرَ اللهَ and شَكَرَ لِلَّهِ are used. Its opposite is كَفَرَ (بِـ) النِّعْمَةَ “to be ungrateful for a blessing”.",
     corpusRank: 1300
   },
 

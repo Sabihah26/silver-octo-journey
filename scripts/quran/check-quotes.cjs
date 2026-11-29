@@ -27,7 +27,7 @@ function walk(d) {
 
 let checked = 0;
 const problems = [];
-for (const file of walk(path.join(repo, "src/data/verbs"))) {
+for (const file of ["verbs", "nouns", "adjectives", "adverbs"].flatMap((d) => walk(path.join(repo, "src/data", d)))) {
   const src = fs.readFileSync(file, "utf8");
   const re = /reference: "Qur'an (\d+:\d+)",\s*arabic: "([^"]*)",\s*focusWord: "([^"]*)"[^}]*?translation: "([^"]*)"/g;
   let m;

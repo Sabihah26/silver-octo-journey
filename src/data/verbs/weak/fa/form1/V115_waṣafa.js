@@ -182,7 +182,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, assimilated (و-ص-ف), present vowel i: the و drops in the present and imperative (يَصِفُ, صِفْ). It means to describe (لِـ to someone, بِـ as having a quality) and to prescribe (medicine). Related: وَصْف “description”, صِفَة “quality; adjective”, وَصْفَة “prescription; recipe”. Note: وَصَفَ also has an older entry, WVF10_waṣafa.",
+  notes: "Form I, assimilated (و-ص-ف), present vowel i: the و drops in the present and imperative (يَصِفُ, صِفْ). It means to describe (لِـ to someone, بِـ as having a quality) and to prescribe (medicine). Related: وَصْف “description”, صِفَة “quality; adjective”, وَصْفَة “prescription; recipe”.",
 
   quranExamples: [
     {

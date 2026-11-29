@@ -180,7 +180,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, hollow (ز-و-ر), present vowel u (يَزُورُ). The long vowel shortens before a sukūn (زُرْتُ, لَمْ يَزُرْ, زُرْ). It means to visit; the person or place is a direct object. Related: زِيَارَة “visit”, زَائِر “visitor”. Note: زَارَ also has an older entry, WVA8_zāra.",
+  notes: "Form I, hollow (ز-و-ر), present vowel u (يَزُورُ). The long vowel shortens before a sukūn (زُرْتُ, لَمْ يَزُرْ, زُرْ). It means to visit; the person or place is a direct object. Related: زِيَارَة “visit”, زَائِر “visitor”.",
 
   quranExamples: [
     {

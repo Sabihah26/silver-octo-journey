@@ -187,7 +187,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, assimilated (و-ق-ف), present vowel i: the و drops in the present and imperative (يَقِفُ, قِفْ). It means to stand (up) or stop, and figuratively to stand by (مَعَ) or against (ضِدَّ). Related: مَوْقِف “position; car park”, تَوَقَّفَ “to stop”. Note: وَقَفَ also has an older entry, WVF3_waqafa.",
+  notes: "Form I, assimilated (و-ق-ف), present vowel i: the و drops in the present and imperative (يَقِفُ, قِفْ). It means to stand (up) or stop, and figuratively to stand by (مَعَ) or against (ضِدَّ). Related: مَوْقِف “position; car park”, تَوَقَّفَ “to stop”.",
 
   quranExamples: [
     {

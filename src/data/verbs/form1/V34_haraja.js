@@ -32,7 +32,7 @@ export default {
 
   english: {
     simple: "to fall into turmoil; to be in commotion",
-    detailed: "(of people) to fall into confusion, disorder or tumult; to cause commotion; (classical) to fall into strife and killing; (in speech) to talk confusedly or mix things up"
+    detailed: "(of people) to fall into confusion, disorder or tumult; to cause commotion; (classical) to fall into strife and killing"
   },
 
   englishByType: {

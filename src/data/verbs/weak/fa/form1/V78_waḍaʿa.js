@@ -184,7 +184,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, assimilated (و-ض-ع), pattern فَعَلَ – يَفْعَلُ. The و drops in the present and imperative (يَضَعُ, ضَعْ). It means to put or place, and to draw up (a plan, rules). Key nouns: مَوْضُوع “topic”, وَضْع “situation”. Note: وَضَعَ also has an older entry, WVF7_waḍaʿa.",
+  notes: "Form I, assimilated (و-ض-ع), pattern فَعَلَ – يَفْعَلُ. The و drops in the present and imperative (يَضَعُ, ضَعْ). It means to put or place, and to draw up (a plan, rules). Key nouns: مَوْضُوع “topic”, وَضْع “situation”.",
 
   quranExamples: [
     {

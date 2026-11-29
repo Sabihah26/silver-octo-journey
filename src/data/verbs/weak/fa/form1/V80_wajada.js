@@ -184,7 +184,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I, assimilated (و-ج-د), present vowel i: the و drops in the present and imperative (يَجِدُ, لَمْ أَجِدْ, جِدْ). It means to find, or to find something to be (two objects). The passive يُوجَدُ “there is” and مَوْجُود “present, available” are essential. Note: وَجَدَ also has older entries, WVF2_wajada and WVF6_wajada.",
+  notes: "Form I, assimilated (و-ج-د), present vowel i: the و drops in the present and imperative (يَجِدُ, لَمْ أَجِدْ, جِدْ). It means to find, or to find something to be (two objects). The passive يُوجَدُ “there is” and مَوْجُود “present, available” are essential.",
 
   quranExamples: [
     {

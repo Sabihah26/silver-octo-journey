@@ -175,7 +175,8 @@ export default function App() {
             <Route path="/nouns/category/:category" element={<NounList />} />
 
             {/* topic inside category */}
-            <Route path="/nouns/category/:category/topic/:topic" element={<NounTopicPage />} />
+            <Route path="/nouns/category/:category/topic/:topic" element={<NounList />} />
+            <Route path="/nouns/category/:category/topics" element={<NounTopicPage />} />
 
             {/* ADVERBS */}
             <Route path="/adverbs" element={<AdverbList />} />

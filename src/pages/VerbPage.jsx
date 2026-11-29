@@ -1,6 +1,7 @@
 // src/pages/VerbPage.jsx
 
 import React from "react";
+import { wordColour } from "../styles/wordTypeColours";
 import { useParams, Link } from "react-router-dom";
 import verbs from "../data/verbs";
 
@@ -111,7 +112,7 @@ export default function VerbPage() {
           <div style={{ textAlign: "center" }}>
             <button
               style={{
-                background: "#1061e4",
+                background: wordColour("verb", "#1061e4"),
                 color: "white",
                 border: "none",
                 padding: "10px 60px",
