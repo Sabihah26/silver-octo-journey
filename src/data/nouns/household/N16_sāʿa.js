@@ -3,7 +3,7 @@ export default {
   type: "noun",
   arabic: "سَاعَة",
   transliteration: "sāʿa",
-  english: "clock",
+  english: "clock; hour",
   root: "س-و-ع",
   gender: "f",
   singular: "سَاعَة",
