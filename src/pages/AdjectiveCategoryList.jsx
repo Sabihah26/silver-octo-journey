@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import WordLink from "../components/WordLink";
 import { wordColour } from "../styles/wordTypeColours";
+import FreeTierBanner from "../components/FreeTierBanner";
 
 export default function AdjectiveCategoryList() {
   const { allAdjectives: adjectives } = useWordAccess();
@@ -26,6 +27,8 @@ export default function AdjectiveCategoryList() {
           .join(" & ")}{" "}
         Adjectives
       </h1>
+
+      <FreeTierBanner type="adjective" />
 
       <div
         style={{

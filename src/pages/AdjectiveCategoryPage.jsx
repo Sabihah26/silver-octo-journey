@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import FreeTierBanner from "../components/FreeTierBanner";
 
 const categories = [
   { id: "size", label: "Size", emoji: "🔵" },
@@ -26,6 +27,8 @@ export default function AdjectiveCategoryPage() {
       <h1 style={{ fontSize: 37, marginBottom: 20, color: "#e7ebf3" }}>
         Adjective Categories
       </h1>
+
+      <FreeTierBanner type="adjective" />
 
       <div
         style={{

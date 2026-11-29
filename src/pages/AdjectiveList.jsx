@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { wordColour } from "../styles/wordTypeColours";
 import { Link } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
+import FreeTierBanner from "../components/FreeTierBanner";
 
 const CATEGORY_ICONS = {
   size: "🔵",
@@ -66,6 +67,8 @@ export default function AdjectiveList() {
   return (
     <div style={styles.page}>
       <h1 style={styles.title}>Adjectives</h1>
+
+      <FreeTierBanner type="adjective" />
 
       {/* Search */}
       <input

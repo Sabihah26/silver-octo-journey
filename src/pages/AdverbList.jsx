@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { wordColour } from "../styles/wordTypeColours";
 import { Link, useParams } from "react-router-dom";   // ⭐ ADDED useParams
 import useWordAccess from "../hooks/useWordAccess";
+import FreeTierBanner from "../components/FreeTierBanner";
 
 export default function AdverbList() {
   const { allAdverbs: adverbs, isLocked: isWordLocked } = useWordAccess();
@@ -54,6 +55,8 @@ export default function AdverbList() {
           ? `${urlCategory.charAt(0).toUpperCase() + urlCategory.slice(1)} Adverbs`
           : "Adverbs"}
       </h1>
+
+      <FreeTierBanner type="adverb" />
 
       {/* Search */}
       <input
