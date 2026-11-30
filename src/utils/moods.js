@@ -263,7 +263,7 @@ function joinC(stem, suf) {
   return stem + SUKUN + suf;
 }
 
-export function buildPast(past3ms, { weakType = "", form = "I", present = "", passive = false } = {}) {
+export function buildPast(past3ms, { weakType = "", form = "I", present = "", passive = false, pastOnly = false } = {}) {
   if (!isVowelled(past3ms)) return null;
   let w = past3ms.replace(/([َُِ])ّ/g, "ّ$1"); // shadda before vowel
   const out = {};
@@ -328,6 +328,14 @@ export function buildPast(past3ms, { weakType = "", form = "I", present = "", pa
       // derived forms and passive: just drop the long vowel (أَرَادَ → أَرَدْ ، قِيلَ → قِلْ)
       short = body.replace(/(َ)ا([^ً-ْ])$/, "$1$2").replace(/(ِ)ي([^ً-ْ])$/, "$1$2");
     }
+    for (const k of Object.keys(SUFFIX_C)) out[k] = joinC(short, SUFFIX_C[k]);
+  }
+
+  // ---- لَيْسَ (past-only): the ي drops before a consonant ending: لَسْتُ، لَسْنَا
+  else if (pastOnly && /َيْ[^ً-ْ]َ$/.test(w)) {
+    const body = w.slice(0, -1); // لَيْس
+    for (const k of Object.keys(SUFFIX_V)) out[k] = body + SUFFIX_V[k];
+    const short = body.replace(/َيْ([^ً-ْ])$/, "َ$1"); // لَس
     for (const k of Object.keys(SUFFIX_C)) out[k] = joinC(short, SUFFIX_C[k]);
   }
 

@@ -756,7 +756,7 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
   // --- FULL TABLES (14-person keys) ---
   const presentHint = isVowelled(overrides.present) ? overrides.present : "";
   const past14 =
-    buildPast(lemmaPast, { weakType, form, present: presentHint }) ||
+    buildPast(lemmaPast, { weakType, form, present: presentHint, pastOnly: !!overrides.pastOnly }) ||
     buildPastFromLemma(lemmaPast, root, weakType, form);
   let present14 = buildPresentFromLemma(
     lemmaPresent,
@@ -845,6 +845,15 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     masdar,
   };
 
+  // ⭐ Past-only verbs (لَيْسَ): no present, moods, imperative, passive, participles or masdar
+  if (overrides.pastOnly) {
+    for (const k of Object.keys(tables)) {
+      if (k === "past") continue;
+      tables[k] = typeof tables[k] === "string" || Array.isArray(tables[k]) ? "" : {};
+    }
+    present14 = {}; jussive14 = {}; subjunctive14 = {};
+  }
+
   function toArabicMap(tense14) {
     const out = {};
     for (const p of PERSONS_14) {
@@ -854,7 +863,7 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     return out;
   }
 
-  return {
+  const result = {
     root,
     form,
     weakType,
@@ -881,4 +890,12 @@ masdar,
 
     tables,
   };
+
+  if (overrides.pastOnly) {
+    for (const k of Object.keys(result)) {
+      if (["root", "form", "weakType", "past", "tables"].includes(k)) continue;
+      result[k] = typeof result[k] === "string" || Array.isArray(result[k]) ? "" : {};
+    }
+  }
+  return result;
 }
