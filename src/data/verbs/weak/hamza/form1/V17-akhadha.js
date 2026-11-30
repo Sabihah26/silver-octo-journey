@@ -13,7 +13,7 @@ export default {
     "passive-past": "ukhidha",
     "passive-present": "yu'khadhu",
 
-    masdar1: "akhdh",
+    masdar1: "ʾakhdh",
     masdar2: "",
 
     "active-participle": "ākhidh",
@@ -90,6 +90,10 @@ export default {
 
   masdar: [
     "أَخْذ"
+  ],
+
+  masdarNotes: [
+    { ar: "أَخْذ", tr: "ʾakhdh", en: "taking" }
   ],
 
   activeParticiple: "آخِذ",

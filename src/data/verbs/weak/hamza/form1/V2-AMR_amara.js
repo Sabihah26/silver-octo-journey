@@ -13,7 +13,7 @@ export default {
     "passive-past": "umira",
     "passive-present": "yu'maru",
 
-    masdar1: "amr",
+    masdar1: "ʾamr",
     masdar2: "",
 
     "active-participle": "āmir",
@@ -90,6 +90,10 @@ export default {
 
   masdar: [
     "أَمْر"
+  ],
+
+  masdarNotes: [
+    { ar: "أَمْر", tr: "ʾamr", en: "ordering; command (pl. أَوَامِر)" }
   ],
 
   activeParticiple: "آمِر",

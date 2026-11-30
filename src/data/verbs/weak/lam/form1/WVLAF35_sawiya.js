@@ -13,7 +13,7 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "siwan",
+    masdar1: "sawāʾ",
     masdar2: "",
 
     "active-participle": "sawiyy",
@@ -89,7 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَسْوَى",
 
   masdar: [
-    "سِوًى"
+    "سَوَاء"
+  ],
+
+  masdarNotes: [
+    { ar: "سَوَاء", tr: "sawāʾ", en: "equality, sameness" }
   ],
 
   activeParticiple: "سَوِيّ",
@@ -102,7 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "سِوًى"
+      "سَوَاء"
     ],
 
     form1VowelClass: "a"

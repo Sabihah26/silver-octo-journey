@@ -92,6 +92,10 @@ export default {
     "حِفْظ"
   ],
 
+  masdarNotes: [
+    { ar: "حِفْظ", tr: "ḥifẓ", en: "memorizing; keeping, preserving" }
+  ],
+
   activeParticiple: "حَافِظ",
   passiveParticiple: "مَحْفُوظ",
 

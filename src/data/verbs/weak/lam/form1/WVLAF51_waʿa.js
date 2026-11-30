@@ -92,6 +92,10 @@ export default {
     "وَعْي"
   ],
 
+  masdarNotes: [
+    { ar: "وَعْي", tr: "waʿy", en: "awareness, consciousness" }
+  ],
+
   activeParticiple: "وَاعٍ",
   passiveParticiple: "مَوْعِيّ",
 

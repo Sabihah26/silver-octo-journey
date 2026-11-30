@@ -92,6 +92,10 @@ export default {
     "وَأْد"
   ],
 
+  masdarNotes: [
+    { ar: "وَأْد", tr: "waʾd", en: "burying alive; stifling" }
+  ],
+
   activeParticiple: "وَائِد",
   passiveParticiple: "مَوْؤُود",
 

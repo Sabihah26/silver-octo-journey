@@ -92,6 +92,10 @@ export default {
     "رُكُوب"
   ],
 
+  masdarNotes: [
+    { ar: "رُكُوب", tr: "rukūb", en: "riding, getting on (a vehicle)" }
+  ],
+
   activeParticiple: "رَاكِب",
   passiveParticiple: "مَرْكُوب",
 

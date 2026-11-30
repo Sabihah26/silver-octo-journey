@@ -92,6 +92,10 @@ export default {
     "لَيّ"
   ],
 
+  masdarNotes: [
+    { ar: "لَيّ", tr: "layy", en: "twisting, bending" }
+  ],
+
   activeParticiple: "لَاوٍ",
   passiveParticiple: "مَلْوِيّ",
 

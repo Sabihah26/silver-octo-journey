@@ -92,6 +92,10 @@ export default {
     "شُرْب"
   ],
 
+  masdarNotes: [
+    { ar: "شُرْب", tr: "shurb", en: "drinking" }
+  ],
+
   activeParticiple: "شَارِب",
   passiveParticiple: "مَشْرُوب",
 

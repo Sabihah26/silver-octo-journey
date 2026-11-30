@@ -13,7 +13,7 @@ export default {
     "passive-past": "ṭuwiya",
     "passive-present": "yuṭwā",
 
-    masdar1: "ṭayyan",
+    masdar1: "ṭayy",
     masdar2: "",
 
     "active-participle": "ṭāwin",
@@ -90,6 +90,10 @@ export default {
 
   masdar: [
     "طَيّ"
+  ],
+
+  masdarNotes: [
+    { ar: "طَيّ", tr: "ṭayy", en: "folding" }
   ],
 
   activeParticiple: "طَاوٍ",

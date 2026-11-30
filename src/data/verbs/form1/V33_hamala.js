@@ -92,6 +92,10 @@ export default {
     "حَمْل"
   ],
 
+  masdarNotes: [
+    { ar: "حَمْل", tr: "ḥaml", en: "carrying; pregnancy" }
+  ],
+
   activeParticiple: "حَامِل",
   passiveParticiple: "مَحْمُول",
 

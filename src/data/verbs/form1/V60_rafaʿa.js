@@ -92,6 +92,10 @@ export default {
     "رَفْع"
   ],
 
+  masdarNotes: [
+    { ar: "رَفْع", tr: "rafʿ", en: "raising, lifting; nominative case" }
+  ],
+
   activeParticiple: "رَافِع",
   passiveParticiple: "مَرْفُوع",
 

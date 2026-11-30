@@ -92,6 +92,10 @@ export default {
     "كَيّ"
   ],
 
+  masdarNotes: [
+    { ar: "كَيّ", tr: "kayy", en: "ironing; cauterizing" }
+  ],
+
   activeParticiple: "كَاوٍ",
   passiveParticiple: "مَكْوِيّ",
 

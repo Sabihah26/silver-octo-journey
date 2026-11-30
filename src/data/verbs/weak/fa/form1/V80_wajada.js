@@ -93,6 +93,11 @@ export default {
     "وِجْدَان"
   ],
 
+  masdarNotes: [
+    { ar: "وُجُود", tr: "wujūd", en: "existence, presence" },
+    { ar: "وِجْدَان", tr: "wijdān", en: "feeling, conscience" }
+  ],
+
   activeParticiple: "وَاجِد",
   passiveParticiple: "مَوْجُود",
 

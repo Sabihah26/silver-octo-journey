@@ -13,8 +13,8 @@ export default {
     "passive-past": "dīra",
     "passive-present": "yudāru",
 
-    masdar1: "dawr",
-    masdar2: "dawarān",
+    masdar1: "dawarān",
+    masdar2: "dawr",
 
     "active-participle": "dāʾir",
     "passive-participle": "madūr",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَدُورُ",
 
   masdar: [
-    "دَوْر",
-    "دَوَرَان"
+    "دَوَرَان",
+    "دَوْر"
+  ],
+
+  masdarNotes: [
+    { ar: "دَوَرَان", tr: "dawarān", en: "turning, rotation, circulation" },
+    { ar: "دَوْر", tr: "dawr", en: "turn; role" }
   ],
 
   activeParticiple: "دَائِر",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُدَارُ",
 
     masdar: [
-      "دَوْر",
-      "دَوَرَان"
+      "دَوَرَان",
+      "دَوْر"
     ],
 
     form1VowelClass: "u"

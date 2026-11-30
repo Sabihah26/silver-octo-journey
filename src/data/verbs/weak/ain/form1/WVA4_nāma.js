@@ -93,6 +93,11 @@ export default {
     "مَنَام"
   ],
 
+  masdarNotes: [
+    { ar: "نَوْم", tr: "nawm", en: "sleep, sleeping" },
+    { ar: "مَنَام", tr: "manām", en: "sleep; dream" }
+  ],
+
   activeParticiple: "نَائِم",
   passiveParticiple: "",
 

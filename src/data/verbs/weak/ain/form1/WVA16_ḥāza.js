@@ -13,8 +13,8 @@ export default {
     "passive-past": "ḥīza",
     "passive-present": "yuḥāzu",
 
-    masdar1: "ḥawz",
-    masdar2: "ḥiyāzah",
+    masdar1: "ḥiyāza",
+    masdar2: "ḥawz",
 
     "active-participle": "ḥāʾiz",
     "passive-participle": "maḥūz",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَحُوزُ",
 
   masdar: [
-    "حَوْز",
-    "حِيَازَة"
+    "حِيَازَة",
+    "حَوْز"
+  ],
+
+  masdarNotes: [
+    { ar: "حِيَازَة", tr: "ḥiyāza", en: "possession, holding" },
+    { ar: "حَوْز", tr: "ḥawz", en: "acquiring, possessing" }
   ],
 
   activeParticiple: "حَائِز",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُحَازُ",
 
     masdar: [
-      "حَوْز",
-      "حِيَازَة"
+      "حِيَازَة",
+      "حَوْز"
     ],
 
     form1VowelClass: "u"

@@ -92,6 +92,10 @@ export default {
     "شَرْح"
   ],
 
+  masdarNotes: [
+    { ar: "شَرْح", tr: "sharḥ", en: "explanation, commentary" }
+  ],
+
   activeParticiple: "شَارِح",
   passiveParticiple: "مَشْرُوح",
 

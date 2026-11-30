@@ -93,6 +93,11 @@ export default {
     "مَبِيع"
   ],
 
+  masdarNotes: [
+    { ar: "بَيْع", tr: "bayʿ", en: "selling, sale" },
+    { ar: "مَبِيع", tr: "mabīʿ", en: "sale; item sold (pl. مَبِيعَات “sales”)" }
+  ],
+
   activeParticiple: "بَائِع",
   passiveParticiple: "مَبِيع",
 

@@ -13,8 +13,8 @@ export default {
     "passive-past": "kutiba",
     "passive-present": "yuktabu",
 
-    masdar1: "kitābah",
-    masdar2: "",
+    masdar1: "kitāba",
+    masdar2: "katb",
 
     "active-participle": "kātib",
     "passive-participle": "maktūb",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَكْتُبُ",
 
   masdar: [
-    "كِتَابَة"
+    "كِتَابَة",
+    "كَتْب"
+  ],
+
+  masdarNotes: [
+    { ar: "كِتَابَة", tr: "kitāba", en: "writing" },
+    { ar: "كَتْب", tr: "katb", en: "writing (classical)" }
   ],
 
   activeParticiple: "كَاتِب",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُكْتَبُ",
 
     masdar: [
-      "كِتَابَة"
+      "كِتَابَة",
+      "كَتْب"
     ],
 
     form1VowelClass: "u"

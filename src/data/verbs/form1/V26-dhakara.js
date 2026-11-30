@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "ذِكْر",
-    "ذِكْرَى"
+    "ذِكْرَى",
+    "تَذْكَار"
+  ],
+
+  masdarNotes: [
+    { ar: "ذِكْر", tr: "dhikr", en: "mentioning; remembrance (of God)" },
+    { ar: "ذِكْرَى", tr: "dhikrā", en: "memory, remembrance; anniversary" },
+    { ar: "تَذْكَار", tr: "tadhkār", en: "remembering; also “souvenir”" }
   ],
 
   activeParticiple: "ذَاكِر",
@@ -104,7 +111,8 @@ export default {
 
     masdar: [
       "ذِكْر",
-      "ذِكْرَى"
+      "ذِكْرَى",
+      "تَذْكَار"
     ],
 
     form1VowelClass: "u"

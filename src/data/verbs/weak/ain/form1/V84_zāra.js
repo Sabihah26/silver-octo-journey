@@ -92,6 +92,10 @@ export default {
     "زِيَارَة"
   ],
 
+  masdarNotes: [
+    { ar: "زِيَارَة", tr: "ziyāra", en: "visit, visiting" }
+  ],
+
   activeParticiple: "زَائِر",
   passiveParticiple: "مَزُور",
 

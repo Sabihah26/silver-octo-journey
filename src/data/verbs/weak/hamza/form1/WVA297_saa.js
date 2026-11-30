@@ -14,7 +14,7 @@ export default {
     "passive-present": "yusāʾu",
 
     masdar1: "sūʾ",
-    masdar2: "masāʾah",
+    masdar2: "masāʾa",
 
     "active-participle": "sayyiʾ",
     "passive-participle": "masūʾ",
@@ -91,6 +91,11 @@ export default {
   masdar: [
     "سُوء",
     "مَسَاءَة"
+  ],
+
+  masdarNotes: [
+    { ar: "سُوء", tr: "sūʾ", en: "evil, badness" },
+    { ar: "مَسَاءَة", tr: "masāʾa", en: "offence, harm" }
   ],
 
   activeParticiple: "سَيِّئ",

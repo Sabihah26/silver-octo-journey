@@ -92,6 +92,10 @@ export default {
     "ضَرْب"
   ],
 
+  masdarNotes: [
+    { ar: "ضَرْب", tr: "ḍarb", en: "hitting, striking; multiplication; kind, type" }
+  ],
+
   activeParticiple: "ضَارِب",
   passiveParticiple: "مَضْرُوب",
 

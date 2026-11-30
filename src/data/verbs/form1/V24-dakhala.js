@@ -14,7 +14,7 @@ export default {
     "passive-present": "yudkhalu",
 
     masdar1: "dukhūl",
-    masdar2: "",
+    masdar2: "madkhal",
 
     "active-participle": "dākhil",
     "passive-participle": "madkhūl",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَدْخُلُ",
 
   masdar: [
-    "دُخُول"
+    "دُخُول",
+    "مَدْخَل"
+  ],
+
+  masdarNotes: [
+    { ar: "دُخُول", tr: "dukhūl", en: "entering, entry" },
+    { ar: "مَدْخَل", tr: "madkhal", en: "entering; also “entrance” (place)" }
   ],
 
   activeParticiple: "دَاخِل",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُدْخَلُ",
 
     masdar: [
-      "دُخُول"
+      "دُخُول",
+      "مَدْخَل"
     ],
 
     form1VowelClass: "u"

@@ -92,6 +92,10 @@ export default {
     "قَضَاء"
   ],
 
+  masdarNotes: [
+    { ar: "قَضَاء", tr: "qaḍāʾ", en: "judiciary; spending (time); carrying out" }
+  ],
+
   activeParticiple: "قَاضٍ",
   passiveParticiple: "مَقْضِيّ",
 

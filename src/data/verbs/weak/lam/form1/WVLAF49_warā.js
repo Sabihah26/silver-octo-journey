@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "wary",
-    masdar2: "wuriyy",
+    masdar2: "",
 
     "active-participle": "wārin",
     "passive-participle": "",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَرِي",
 
   masdar: [
-    "وَرْي",
-    "وُرِيّ"
+    "وَرْي"
+  ],
+
+  masdarNotes: [
+    { ar: "وَرْي", tr: "wary", en: "kindling (of fire)" }
   ],
 
   activeParticiple: "وَارٍ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "وَرْي",
-      "وُرِيّ"
+      "وَرْي"
     ],
 
     form1VowelClass: "i"

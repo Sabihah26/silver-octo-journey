@@ -92,6 +92,10 @@ export default {
     "لُبْس"
   ],
 
+  masdarNotes: [
+    { ar: "لُبْس", tr: "lubs", en: "wearing, putting on" }
+  ],
+
   activeParticiple: "لَابِس",
   passiveParticiple: "مَلْبُوس",
 

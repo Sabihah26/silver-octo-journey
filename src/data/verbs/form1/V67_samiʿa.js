@@ -93,6 +93,11 @@ export default {
     "سَمَاع"
   ],
 
+  masdarNotes: [
+    { ar: "سَمْع", tr: "samʿ", en: "hearing (the sense)" },
+    { ar: "سَمَاع", tr: "samāʿ", en: "hearing, listening" }
+  ],
+
   activeParticiple: "سَامِع",
   passiveParticiple: "مَسْمُوع",
 

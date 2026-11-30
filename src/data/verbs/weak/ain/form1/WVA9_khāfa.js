@@ -14,7 +14,7 @@ export default {
     "passive-present": "yukhāfu",
 
     masdar1: "khawf",
-    masdar2: "khīfah",
+    masdar2: "makhāfa",
 
     "active-participle": "khāʾif",
     "passive-participle": "makhūf",
@@ -90,8 +90,14 @@ export default {
 
   masdar: [
     "خَوْف",
-    "خِيفَة",
-    "مَخَافَة"
+    "مَخَافَة",
+    "خِيفَة"
+  ],
+
+  masdarNotes: [
+    { ar: "خَوْف", tr: "khawf", en: "fear" },
+    { ar: "مَخَافَة", tr: "makhāfa", en: "fear (مَخَافَةَ أَنْ “for fear that”)" },
+    { ar: "خِيفَة", tr: "khīfa", en: "fear, apprehension" }
   ],
 
   activeParticiple: "خَائِف",
@@ -105,8 +111,8 @@ export default {
 
     masdar: [
       "خَوْف",
-      "خِيفَة",
-      "مَخَافَة"
+      "مَخَافَة",
+      "خِيفَة"
     ],
 
     form1VowelClass: "a"

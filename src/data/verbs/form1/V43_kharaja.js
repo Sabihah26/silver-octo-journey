@@ -14,7 +14,7 @@ export default {
     "passive-present": "yukhraju",
 
     masdar1: "khurūj",
-    masdar2: "",
+    masdar2: "makhraj",
 
     "active-participle": "khārij",
     "passive-participle": "",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَخْرُجُ",
 
   masdar: [
-    "خُرُوج"
+    "خُرُوج",
+    "مَخْرَج"
+  ],
+
+  masdarNotes: [
+    { ar: "خُرُوج", tr: "khurūj", en: "going out, exit" },
+    { ar: "مَخْرَج", tr: "makhraj", en: "going out; also “exit” (place)" }
   ],
 
   activeParticiple: "خَارِج",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُخْرَجُ",
 
     masdar: [
-      "خُرُوج"
+      "خُرُوج",
+      "مَخْرَج"
     ],
 
     form1VowelClass: "u"

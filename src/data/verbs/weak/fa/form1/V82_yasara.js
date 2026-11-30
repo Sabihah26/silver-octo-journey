@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "yusr",
-    masdar2: "yasr",
+    masdar2: "yasār",
 
     "active-participle": "yāsir",
     "passive-participle": "",
@@ -90,7 +90,12 @@ export default {
 
   masdar: [
     "يُسْر",
-    "يَسْر"
+    "يَسَار"
+  ],
+
+  masdarNotes: [
+    { ar: "يُسْر", tr: "yusr", en: "ease" },
+    { ar: "يَسَار", tr: "yasār", en: "ease, prosperity" }
   ],
 
   activeParticiple: "يَاسِر",
@@ -104,7 +109,7 @@ export default {
 
     masdar: [
       "يُسْر",
-      "يَسْر"
+      "يَسَار"
     ],
 
     form1VowelClass: "i"

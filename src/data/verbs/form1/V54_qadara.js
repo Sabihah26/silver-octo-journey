@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "قُدْرَة",
-    "قَدْر"
+    "قَدْر",
+    "مَقْدِرَة"
+  ],
+
+  masdarNotes: [
+    { ar: "قُدْرَة", tr: "qudra", en: "ability, power" },
+    { ar: "قَدْر", tr: "qadr", en: "measure, amount; worth" },
+    { ar: "مَقْدِرَة", tr: "maqdira", en: "capability" }
   ],
 
   activeParticiple: "قَادِر",
@@ -104,7 +111,8 @@ export default {
 
     masdar: [
       "قُدْرَة",
-      "قَدْر"
+      "قَدْر",
+      "مَقْدِرَة"
     ],
 
     form1VowelClass: "i"

@@ -13,7 +13,7 @@ export default {
     "passive-past": "ukila",
     "passive-present": "yu'kalu",
 
-    masdar1: "akl",
+    masdar1: "ʾakl",
     masdar2: "",
 
     "active-participle": "ākil",
@@ -90,6 +90,10 @@ export default {
 
   masdar: [
     "أَكْل"
+  ],
+
+  masdarNotes: [
+    { ar: "أَكْل", tr: "ʾakl", en: "eating; food" }
   ],
 
   activeParticiple: "آكِل",

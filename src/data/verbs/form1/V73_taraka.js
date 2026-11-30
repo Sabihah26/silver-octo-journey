@@ -92,6 +92,10 @@ export default {
     "تَرْك"
   ],
 
+  masdarNotes: [
+    { ar: "تَرْك", tr: "tark", en: "leaving, abandoning" }
+  ],
+
   activeParticiple: "تَارِك",
   passiveParticiple: "مَتْرُوك",
 

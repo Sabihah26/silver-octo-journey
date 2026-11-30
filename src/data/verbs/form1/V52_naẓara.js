@@ -14,7 +14,7 @@ export default {
     "passive-present": "yunẓaru",
 
     masdar1: "naẓar",
-    masdar2: "",
+    masdar2: "naẓra",
 
     "active-participle": "nāẓir",
     "passive-participle": "manẓūr",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَنْظُرُ",
 
   masdar: [
-    "نَظَر"
+    "نَظَر",
+    "نَظْرَة"
+  ],
+
+  masdarNotes: [
+    { ar: "نَظَر", tr: "naẓar", en: "looking; sight; consideration" },
+    { ar: "نَظْرَة", tr: "naẓra", en: "a look, glance" }
   ],
 
   activeParticiple: "نَاظِر",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُنْظَرُ",
 
     masdar: [
-      "نَظَر"
+      "نَظَر",
+      "نَظْرَة"
     ],
 
     form1VowelClass: "u"

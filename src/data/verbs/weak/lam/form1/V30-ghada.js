@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "ghuduww",
-    masdar2: "ghadw",
+    masdar2: "",
 
     "active-participle": "ghādin",
     "passive-participle": "",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَغْدُو",
 
   masdar: [
-    "غُدُوّ",
-    "غَدْو"
+    "غُدُوّ"
+  ],
+
+  masdarNotes: [
+    { ar: "غُدُوّ", tr: "ghuduww", en: "going early in the morning" }
   ],
 
   activeParticiple: "غَادٍ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "غُدُوّ",
-      "غَدْو"
+      "غُدُوّ"
     ],
 
     form1VowelClass: "u"

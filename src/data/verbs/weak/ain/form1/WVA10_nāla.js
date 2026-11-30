@@ -93,6 +93,11 @@ export default {
     "مَنَال"
   ],
 
+  masdarNotes: [
+    { ar: "نَيْل", tr: "nayl", en: "obtaining, attaining" },
+    { ar: "مَنَال", tr: "manāl", en: "attainment (سَهْلُ المَنَالِ “easy to obtain”)" }
+  ],
+
   activeParticiple: "نَائِل",
   passiveParticiple: "مَنِيل",
 

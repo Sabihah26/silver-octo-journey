@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "أَمْن",
-    "أَمَان"
+    "أَمَان",
+    "أَمَانَة"
+  ],
+
+  masdarNotes: [
+    { ar: "أَمْن", tr: "ʾamn", en: "safety, security" },
+    { ar: "أَمَان", tr: "ʾamān", en: "safety; protection" },
+    { ar: "أَمَانَة", tr: "ʾamāna", en: "trustworthiness; trust" }
   ],
 
   activeParticiple: "آمِن",
@@ -104,7 +111,8 @@ export default {
 
     masdar: [
       "أَمْن",
-      "أَمَان"
+      "أَمَان",
+      "أَمَانَة"
     ],
 
     form1VowelClass: "a"

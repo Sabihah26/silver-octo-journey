@@ -93,6 +93,11 @@ export default {
     "فَعْل"
   ],
 
+  masdarNotes: [
+    { ar: "فِعْل", tr: "fiʿl", en: "doing; act, deed" },
+    { ar: "فَعْل", tr: "faʿl", en: "doing (rare variant)" }
+  ],
+
   activeParticiple: "فَاعِل",
   passiveParticiple: "مَفْعُول",
 

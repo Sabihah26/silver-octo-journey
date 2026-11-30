@@ -92,6 +92,10 @@ export default {
     "فَتْح"
   ],
 
+  masdarNotes: [
+    { ar: "فَتْح", tr: "fatḥ", en: "opening; conquest" }
+  ],
+
   activeParticiple: "فَاتِح",
   passiveParticiple: "مَفْتُوح",
 

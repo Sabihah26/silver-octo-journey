@@ -92,6 +92,10 @@ export default {
     "ظُهُور"
   ],
 
+  masdarNotes: [
+    { ar: "ظُهُور", tr: "ẓuhūr", en: "appearing, appearance" }
+  ],
+
   activeParticiple: "ظَاهِر",
   passiveParticiple: "",
 

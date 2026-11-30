@@ -92,6 +92,10 @@ export default {
     "عُوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "عُوَاء", tr: "ʿuwāʾ", en: "howling" }
+  ],
+
   activeParticiple: "عَاوٍ",
   passiveParticiple: "مَعْوِيّ",
 

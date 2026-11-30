@@ -93,6 +93,11 @@ export default {
     "وِفَادَة"
   ],
 
+  masdarNotes: [
+    { ar: "وُفُود", tr: "wufūd", en: "arriving (as a delegate)" },
+    { ar: "وِفَادَة", tr: "wifāda", en: "arrival, coming" }
+  ],
+
   activeParticiple: "وَافِد",
   passiveParticiple: "",
 

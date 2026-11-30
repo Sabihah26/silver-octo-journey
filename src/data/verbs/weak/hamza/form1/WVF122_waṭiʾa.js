@@ -14,7 +14,7 @@ export default {
     "passive-present": "yūṭaʾu",
 
     masdar1: "waṭʾ",
-    masdar2: "",
+    masdar2: "waṭʾa",
 
     "active-participle": "wāṭiʾ",
     "passive-participle": "mawṭūʾ",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَطَأُ",
 
   masdar: [
-    "وَطْء"
+    "وَطْء",
+    "وَطْأَة"
+  ],
+
+  masdarNotes: [
+    { ar: "وَطْء", tr: "waṭʾ", en: "treading, stepping on" },
+    { ar: "وَطْأَة", tr: "waṭʾa", en: "pressure, burden (وَطْأَةُ الحَرِّ)" }
   ],
 
   activeParticiple: "وَاطِئ",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُوطَأُ",
 
     masdar: [
-      "وَطْء"
+      "وَطْء",
+      "وَطْأَة"
     ]
   },
 

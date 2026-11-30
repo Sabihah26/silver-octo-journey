@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuskanu",
 
     masdar1: "sakan",
-    masdar2: "sukūn",
+    masdar2: "suknā",
 
     "active-participle": "sākin",
     "passive-participle": "maskūn",
@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "سَكَن",
+    "سُكْنَى",
     "سُكُون"
+  ],
+
+  masdarNotes: [
+    { ar: "سَكَن", tr: "sakan", en: "living, residing; housing" },
+    { ar: "سُكْنَى", tr: "suknā", en: "residence, dwelling" },
+    { ar: "سُكُون", tr: "sukūn", en: "stillness, calm (from سَكَنَ “to be still”)" }
   ],
 
   activeParticiple: "سَاكِن",
@@ -104,6 +111,7 @@ export default {
 
     masdar: [
       "سَكَن",
+      "سُكْنَى",
       "سُكُون"
     ],
 

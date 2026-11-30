@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "ʾadhan",
-    masdar2: "ʾadhāh",
+    masdar2: "ʾadhiyya",
 
     "active-participle": "ʾadhin",
     "passive-participle": "",
@@ -90,8 +90,12 @@ export default {
 
   masdar: [
     "أَذًى",
-    "أَذَاة",
-    "أَذِيَّة"
+    "أَذِيَّة"
+  ],
+
+  masdarNotes: [
+    { ar: "أَذًى", tr: "ʾadhan", en: "harm, hurt" },
+    { ar: "أَذِيَّة", tr: "ʾadhiyya", en: "harm, injury" }
   ],
 
   activeParticiple: "أَذٍ",
@@ -105,8 +109,7 @@ export default {
 
     masdar: [
       "أَذًى",
-      "أَذَاة",
-      "أَذِيَّة"
+      "أَذِيَّة"
     ],
 
     form1VowelClass: "a"

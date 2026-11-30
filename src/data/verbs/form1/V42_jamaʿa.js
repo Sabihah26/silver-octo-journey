@@ -92,6 +92,10 @@ export default {
     "جَمْع"
   ],
 
+  masdarNotes: [
+    { ar: "جَمْع", tr: "jamʿ", en: "gathering, collecting; plural (grammar)" }
+  ],
+
   activeParticiple: "جَامِع",
   passiveParticiple: "مَجْمُوع",
 

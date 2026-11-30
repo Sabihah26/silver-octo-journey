@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuqāmu",
 
     masdar1: "qiyām",
-    masdar2: "qawm",
+    masdar2: "qawma",
 
     "active-participle": "qāʾim",
     "passive-participle": "",
@@ -90,7 +90,12 @@ export default {
 
   masdar: [
     "قِيَام",
-    "قَوْم"
+    "قَوْمَة"
+  ],
+
+  masdarNotes: [
+    { ar: "قِيَام", tr: "qiyām", en: "standing; carrying out (قِيَامٌ بِـ)" },
+    { ar: "قَوْمَة", tr: "qawma", en: "standing up; uprising" }
   ],
 
   activeParticiple: "قَائِم",
@@ -104,7 +109,7 @@ export default {
 
     masdar: [
       "قِيَام",
-      "قَوْم"
+      "قَوْمَة"
     ],
 
     form1VowelClass: "u"

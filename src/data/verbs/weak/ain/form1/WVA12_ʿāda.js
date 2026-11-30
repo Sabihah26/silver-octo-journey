@@ -13,8 +13,8 @@ export default {
     "passive-past": "ʿīda",
     "passive-present": "yuʿādu",
 
-    masdar1: "ʿawd",
-    masdar2: "ʿawda",
+    masdar1: "ʿawda",
+    masdar2: "ʿawd",
 
     "active-participle": "ʿāʾid",
     "passive-participle": "maʿūd",
@@ -89,9 +89,15 @@ export default {
   future_sawfa: "سَوْفَ يَعُودُ",
 
   masdar: [
-    "عَوْد",
     "عَوْدَة",
+    "عَوْد",
     "مَعَاد"
+  ],
+
+  masdarNotes: [
+    { ar: "عَوْدَة", tr: "ʿawda", en: "return, returning" },
+    { ar: "عَوْد", tr: "ʿawd", en: "return (formal)" },
+    { ar: "مَعَاد", tr: "maʿād", en: "return; the Hereafter" }
   ],
 
   activeParticiple: "عَائِد",
@@ -104,8 +110,8 @@ export default {
     passivePresent: "يُعَادُ",
 
     masdar: [
-      "عَوْد",
       "عَوْدَة",
+      "عَوْد",
       "مَعَاد"
     ],
 

@@ -92,6 +92,10 @@ export default {
     "مَشْي"
   ],
 
+  masdarNotes: [
+    { ar: "مَشْي", tr: "mashy", en: "walking" }
+  ],
+
   activeParticiple: "مَاشٍ",
   passiveParticiple: "",
 

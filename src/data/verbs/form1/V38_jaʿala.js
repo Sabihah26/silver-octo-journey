@@ -92,6 +92,10 @@ export default {
     "جَعْل"
   ],
 
+  masdarNotes: [
+    { ar: "جَعْل", tr: "jaʿl", en: "making, putting" }
+  ],
+
   activeParticiple: "جَاعِل",
   passiveParticiple: "مَجْعُول",
 

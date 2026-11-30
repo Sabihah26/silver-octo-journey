@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "ʾithm",
-    masdar2: "",
+    masdar2: "maʾtham",
 
     "active-participle": "ʾāthim",
     "passive-participle": "",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَأْثَمُ",
 
   masdar: [
-    "إِثْم"
+    "إِثْم",
+    "مَأْثَم"
+  ],
+
+  masdarNotes: [
+    { ar: "إِثْم", tr: "ʾithm", en: "sin" },
+    { ar: "مَأْثَم", tr: "maʾtham", en: "sin, wrongdoing" }
   ],
 
   activeParticiple: "آثِم",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "إِثْم"
+      "إِثْم",
+      "مَأْثَم"
     ],
 
     form1VowelClass: "a"

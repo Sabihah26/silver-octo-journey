@@ -92,6 +92,10 @@ export default {
     "رَسْم"
   ],
 
+  masdarNotes: [
+    { ar: "رَسْم", tr: "rasm", en: "drawing; fee (pl. رُسُوم “fees”)" }
+  ],
+
   activeParticiple: "رَاسِم",
   passiveParticiple: "مَرْسُوم",
 

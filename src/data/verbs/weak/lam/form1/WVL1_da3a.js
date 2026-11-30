@@ -14,7 +14,7 @@ export default {
     "passive-present": "yudʿā",
 
     masdar1: "duʿāʾ",
-    masdar2: "daʿwah",
+    masdar2: "daʿwa",
 
     "active-participle": "dāʿin",
     "passive-participle": "madʿū",
@@ -90,6 +90,11 @@ export default {
   masdar: [
     "دُعَاء",
     "دَعْوَة"
+  ],
+
+  masdarNotes: [
+    { ar: "دُعَاء", tr: "duʿāʾ", en: "supplication, prayer" },
+    { ar: "دَعْوَة", tr: "daʿwa", en: "invitation; call" }
   ],
 
   activeParticiple: "دَاعٍ",

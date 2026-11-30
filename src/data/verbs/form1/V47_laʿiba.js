@@ -93,6 +93,11 @@ export default {
     "لَعْب"
   ],
 
+  masdarNotes: [
+    { ar: "لَعِب", tr: "laʿib", en: "playing; play" },
+    { ar: "لَعْب", tr: "laʿb", en: "playing (variant)" }
+  ],
+
   activeParticiple: "لَاعِب",
   passiveParticiple: "مَلْعُوب",
 

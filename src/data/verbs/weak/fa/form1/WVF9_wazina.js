@@ -14,7 +14,7 @@ export default {
     "passive-present": "yūzanu",
 
     masdar1: "wazn",
-    masdar2: "zinah",
+    masdar2: "zina",
 
     "active-participle": "wāzin",
     "passive-participle": "mawzūn",
@@ -91,6 +91,11 @@ export default {
   masdar: [
     "وَزْن",
     "زِنَة"
+  ],
+
+  masdarNotes: [
+    { ar: "وَزْن", tr: "wazn", en: "weighing; weight; pattern (grammar)" },
+    { ar: "زِنَة", tr: "zina", en: "weight" }
   ],
 
   activeParticiple: "وَازِن",

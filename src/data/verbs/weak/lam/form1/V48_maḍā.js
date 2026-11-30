@@ -92,6 +92,10 @@ export default {
     "مُضِيّ"
   ],
 
+  masdarNotes: [
+    { ar: "مُضِيّ", tr: "muḍiyy", en: "passing; going ahead" }
+  ],
+
   activeParticiple: "مَاضٍ",
   passiveParticiple: "",
 

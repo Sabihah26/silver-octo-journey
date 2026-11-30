@@ -13,8 +13,8 @@ export default {
     "passive-past": "ʾulifa",
     "passive-present": "yuʾlafu",
 
-    masdar1: "ʾilf",
-    masdar2: "ʾulfa",
+    masdar1: "ʾulfa",
+    masdar2: "ʾilf",
 
     "active-participle": "ʾālif",
     "passive-participle": "maʾlūf",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَأْلَفُ",
 
   masdar: [
-    "إِلْف",
-    "أُلْفَة"
+    "أُلْفَة",
+    "إِلْف"
+  ],
+
+  masdarNotes: [
+    { ar: "أُلْفَة", tr: "ʾulfa", en: "familiarity, intimacy" },
+    { ar: "إِلْف", tr: "ʾilf", en: "familiarity" }
   ],
 
   activeParticiple: "آلِف",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُؤْلَفُ",
 
     masdar: [
-      "إِلْف",
-      "أُلْفَة"
+      "أُلْفَة",
+      "إِلْف"
     ],
 
     form1VowelClass: "a"

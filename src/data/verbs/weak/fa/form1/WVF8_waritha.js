@@ -13,8 +13,8 @@ export default {
     "passive-past": "wuritha",
     "passive-present": "yūrathu",
 
-    masdar1: "wirāthah",
-    masdar2: "mīrāth",
+    masdar1: "ʾirth",
+    masdar2: "wirātha",
 
     "active-participle": "wārith",
     "passive-participle": "mawrūth",
@@ -89,8 +89,15 @@ export default {
   future_sawfa: "سَوْفَ يَرِثُ",
 
   masdar: [
+    "إِرْث",
     "وِرَاثَة",
     "مِيرَاث"
+  ],
+
+  masdarNotes: [
+    { ar: "إِرْث", tr: "ʾirth", en: "inheritance" },
+    { ar: "وِرَاثَة", tr: "wirātha", en: "inheriting; heredity" },
+    { ar: "مِيرَاث", tr: "mīrāth", en: "inheritance, legacy" }
   ],
 
   activeParticiple: "وَارِث",
@@ -103,6 +110,7 @@ export default {
     passivePresent: "يُورَثُ",
 
     masdar: [
+      "إِرْث",
       "وِرَاثَة",
       "مِيرَاث"
     ],

@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَنْأَى",
 
   masdar: [
-    "نَأْيًا",
     "نَأْي"
+  ],
+
+  masdarNotes: [
+    { ar: "نَأْي", tr: "naʾy", en: "distance, keeping away" }
   ],
 
   activeParticiple: "نَاءٍ",
@@ -103,7 +106,6 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "نَأْيًا",
       "نَأْي"
     ],
 

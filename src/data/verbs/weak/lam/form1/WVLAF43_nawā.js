@@ -92,6 +92,10 @@ export default {
     "نِيَّة"
   ],
 
+  masdarNotes: [
+    { ar: "نِيَّة", tr: "niyya", en: "intention" }
+  ],
+
   activeParticiple: "نَاوٍ",
   passiveParticiple: "مَنْوِيّ",
 

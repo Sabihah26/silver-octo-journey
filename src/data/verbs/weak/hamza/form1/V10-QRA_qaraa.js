@@ -13,8 +13,8 @@ export default {
     "passive-past": "quri'a",
     "passive-present": "yuqra'u",
 
-    masdar1: "qirā'ah",
-    masdar2: "",
+    masdar1: "qirāʾa",
+    masdar2: "qurʾān",
 
     "active-participle": "qāri'",
     "passive-participle": "maqrū'",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَقْرَأُ",
 
   masdar: [
-    "قِرَاءَة"
+    "قِرَاءَة",
+    "قُرْآن"
+  ],
+
+  masdarNotes: [
+    { ar: "قِرَاءَة", tr: "qirāʾa", en: "reading; recitation" },
+    { ar: "قُرْآن", tr: "qurʾān", en: "recitation; the Qur'an" }
   ],
 
   activeParticiple: "قَارِئ",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُقْرَأُ",
 
     masdar: [
-      "قِرَاءَة"
+      "قِرَاءَة",
+      "قُرْآن"
     ],
 
     form1VowelClass: "a"

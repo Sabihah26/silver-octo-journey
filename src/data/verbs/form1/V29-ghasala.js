@@ -93,6 +93,11 @@ export default {
     "غُسْل"
   ],
 
+  masdarNotes: [
+    { ar: "غَسْل", tr: "ghasl", en: "washing" },
+    { ar: "غُسْل", tr: "ghusl", en: "ritual full-body washing" }
+  ],
+
   activeParticiple: "غَاسِل",
   passiveParticiple: "مَغْسُول",
 

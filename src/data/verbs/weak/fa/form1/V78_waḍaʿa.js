@@ -92,6 +92,10 @@ export default {
     "وَضْع"
   ],
 
+  masdarNotes: [
+    { ar: "وَضْع", tr: "waḍʿ", en: "putting, placing; situation, status" }
+  ],
+
   activeParticiple: "وَاضِع",
   passiveParticiple: "مَوْضُوع",
 

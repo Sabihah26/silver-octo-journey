@@ -14,7 +14,7 @@ export default {
     "passive-present": "yudhhabu",
 
     masdar1: "dhahāb",
-    masdar2: "",
+    masdar2: "dhuhūb",
 
     "active-participle": "dhāhib",
     "passive-participle": "madhḥūb",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَذْهَبُ",
 
   masdar: [
-    "ذَهَاب"
+    "ذَهَاب",
+    "ذُهُوب"
+  ],
+
+  masdarNotes: [
+    { ar: "ذَهَاب", tr: "dhahāb", en: "going, departure" },
+    { ar: "ذُهُوب", tr: "dhuhūb", en: "going (less common)" }
   ],
 
   activeParticiple: "ذَاهِب",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "ذَهَاب"
+      "ذَهَاب",
+      "ذُهُوب"
     ],
 
     form1VowelClass: "a"

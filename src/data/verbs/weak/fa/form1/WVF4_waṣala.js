@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "وُصُول",
-    "وَصْل"
+    "وَصْل",
+    "صِلَة"
+  ],
+
+  masdarNotes: [
+    { ar: "وُصُول", tr: "wuṣūl", en: "arrival" },
+    { ar: "وَصْل", tr: "waṣl", en: "connecting, linking; receipt" },
+    { ar: "صِلَة", tr: "ṣila", en: "link, connection" }
   ],
 
   activeParticiple: "وَاصِل",
@@ -104,7 +111,8 @@ export default {
 
     masdar: [
       "وُصُول",
-      "وَصْل"
+      "وَصْل",
+      "صِلَة"
     ],
 
     form1VowelClass: "i"

@@ -14,7 +14,7 @@ export default {
     "passive-present": "yūfā",
 
     masdar1: "wafāʾ",
-    masdar2: "wafyan",
+    masdar2: "",
 
     "active-participle": "wāfin",
     "passive-participle": "mawfiyy",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَفِي",
 
   masdar: [
-    "وَفَاء",
-    "وَفْي"
+    "وَفَاء"
+  ],
+
+  masdarNotes: [
+    { ar: "وَفَاء", tr: "wafāʾ", en: "loyalty; fulfilment (of a promise)" }
   ],
 
   activeParticiple: "وَافٍ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "يُوفَى",
 
     masdar: [
-      "وَفَاء",
-      "وَفْي"
+      "وَفَاء"
     ]
   },
 

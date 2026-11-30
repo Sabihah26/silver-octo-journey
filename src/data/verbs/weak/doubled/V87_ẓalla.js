@@ -92,6 +92,10 @@ export default {
     "ظُلُول"
   ],
 
+  masdarNotes: [
+    { ar: "ظُلُول", tr: "ẓulūl", en: "remaining, continuing" }
+  ],
+
   activeParticiple: "ظَالّ",
   passiveParticiple: "",
 

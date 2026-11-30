@@ -92,6 +92,10 @@ export default {
     "نُزُول"
   ],
 
+  masdarNotes: [
+    { ar: "نُزُول", tr: "nuzūl", en: "descending, getting off; staying" }
+  ],
+
   activeParticiple: "نَازِل",
   passiveParticiple: "",
 

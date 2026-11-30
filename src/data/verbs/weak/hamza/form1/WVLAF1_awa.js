@@ -13,8 +13,8 @@ export default {
     "passive-past": "ʾuwiya",
     "passive-present": "yūwā",
 
-    masdar1: "ʾawyan",
-    masdar2: "maʾwā",
+    masdar1: "maʾwan",
+    masdar2: "ʾuwiyy",
 
     "active-participle": "āwin",
     "passive-participle": "maʾwiyy",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَأْوِي",
 
   masdar: [
-    "أَوْيًا",
-    "مَأْوًى"
+    "مَأْوًى",
+    "أُوِيّ"
+  ],
+
+  masdarNotes: [
+    { ar: "مَأْوًى", tr: "maʾwan", en: "shelter, refuge" },
+    { ar: "أُوِيّ", tr: "ʾuwiyy", en: "taking shelter" }
   ],
 
   activeParticiple: "آوٍ",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُؤْوَى",
 
     masdar: [
-      "أَوْيًا",
-      "مَأْوًى"
+      "مَأْوًى",
+      "أُوِيّ"
     ],
 
     form1VowelClass: "i"

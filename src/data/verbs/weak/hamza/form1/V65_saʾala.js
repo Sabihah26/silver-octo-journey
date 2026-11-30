@@ -93,6 +93,11 @@ export default {
     "مَسْأَلَة"
   ],
 
+  masdarNotes: [
+    { ar: "سُؤَال", tr: "suʾāl", en: "question, asking" },
+    { ar: "مَسْأَلَة", tr: "masʾala", en: "question, issue, problem" }
+  ],
+
   activeParticiple: "سَائِل",
   passiveParticiple: "مَسْؤُول",
 

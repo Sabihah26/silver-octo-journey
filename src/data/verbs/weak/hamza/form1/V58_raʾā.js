@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "رُؤْيَة",
-    "رَأْي"
+    "رَأْي",
+    "رُؤْيَا"
+  ],
+
+  masdarNotes: [
+    { ar: "رُؤْيَة", tr: "ruʾya", en: "seeing, sight; vision" },
+    { ar: "رَأْي", tr: "raʾy", en: "opinion, view" },
+    { ar: "رُؤْيَا", tr: "ruʾyā", en: "dream, vision (in sleep)" }
   ],
 
   activeParticiple: "رَاءٍ",
@@ -104,7 +111,8 @@ export default {
 
     masdar: [
       "رُؤْيَة",
-      "رَأْي"
+      "رَأْي",
+      "رُؤْيَا"
     ],
 
     form1VowelClass: "a"

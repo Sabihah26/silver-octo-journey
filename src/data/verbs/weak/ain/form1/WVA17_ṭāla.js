@@ -92,6 +92,10 @@ export default {
     "طُول"
   ],
 
+  masdarNotes: [
+    { ar: "طُول", tr: "ṭūl", en: "length; tallness" }
+  ],
+
   activeParticiple: "طَوِيل",
   passiveParticiple: "مَطُول",
 

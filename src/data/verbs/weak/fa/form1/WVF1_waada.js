@@ -14,7 +14,7 @@ export default {
     "passive-present": "yūʿadu",
 
     masdar1: "waʿd",
-    masdar2: "",
+    masdar2: "mawʿid",
 
     "active-participle": "wāʿid",
     "passive-participle": "mawʿūd",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَعِدُ",
 
   masdar: [
-    "وَعْد"
+    "وَعْد",
+    "مَوْعِد"
+  ],
+
+  masdarNotes: [
+    { ar: "وَعْد", tr: "waʿd", en: "promise (pl. وُعُود)" },
+    { ar: "مَوْعِد", tr: "mawʿid", en: "appointment" }
   ],
 
   activeParticiple: "وَاعِد",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُوعَدُ",
 
     masdar: [
-      "وَعْد"
+      "وَعْد",
+      "مَوْعِد"
     ]
   },
 

@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuʾtā",
 
     masdar1: "ʾityān",
-    masdar2: "ʾaty",
+    masdar2: "",
 
     "active-participle": "ʾātin",
     "passive-participle": "maʾtiyy",
@@ -90,6 +90,10 @@ export default {
 
   masdar: [
     "إِتْيَان"
+  ],
+
+  masdarNotes: [
+    { ar: "إِتْيَان", tr: "ʾityān", en: "coming; doing (إِتْيَانٌ بِـ)" }
   ],
 
   activeParticiple: "آتٍ",

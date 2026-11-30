@@ -13,8 +13,8 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "ʾawl",
-    masdar2: "maʾāl",
+    masdar1: "maʾāl",
+    masdar2: "ʾawl",
 
     "active-participle": "ʾāʾil",
     "passive-participle": "",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَؤُولُ",
 
   masdar: [
-    "أَوْل",
-    "مَآل"
+    "مَآل",
+    "أَوْل"
+  ],
+
+  masdarNotes: [
+    { ar: "مَآل", tr: "maʾāl", en: "outcome, end result" },
+    { ar: "أَوْل", tr: "ʾawl", en: "returning (classical)" }
   ],
 
   activeParticiple: "آئِل",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "أَوْل",
-      "مَآل"
+      "مَآل",
+      "أَوْل"
     ],
 
     form1VowelClass: "u"

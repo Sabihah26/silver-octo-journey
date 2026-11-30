@@ -92,6 +92,10 @@ export default {
     "بِنَاء"
   ],
 
+  masdarNotes: [
+    { ar: "بِنَاء", tr: "bināʾ", en: "building, construction" }
+  ],
+
   activeParticiple: "بَانٍ",
   passiveParticiple: "مَبْنِيّ",
 

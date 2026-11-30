@@ -92,6 +92,10 @@ export default {
     "بَيْض"
   ],
 
+  masdarNotes: [
+    { ar: "بَيْض", tr: "bayḍ", en: "laying eggs; eggs" }
+  ],
+
   activeParticiple: "بَائِض",
   passiveParticiple: "مَبِيض",
 

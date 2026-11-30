@@ -93,6 +93,11 @@ export default {
     "جَرَيَان"
   ],
 
+  masdarNotes: [
+    { ar: "جَرْي", tr: "jary", en: "running" },
+    { ar: "جَرَيَان", tr: "jarayān", en: "flowing, flow" }
+  ],
+
   activeParticiple: "جَارٍ",
   passiveParticiple: "",
 

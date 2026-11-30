@@ -13,8 +13,8 @@ export default {
     "passive-past": "hudiya",
     "passive-present": "yuhdā",
 
-    masdar1: "hudā",
-    masdar2: "hidāyah",
+    masdar1: "hidāya",
+    masdar2: "hudan",
 
     "active-participle": "hādin",
     "passive-participle": "mahdiyy",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَهْدِي",
 
   masdar: [
-    "هُدًى",
-    "هِدَايَة"
+    "هِدَايَة",
+    "هُدًى"
+  ],
+
+  masdarNotes: [
+    { ar: "هِدَايَة", tr: "hidāya", en: "guidance" },
+    { ar: "هُدًى", tr: "hudan", en: "guidance (Qur'anic)" }
   ],
 
   activeParticiple: "هَادٍ",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُهْدَى",
 
     masdar: [
-      "هُدًى",
-      "هِدَايَة"
+      "هِدَايَة",
+      "هُدًى"
     ]
   },
 

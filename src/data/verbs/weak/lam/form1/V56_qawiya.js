@@ -92,6 +92,10 @@ export default {
     "قُوَّة"
   ],
 
+  masdarNotes: [
+    { ar: "قُوَّة", tr: "quwwa", en: "strength, power" }
+  ],
+
   activeParticiple: "قَاوٍ",
   passiveParticiple: "",
 

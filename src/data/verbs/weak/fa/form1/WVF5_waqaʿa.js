@@ -90,8 +90,12 @@ export default {
 
   masdar: [
     "وُقُوع",
-    "وَقْع",
-    "وَقِيعَة"
+    "وَقْع"
+  ],
+
+  masdarNotes: [
+    { ar: "وُقُوع", tr: "wuqūʿ", en: "falling, occurring" },
+    { ar: "وَقْع", tr: "waqʿ", en: "impact, effect" }
   ],
 
   activeParticiple: "وَاقِع",
@@ -105,8 +109,7 @@ export default {
 
     masdar: [
       "وُقُوع",
-      "وَقْع",
-      "وَقِيعَة"
+      "وَقْع"
     ],
 
     form1VowelClass: "a"

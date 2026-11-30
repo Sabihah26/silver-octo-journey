@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "sujūd",
-    masdar2: "",
+    masdar2: "sajda",
 
     "active-participle": "sājid",
     "passive-participle": "",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَسْجُدُ",
 
   masdar: [
-    "سُجُود"
+    "سُجُود",
+    "سَجْدَة"
+  ],
+
+  masdarNotes: [
+    { ar: "سُجُود", tr: "sujūd", en: "prostrating (in prayer)" },
+    { ar: "سَجْدَة", tr: "sajda", en: "a single prostration" }
   ],
 
   activeParticiple: "سَاجِد",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "سُجُود"
+      "سُجُود",
+      "سَجْدَة"
     ],
 
     form1VowelClass: "u"

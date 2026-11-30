@@ -93,6 +93,11 @@ export default {
     "صِيَام"
   ],
 
+  masdarNotes: [
+    { ar: "صَوْم", tr: "ṣawm", en: "fasting" },
+    { ar: "صِيَام", tr: "ṣiyām", en: "fasting (esp. Ramadan)" }
+  ],
+
   activeParticiple: "صَائِم",
   passiveParticiple: "",
 

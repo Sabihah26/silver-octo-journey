@@ -93,6 +93,11 @@ export default {
     "وَقْف"
   ],
 
+  masdarNotes: [
+    { ar: "وُقُوف", tr: "wuqūf", en: "standing, stopping" },
+    { ar: "وَقْف", tr: "waqf", en: "stopping; religious endowment" }
+  ],
+
   activeParticiple: "وَاقِف",
   passiveParticiple: "مَوْقُوف",
 

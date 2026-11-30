@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "baqāʾ",
-    masdar2: "baqy",
+    masdar2: "",
 
     "active-participle": "bāqin",
     "passive-participle": "",
@@ -90,6 +90,10 @@ export default {
 
   masdar: [
     "بَقَاء"
+  ],
+
+  masdarNotes: [
+    { ar: "بَقَاء", tr: "baqāʾ", en: "staying, remaining; survival" }
   ],
 
   activeParticiple: "بَاقٍ",

@@ -13,8 +13,8 @@ export default {
     "passive-past": "ṣīra",
     "passive-present": "yuṣāru",
 
-    masdar1: "ṣayr",
-    masdar2: "ṣayrūrah",
+    masdar1: "ṣayrūra",
+    masdar2: "maṣīr",
 
     "active-participle": "ṣāʾir",
     "passive-participle": "",
@@ -89,9 +89,15 @@ export default {
   future_sawfa: "سَوْفَ يَصِيرُ",
 
   masdar: [
-    "صَيْر",
     "صَيْرُورَة",
-    "مَصِير"
+    "مَصِير",
+    "صَيْر"
+  ],
+
+  masdarNotes: [
+    { ar: "صَيْرُورَة", tr: "ṣayrūra", en: "becoming, process" },
+    { ar: "مَصِير", tr: "maṣīr", en: "fate, destiny" },
+    { ar: "صَيْر", tr: "ṣayr", en: "becoming (rare)" }
   ],
 
   activeParticiple: "صَائِر",
@@ -104,9 +110,9 @@ export default {
     passivePresent: "يُصَارُ",
 
     masdar: [
-      "صَيْر",
       "صَيْرُورَة",
-      "مَصِير"
+      "مَصِير",
+      "صَيْر"
     ],
 
     form1VowelClass: "i"

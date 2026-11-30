@@ -92,6 +92,10 @@ export default {
     "نِسْيَان"
   ],
 
+  masdarNotes: [
+    { ar: "نِسْيَان", tr: "nisyān", en: "forgetting, forgetfulness" }
+  ],
+
   activeParticiple: "نَاسٍ",
   passiveParticiple: "مَنْسِيّ",
 

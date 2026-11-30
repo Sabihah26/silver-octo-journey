@@ -14,7 +14,7 @@ export default {
     "passive-present": "",
 
     masdar1: "yaʾs",
-    masdar2: "yaʾāsah",
+    masdar2: "",
 
     "active-participle": "yāʾis",
     "passive-participle": "",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَيْأَسُ",
 
   masdar: [
-    "يَأْس",
-    "يَآسَة"
+    "يَأْس"
+  ],
+
+  masdarNotes: [
+    { ar: "يَأْس", tr: "yaʾs", en: "despair" }
   ],
 
   activeParticiple: "يَائِس",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "يَأْس",
-      "يَآسَة"
+      "يَأْس"
     ]
   },
 

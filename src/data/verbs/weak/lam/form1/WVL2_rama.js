@@ -92,6 +92,10 @@ export default {
     "رَمْي"
   ],
 
+  masdarNotes: [
+    { ar: "رَمْي", tr: "ramy", en: "throwing, shooting" }
+  ],
+
   activeParticiple: "رَامٍ",
   passiveParticiple: "مَرْمِيّ",
 

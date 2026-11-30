@@ -13,8 +13,8 @@ export default {
     "passive-past": "shurika",
     "passive-present": "yushraku",
 
-    masdar1: "shirk",
-    masdar2: "shirka",
+    masdar1: "shirka",
+    masdar2: "sharika",
 
     "active-participle": "shārik",
     "passive-participle": "mashrūk",
@@ -89,8 +89,15 @@ export default {
   future_sawfa: "سَوْفَ يَشْرَكُ",
 
   masdar: [
-    "شِرْك",
-    "شِرْكَة"
+    "شِرْكَة",
+    "شَرِكَة",
+    "شِرْك"
+  ],
+
+  masdarNotes: [
+    { ar: "شِرْكَة", tr: "shirka", en: "partnership, sharing" },
+    { ar: "شَرِكَة", tr: "sharika", en: "company (business)" },
+    { ar: "شِرْك", tr: "shirk", en: "associating partners with God" }
   ],
 
   activeParticiple: "شَارِك",
@@ -103,8 +110,9 @@ export default {
     passivePresent: "يُشْرَكُ",
 
     masdar: [
-      "شِرْك",
-      "شِرْكَة"
+      "شِرْكَة",
+      "شَرِكَة",
+      "شِرْك"
     ],
 
     form1VowelClass: "a"

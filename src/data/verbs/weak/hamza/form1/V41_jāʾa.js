@@ -14,7 +14,7 @@ export default {
     "passive-present": "yujāʾu",
 
     masdar1: "majīʾ",
-    masdar2: "jayʾa",
+    masdar2: "",
 
     "active-participle": "jāʾin",
     "passive-participle": "",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَجِيءُ",
 
   masdar: [
-    "مَجِيء",
-    "جَيْئَة"
+    "مَجِيء"
+  ],
+
+  masdarNotes: [
+    { ar: "مَجِيء", tr: "majīʾ", en: "coming, arrival" }
   ],
 
   activeParticiple: "جَاءٍ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "يُجَاءُ",
 
     masdar: [
-      "مَجِيء",
-      "جَيْئَة"
+      "مَجِيء"
     ],
 
     form1VowelClass: "i"

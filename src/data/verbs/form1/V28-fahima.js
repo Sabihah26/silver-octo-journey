@@ -92,6 +92,10 @@ export default {
     "فَهْم"
   ],
 
+  masdarNotes: [
+    { ar: "فَهْم", tr: "fahm", en: "understanding, comprehension" }
+  ],
+
   activeParticiple: "فَاهِم",
   passiveParticiple: "مَفْهُوم",
 

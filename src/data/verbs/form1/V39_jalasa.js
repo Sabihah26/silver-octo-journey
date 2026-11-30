@@ -14,7 +14,7 @@ export default {
     "passive-present": "yujlasu",
 
     masdar1: "julūs",
-    masdar2: "",
+    masdar2: "jalsa",
 
     "active-participle": "jālis",
     "passive-participle": "majlūs",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَجْلِسُ",
 
   masdar: [
-    "جُلُوس"
+    "جُلُوس",
+    "جَلْسَة"
+  ],
+
+  masdarNotes: [
+    { ar: "جُلُوس", tr: "julūs", en: "sitting" },
+    { ar: "جَلْسَة", tr: "jalsa", en: "a sitting; session, meeting" }
   ],
 
   activeParticiple: "جَالِس",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُجْلَسُ",
 
     masdar: [
-      "جُلُوس"
+      "جُلُوس",
+      "جَلْسَة"
     ],
 
     form1VowelClass: "i"

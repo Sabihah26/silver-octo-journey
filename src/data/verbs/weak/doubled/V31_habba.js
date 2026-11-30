@@ -13,8 +13,8 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "habb",
-    masdar2: "hubūb",
+    masdar1: "hubūb",
+    masdar2: "habb",
 
     "active-participle": "hābb",
     "passive-participle": "",
@@ -89,9 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَهُبُّ",
 
   masdar: [
-    "هَبّ",
     "هُبُوب",
-    "هَبِيب"
+    "هَبّ"
+  ],
+
+  masdarNotes: [
+    { ar: "هُبُوب", tr: "hubūb", en: "blowing (of wind)" },
+    { ar: "هَبّ", tr: "habb", en: "rising, blowing" }
   ],
 
   activeParticiple: "هَابّ",
@@ -104,9 +108,8 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "هَبّ",
       "هُبُوب",
-      "هَبِيب"
+      "هَبّ"
     ]
   },
 

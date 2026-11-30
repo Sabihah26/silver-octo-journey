@@ -13,7 +13,7 @@ export default {
     "passive-past": "shīʾa",
     "passive-present": "yushāʾu",
 
-    masdar1: "mashīʾah",
+    masdar1: "mashīʾa",
     masdar2: "shayʾ",
 
     "active-participle": "shāʾin",
@@ -91,6 +91,11 @@ export default {
   masdar: [
     "مَشِيئَة",
     "شَيْء"
+  ],
+
+  masdarNotes: [
+    { ar: "مَشِيئَة", tr: "mashīʾa", en: "will, wish (esp. God's will)" },
+    { ar: "شَيْء", tr: "shayʾ", en: "willing (original masdar); now “thing”" }
   ],
 
   activeParticiple: "شَاءٍ",

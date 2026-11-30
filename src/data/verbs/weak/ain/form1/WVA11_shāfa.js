@@ -13,7 +13,7 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "shōf",
+    masdar1: "shawf",
     masdar2: "",
 
     "active-participle": "shāyif",
@@ -89,7 +89,11 @@ export default {
   future_sawfa: "رَحْ يِشُوف",
 
   masdar: [
-    "شُوف"
+    "شَوْف"
+  ],
+
+  masdarNotes: [
+    { ar: "شَوْف", tr: "shawf", en: "seeing, looking" }
   ],
 
   activeParticiple: "شَايِف",
@@ -102,7 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "شُوف"
+      "شَوْف"
     ],
 
     form1VowelClass: "u"

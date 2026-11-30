@@ -14,7 +14,7 @@ export default {
     "passive-present": "yusāru",
 
     masdar1: "sayr",
-    masdar2: "sayrūrah",
+    masdar2: "masīr",
 
     "active-participle": "sāʾir",
     "passive-participle": "masīr",
@@ -90,8 +90,14 @@ export default {
 
   masdar: [
     "سَيْر",
-    "سَيْرُورَة",
-    "مَسِير"
+    "مَسِير",
+    "مَسِيرَة"
+  ],
+
+  masdarNotes: [
+    { ar: "سَيْر", tr: "sayr", en: "walking, going; traffic flow" },
+    { ar: "مَسِير", tr: "masīr", en: "march, journey" },
+    { ar: "مَسِيرَة", tr: "masīra", en: "march, procession; career" }
   ],
 
   activeParticiple: "سَائِر",
@@ -105,8 +111,8 @@ export default {
 
     masdar: [
       "سَيْر",
-      "سَيْرُورَة",
-      "مَسِير"
+      "مَسِير",
+      "مَسِيرَة"
     ],
 
     form1VowelClass: "i"

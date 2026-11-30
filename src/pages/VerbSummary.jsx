@@ -241,6 +241,21 @@ export default function VerbSummary() {
               </button>
             </td>
           </tr>
+
+          {Array.isArray(verb.masdarNotes) && verb.masdarNotes.length > 0 && (
+            <tr>
+              <td style={styles.label}>Masdars &amp; meanings</td>
+              <td style={styles.value}>
+                {verb.masdarNotes.map((m, i) => (
+                  <div key={i} style={{ marginBottom: "6px" }}>
+                    <span style={{ fontSize: "1.15em" }}>{m.ar}</span>
+                    {m.tr && <em style={{ marginLeft: "8px" }}>{m.tr}</em>}
+                    {m.en && <span> — {m.en}</span>}
+                  </div>
+                ))}
+              </td>
+            </tr>
+          )}
         </tbody>
       </table>
 

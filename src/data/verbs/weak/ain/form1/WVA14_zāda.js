@@ -13,8 +13,8 @@ export default {
     "passive-past": "zīda",
     "passive-present": "yuzādu",
 
-    masdar1: "ziyādah",
-    masdar2: "",
+    masdar1: "ziyāda",
+    masdar2: "zayd",
 
     "active-participle": "zāʾid",
     "passive-participle": "mazīd",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَزِيدُ",
 
   masdar: [
-    "زِيَادَة"
+    "زِيَادَة",
+    "زَيْد"
+  ],
+
+  masdarNotes: [
+    { ar: "زِيَادَة", tr: "ziyāda", en: "increase, addition" },
+    { ar: "زَيْد", tr: "zayd", en: "increase (classical)" }
   ],
 
   activeParticiple: "زَائِد",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُزَادُ",
 
     masdar: [
-      "زِيَادَة"
+      "زِيَادَة",
+      "زَيْد"
     ],
 
     form1VowelClass: "i"

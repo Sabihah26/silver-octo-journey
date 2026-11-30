@@ -92,6 +92,10 @@ export default {
     "هَرْج"
   ],
 
+  masdarNotes: [
+    { ar: "هَرْج", tr: "harj", en: "confusion, commotion" }
+  ],
+
   activeParticiple: "هَارِج",
   passiveParticiple: "",
 

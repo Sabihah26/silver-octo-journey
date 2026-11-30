@@ -13,8 +13,8 @@ export default {
     "passive-past": "wushiya",
     "passive-present": "yūshā",
 
-    masdar1: "washy",
-    masdar2: "wishāyah",
+    masdar1: "wishāya",
+    masdar2: "washy",
 
     "active-participle": "wāshin",
     "passive-participle": "mawshiyy",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَشِي",
 
   masdar: [
-    "وَشْي",
-    "وِشَايَة"
+    "وِشَايَة",
+    "وَشْي"
+  ],
+
+  masdarNotes: [
+    { ar: "وِشَايَة", tr: "wishāya", en: "slander, informing on someone" },
+    { ar: "وَشْي", tr: "washy", en: "embroidery, decoration" }
   ],
 
   activeParticiple: "وَاشٍ",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُوشَى",
 
     masdar: [
-      "وَشْي",
-      "وِشَايَة"
+      "وِشَايَة",
+      "وَشْي"
     ]
   },
 

@@ -93,6 +93,11 @@ export default {
     "صِفَة"
   ],
 
+  masdarNotes: [
+    { ar: "وَصْف", tr: "waṣf", en: "description" },
+    { ar: "صِفَة", tr: "ṣifa", en: "quality, attribute; adjective" }
+  ],
+
   activeParticiple: "وَاصِف",
   passiveParticiple: "مَوْصُوف",
 

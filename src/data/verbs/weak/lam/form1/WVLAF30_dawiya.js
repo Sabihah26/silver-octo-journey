@@ -13,7 +13,7 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "dawan",
+    masdar1: "dawiyy",
     masdar2: "",
 
     "active-participle": "dawin",
@@ -89,7 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَدْوَى",
 
   masdar: [
-    "دَوًى"
+    "دَوِيّ"
+  ],
+
+  masdarNotes: [
+    { ar: "دَوِيّ", tr: "dawiyy", en: "rumble, roar" }
   ],
 
   activeParticiple: "دَوٍ",
@@ -102,7 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "دَوًى"
+      "دَوِيّ"
     ]
   },
 

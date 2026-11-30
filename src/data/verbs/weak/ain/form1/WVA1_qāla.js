@@ -91,7 +91,13 @@ export default {
   masdar: [
     "قَوْل",
     "مَقَال",
-    "مَقَالَة"
+    "قِيل"
+  ],
+
+  masdarNotes: [
+    { ar: "قَوْل", tr: "qawl", en: "saying, statement" },
+    { ar: "مَقَال", tr: "maqāl", en: "saying, speech" },
+    { ar: "قِيل", tr: "qīl", en: "talk (قِيلَ وَقَالَ “gossip”)" }
   ],
 
   activeParticiple: "قَائِل",
@@ -106,7 +112,7 @@ export default {
     masdar: [
       "قَوْل",
       "مَقَال",
-      "مَقَالَة"
+      "قِيل"
     ],
 
     form1VowelClass: "u"

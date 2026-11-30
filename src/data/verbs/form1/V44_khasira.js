@@ -90,7 +90,14 @@ export default {
 
   masdar: [
     "خَسَارَة",
-    "خُسْرَان"
+    "خُسْرَان",
+    "خُسْر"
+  ],
+
+  masdarNotes: [
+    { ar: "خَسَارَة", tr: "khasāra", en: "loss (pl. خَسَائِر)" },
+    { ar: "خُسْرَان", tr: "khusrān", en: "loss, ruin (formal, Qur'anic)" },
+    { ar: "خُسْر", tr: "khusr", en: "loss (Qur'anic)" }
   ],
 
   activeParticiple: "خَاسِر",
@@ -104,7 +111,8 @@ export default {
 
     masdar: [
       "خَسَارَة",
-      "خُسْرَان"
+      "خُسْرَان",
+      "خُسْر"
     ],
 
     form1VowelClass: "a"

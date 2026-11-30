@@ -93,6 +93,11 @@ export default {
     "زِرَاعَة"
   ],
 
+  masdarNotes: [
+    { ar: "زَرْع", tr: "zarʿ", en: "planting, sowing; crops" },
+    { ar: "زِرَاعَة", tr: "zirāʿa", en: "agriculture, farming" }
+  ],
+
   activeParticiple: "زَارِع",
   passiveParticiple: "مَزْرُوع",
 

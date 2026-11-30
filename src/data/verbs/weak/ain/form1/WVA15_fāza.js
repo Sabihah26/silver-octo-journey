@@ -93,6 +93,11 @@ export default {
     "مَفَاز"
   ],
 
+  masdarNotes: [
+    { ar: "فَوْز", tr: "fawz", en: "winning, victory" },
+    { ar: "مَفَاز", tr: "mafāz", en: "success, triumph (Qur'anic)" }
+  ],
+
   activeParticiple: "فَائِز",
   passiveParticiple: "مَفُوز",
 

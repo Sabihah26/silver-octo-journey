@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuwaddu",
 
     masdar1: "wudd",
-    masdar2: "mawaddah",
+    masdar2: "mawadda",
 
     "active-participle": "wādd",
     "passive-participle": "mawdūd",
@@ -90,7 +90,12 @@ export default {
 
   masdar: [
     "وُدّ",
-    "مَوَدَّة"
+    "مَوَدَّة"
+  ],
+
+  masdarNotes: [
+    { ar: "وُدّ", tr: "wudd", en: "love, affection" },
+    { ar: "مَوَدَّة", tr: "mawadda", en: "affection, friendship" }
   ],
 
   activeParticiple: "وَادّ",
@@ -104,7 +109,7 @@ export default {
 
     masdar: [
       "وُدّ",
-      "مَوَدَّة"
+      "مَوَدَّة"
     ]
   },
 

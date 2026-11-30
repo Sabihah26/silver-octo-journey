@@ -92,6 +92,10 @@ export default {
     "أَلَم"
   ],
 
+  masdarNotes: [
+    { ar: "أَلَم", tr: "ʾalam", en: "pain (pl. آلَام)" }
+  ],
+
   activeParticiple: "آلِم",
   passiveParticiple: "",
 

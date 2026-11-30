@@ -13,8 +13,8 @@ export default {
     "passive-past": "budi'a",
     "passive-present": "yubda'u",
 
-    masdar1: "bad'",
-    masdar2: "",
+    masdar1: "badʾ",
+    masdar2: "bidāya",
 
     "active-participle": "bādi'",
     "passive-participle": "mabdū'",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يَبْدَأُ",
 
   masdar: [
-    "بَدْء"
+    "بَدْء",
+    "بِدَايَة"
+  ],
+
+  masdarNotes: [
+    { ar: "بَدْء", tr: "badʾ", en: "beginning, starting" },
+    { ar: "بِدَايَة", tr: "bidāya", en: "beginning, start" }
   ],
 
   activeParticiple: "بَادِئ",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُبْدَأُ",
 
     masdar: [
-      "بَدْء"
+      "بَدْء",
+      "بِدَايَة"
     ],
 
     form1VowelClass: "a"

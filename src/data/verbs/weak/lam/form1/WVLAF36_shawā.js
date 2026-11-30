@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَشْوِي",
 
   masdar: [
-    "شَيّ",
-    "شِوَاء"
+    "شَيّ"
+  ],
+
+  masdarNotes: [
+    { ar: "شَيّ", tr: "shayy", en: "grilling, roasting" }
   ],
 
   activeParticiple: "شَاوٍ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "يُشْوَى",
 
     masdar: [
-      "شَيّ",
-      "شِوَاء"
+      "شَيّ"
     ],
 
     form1VowelClass: "i"

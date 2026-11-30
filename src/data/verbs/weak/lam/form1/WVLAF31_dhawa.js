@@ -13,8 +13,8 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "dhayyan",
-    masdar2: "dhuwwiyyan",
+    masdar1: "dhuwiyy",
+    masdar2: "",
 
     "active-participle": "dhāwin",
     "passive-participle": "",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَذْوِي",
 
   masdar: [
-    "ذَيّ",
     "ذُوِيّ"
+  ],
+
+  masdarNotes: [
+    { ar: "ذُوِيّ", tr: "dhuwiyy", en: "withering, wilting" }
   ],
 
   activeParticiple: "ذَاوٍ",
@@ -103,7 +106,6 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "ذَيّ",
       "ذُوِيّ"
     ],
 

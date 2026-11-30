@@ -92,6 +92,10 @@ export default {
     "قُدُوم"
   ],
 
+  masdarNotes: [
+    { ar: "قُدُوم", tr: "qudūm", en: "arrival, coming" }
+  ],
+
   activeParticiple: "قَادِم",
   passiveParticiple: "",
 

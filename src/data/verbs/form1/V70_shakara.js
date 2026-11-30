@@ -93,6 +93,11 @@ export default {
     "شُكْرَان"
   ],
 
+  masdarNotes: [
+    { ar: "شُكْر", tr: "shukr", en: "thanks, gratitude" },
+    { ar: "شُكْرَان", tr: "shukrān", en: "gratitude (formal)" }
+  ],
+
   activeParticiple: "شَاكِر",
   passiveParticiple: "مَشْكُور",
 

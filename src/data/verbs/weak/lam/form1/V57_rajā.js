@@ -92,6 +92,10 @@ export default {
     "رَجَاء"
   ],
 
+  masdarNotes: [
+    { ar: "رَجَاء", tr: "rajāʾ", en: "hope; request (رَجَاءً “please”)" }
+  ],
+
   activeParticiple: "رَاجٍ",
   passiveParticiple: "مَرْجُوّ",
 

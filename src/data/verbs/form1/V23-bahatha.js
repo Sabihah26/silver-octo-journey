@@ -92,6 +92,10 @@ export default {
     "بَحْث"
   ],
 
+  masdarNotes: [
+    { ar: "بَحْث", tr: "baḥth", en: "search; research (pl. بُحُوث / أَبْحَاث)" }
+  ],
+
   activeParticiple: "بَاحِث",
   passiveParticiple: "مَبْحُوث",
 
