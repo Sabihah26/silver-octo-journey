@@ -203,9 +203,10 @@ export function buildMoods(present3ms, weakType, form, root = []) {
       if (FEM_PL.includes(k)) { ind = sub = jus = p + stem + FATHA + "يْنَ"; }
     }
 
-    present[k] = fixHamzaSeat(k === "1s" ? fix1s(ind) : ind);
-    subjunctive[k] = fixHamzaSeat(k === "1s" ? fix1s(sub) : sub);
-    jussive[k] = fixHamzaSeat(k === "1s" ? fix1s(jus) : jus);
+    const tidy = (x) => fixHamzaSeat(k === "1s" ? fix1s(x) : x).replace(/أَا/g, "آ"); // يَقْرَأَانِ → يَقْرَآنِ
+    present[k] = tidy(ind);
+    subjunctive[k] = tidy(sub);
+    jussive[k] = tidy(jus);
   }
 
   // Imperative: 2nd-person jussive without the prefix
@@ -240,4 +241,104 @@ export function buildMoods(present3ms, weakType, form, root = []) {
   }
 
   return { present, subjunctive, jussive, imperative };
+}
+
+// ------------------------------------------------------------------
+// PAST (active or passive) from one fully vowelled 3ms past form,
+// e.g. كَتَبَ، عَاشَ، أَرَادَ، رَمَى، دَعَا، نَسِيَ، مَدَّ، أَحَبَّ، كُتِبَ
+// `present` (3ms, vowelled) is used for Form I hollow / doubled vowels.
+// ------------------------------------------------------------------
+const SUFFIX_V = { "3ms": FATHA, "3md": FATHA + "ا", "3mp": DAMMA + "وا", "3fs": FATHA + "تْ", "3fd": FATHA + "تَا" };
+const SUFFIX_C = {
+  "3fp": "نَ", "2ms": "تَ", "2md": "تُمَا", "2mp": "تُمْ", "2fs": "تِ", "2fd": "تُمَا", "2fp": "تُنَّ",
+  "1s": "تُ", "1p": "نَا",
+};
+
+/** stem ending in a consonant + a suffix starting with a consonant: كَتَبْ + تُ ; ثَبَتْ+تُ → ثَبَتُّ ; سَكَنْ+نَا → سَكَنَّا */
+function joinC(stem, suf) {
+  const last = stem[stem.length - 1];
+  if (last === suf[0] && (last === "ت" || last === "ن")) {
+    return stem + SHADDA + suf.slice(1);
+  }
+  return stem + SUKUN + suf;
+}
+
+export function buildPast(past3ms, { weakType = "", form = "I", present = "", passive = false } = {}) {
+  if (!isVowelled(past3ms)) return null;
+  let w = past3ms.replace(/([َُِ])ّ/g, "ّ$1"); // shadda before vowel
+  const out = {};
+  const all = [...Object.keys(SUFFIX_V), ...Object.keys(SUFFIX_C)];
+
+  // ---- defective, -ā type: رَمَى، دَعَا، أَعْطَى، اِشْتَرَى، سَمَّى، رَأَى
+  if (/[ىا]$/.test(w) && !/َّ?$/.test(w)) {
+    const y = w.endsWith("ا") && form === "I" ? "و" : "ي";
+    const stem = w.replace(/َ?[ىا]$/, ""); // رَم
+    const s = stem + FATHA;
+    Object.assign(out, {
+      "3ms": w, "3md": s + y + "َا", "3mp": s + "وْا", "3fs": s + "تْ", "3fd": s + "تَا", "3fp": s + y + "ْنَ",
+      "2ms": s + y + "ْتَ", "2md": s + y + "ْتُمَا", "2mp": s + y + "ْتُمْ", "2fs": s + y + "ْتِ", "2fd": s + y + "ْتُمَا",
+      "2fp": s + y + "ْتُنَّ", "1s": s + y + "ْتُ", "1p": s + y + "ْنَا",
+    });
+  }
+
+  // ---- defective, -iya type: نَسِيَ، بَقِيَ، رُمِيَ (passive)
+  else if (/ِيَ$/.test(w)) {
+    const s = w.replace(/ِيَ$/, ""); // نَس
+    Object.assign(out, {
+      "3ms": w, "3md": s + "ِيَا", "3mp": s + "ُوا", "3fs": s + "ِيَتْ", "3fd": s + "ِيَتَا", "3fp": s + "ِينَ",
+      "2ms": s + "ِيتَ", "2md": s + "ِيتُمَا", "2mp": s + "ِيتُمْ", "2fs": s + "ِيتِ", "2fd": s + "ِيتُمَا",
+      "2fp": s + "ِيتُنَّ", "1s": s + "ِيتُ", "1p": s + "ِينَا",
+    });
+  }
+
+  // ---- doubled: مَدَّ، ظَلَّ، أَحَبَّ، اِحْمَرَّ، اِنْضَمَّ، مُدَّ (passive)
+  else if (/َّ$/.test(w)) {
+    const m = w.match(/^(.*?)([^ً-ْ])([َُِْ]?)([^ً-ْ])َّ$/u);
+    for (const k of Object.keys(SUFFIX_V)) out[k] = w.slice(0, -1) + SUFFIX_V[k];
+    if (m) {
+      const [, before, prev, prevVowel, c] = m;
+      let open;
+      if (form === "IV" || form === "X") {
+        // أَحَبَّ → أَحْبَبْ ، اِسْتَمَرَّ → اِسْتَمْرَرْ
+        open = before + prev + SUKUN + c + (passive ? KASRA : FATHA) + c;
+      } else {
+        // مَدَّ → مَدَدْ ، ظَلَّ (يَظَلُّ) → ظَلِلْ ، اِحْمَرَّ → اِحْمَرَرْ ، مُدَّ → مُدِدْ
+        let v = FATHA;
+        if (passive) v = KASRA;
+        else if (form === "I" && /َ[^ً-ْ]ّ[َُِ]?$/.test(present.replace(/([َُِ])ّ/g, "ّ$1"))) v = KASRA; // يَظَلُّ → ظَلِلْتُ
+        open = before + prev + prevVowel + c + v + c;
+      }
+      for (const k of Object.keys(SUFFIX_C)) out[k] = joinC(open, SUFFIX_C[k]);
+    }
+  }
+
+  // ---- hollow: عَاشَ، قَالَ، خَافَ، أَرَادَ، اِحْتَاجَ، اِسْتَطَاعَ، قِيلَ (passive)
+  else if (
+    (weakType === "hollow" || /^[^ً-ْ]َا[^ً-ْ]َ$/.test(w)) &&
+    /(َا|ِي)[^ً-ْ]َ$/.test(w)
+  ) {
+    const body = w.slice(0, -1); // عَاش
+    for (const k of Object.keys(SUFFIX_V)) out[k] = body + SUFFIX_V[k];
+    let short;
+    if (form === "I" && !passive) {
+      // vowel of the first letter from the present: يَقُولُ → قُلْتُ ، يَعِيشُ / يَخَافُ → عِشْتُ / خِفْتُ
+      const v = /ُو[^ً-ْ]/.test(present) ? DAMMA : KASRA;
+      short = body.replace(/^([^ً-ْ])َا/, `$1${v}`);
+    } else {
+      // derived forms and passive: just drop the long vowel (أَرَادَ → أَرَدْ ، قِيلَ → قِلْ)
+      short = body.replace(/(َ)ا([^ً-ْ])$/, "$1$2").replace(/(ِ)ي([^ً-ْ])$/, "$1$2");
+    }
+    for (const k of Object.keys(SUFFIX_C)) out[k] = joinC(short, SUFFIX_C[k]);
+  }
+
+  // ---- sound (incl. hamzated / assimilated)
+  else {
+    const body = w.replace(/َ$/, ""); // كَتَب
+    for (const k of Object.keys(SUFFIX_V)) out[k] = body + SUFFIX_V[k];
+    for (const k of Object.keys(SUFFIX_C)) out[k] = joinC(body, SUFFIX_C[k]);
+  }
+
+  for (const k of all) out[k] = fixHamzaSeat(out[k]).replace(/أَا/g, "آ"); // قَرَأَا → قَرَآ
+  out["3ms"] = past3ms;
+  return out;
 }

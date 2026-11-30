@@ -1,5 +1,5 @@
 // ------------------------------------------------------
-import { buildMoods, isVowelled } from "./moods";
+import { buildMoods, buildPast, isVowelled } from "./moods";
 // Unified Arabic Conjugation Engine — lemma‑based
 // Full Sarf engine: weak verbs, Form I patterns, imperatives,
 // jussive/subjunctive, passive, participles, masdar.
@@ -706,7 +706,10 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     overrides.passivePresent || applyPattern(root, passivePatterns.present);
 
   // --- FULL TABLES (14-person keys) ---
-  const past14 = buildPastFromLemma(lemmaPast, root, weakType, form);
+  const presentHint = isVowelled(overrides.present) ? overrides.present : "";
+  const past14 =
+    buildPast(lemmaPast, { weakType, form, present: presentHint }) ||
+    buildPastFromLemma(lemmaPast, root, weakType, form);
   let present14 = buildPresentFromLemma(
     lemmaPresent,
     root,
@@ -715,8 +718,12 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     lemmaPast,
     overrides
   );
-  const passivePast14 = buildPassivePastFromLemma(lemmaPassivePast);
-  const passivePresent14 = buildPassivePresentFromLemma(lemmaPassivePresent);
+  const passivePast14 =
+    (lemmaPassivePast && buildPast(lemmaPassivePast, { weakType, form, passive: true })) ||
+    buildPassivePastFromLemma(lemmaPassivePast);
+  const passivePresent14 =
+    (lemmaPassivePresent && buildMoods(lemmaPassivePresent, weakType, form)?.present) ||
+    buildPassivePresentFromLemma(lemmaPassivePresent);
 
   let jussive14 = buildJussive(present14, root, weakType, form);
   let subjunctive14 = buildSubjunctive(present14, root, weakType, form);
