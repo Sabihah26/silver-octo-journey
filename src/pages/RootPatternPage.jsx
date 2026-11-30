@@ -3,7 +3,8 @@ import { useLocation, Link } from "react-router-dom";
 import conjugate from "../utils/conjugate";
 
 export default function RootPatternPage() {
-  const { state } = useLocation();
+  const location = useLocation();
+  const { state } = location;
   const { verb, root, form } = state || {};
 
   if (!verb || !root || !form) {
@@ -20,6 +21,7 @@ export default function RootPatternPage() {
 
   // Pattern may exist in different places depending on your engine
   const pattern =
+    state?.wazan ||
     result?.tables?.pattern ||
     result?.rootPattern ||
     "Pattern not available";
@@ -61,8 +63,7 @@ export default function RootPatternPage() {
 
       <div style={{ marginTop: 50 }}>
         <Link
-          to="/verb-summary"
-          state={{ verb, root, form }}
+          to={`/verb-summary/${state?.id || ""}`}
           style={{ color: "blue" }}
         >
           ← Back to Verb Summary

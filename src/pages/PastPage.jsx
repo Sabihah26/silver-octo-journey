@@ -5,7 +5,8 @@ import conjugate from "../utils/conjugate";
 import VerbTenseTable from "../components/VerbTenseTable";
 
 export default function PastPage() {
-  const { state } = useLocation();
+  const location = useLocation();
+  const { state } = location;
   const { verb, root, form } = state || {};
 
   if (!verb || !root || !form) {
@@ -13,7 +14,7 @@ export default function PastPage() {
   }
 
   const result = conjugate(root, form);
-  const past = result?.tables?.past || {};
+  const past = result?.past || result?.tables?.past || {};
 
   const rows = Object.entries(past).map(([pronoun, form]) => ({
     personAr: pronoun,
@@ -25,7 +26,7 @@ export default function PastPage() {
     <div style={{ padding: 20 }}>
       <VerbTenseTable title="الماضي — Past Tense" rows={rows} />
 
-      <Link to="/verb-summary" state={{ verb, root, form }}>
+      <Link to={`/verb-summary/${location.state?.id || ""}`}>
         ← Back to Summary
       </Link>
     </div>

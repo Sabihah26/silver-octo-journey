@@ -20,7 +20,7 @@ function ImperativePage() {
 
   const result = conjugate(root, form) || {};
   const tables = result.tables || {};
-  const imperative = tables.imperative || "—";
+  const imperative = state.imperative || "—";
 
   return (
     <div style={{ padding: "20px", fontSize: "22px" }}>
@@ -40,7 +40,7 @@ function ImperativePage() {
       </p>
 
       <div style={{ marginTop: "40px" }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${location.state?.id || ""}`}>
           ← Back to Verb Summary
         </Link>
       </div>

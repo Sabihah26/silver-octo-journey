@@ -17,7 +17,7 @@ function AdverbTimePlacePage() {
 
   const result = conjugate(root, form);
   const tables = result?.tables || {};
-  const adverb = tables.adverbOfTimePlace ?? "—";
+  const adverb = tables.adverbOfTimePlace ?? (form !== "I" && result?.passiveParticiple ? result.passiveParticiple : "Form I varies: مَفْعَل or مَفْعِل (e.g. مَكْتَب، مَجْلِس)");
 
   return (
     <div style={{ padding: "20px", fontSize: "22px" }}>
@@ -33,7 +33,7 @@ function AdverbTimePlacePage() {
       </p>
 
       <div style={{ marginTop: "40px" }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${location.state?.id || ""}`}>
           ← Back to Verb Summary
         </Link>
       </div>

@@ -7,6 +7,25 @@ import nouns from "../data/nouns";
 import conjugate from "../utils/conjugate";
 import ExampleSentenceBox from "../components/ExampleSentenceBox";
 
+// لَا + jussive (you, m.). The engine's jussive keeps long vowels on weak verbs,
+// so shorten them: defective تَشْتَرِي → تَشْتَرِ, hollow تَقُولْ → تَقُلْ.
+function negativeImperative(jussive, verbType) {
+  if (!jussive) return "";
+  let j = jussive
+    .replace(/[َُِ]?ّ[َُِ]?$/, "ّ")
+    .replace(/[َُِْ]$/, "");
+  if (verbType === "defective") {
+    j = j.replace(/[يوى]$/, "");
+    return "لَا " + j;
+  }
+  if (verbType === "hollow") {
+    j = j.replace(/[اوي]([^ً-ْ])$/, "$1");
+  }
+  // doubled: لَا تَحْمَرَّ (shadda takes a fatha, not a sukun)
+  if (j.endsWith("ّ")) return "لَا " + j + "َ";
+  return "لَا " + j + "ْ";
+}
+
 export default function VerbSummary() {
   const { id } = useParams();
   const verb = verbs.find((v) => v.id === id);
@@ -140,6 +159,37 @@ export default function VerbSummary() {
         <Link to="/flashcards/moods" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
           Present Moods
         </Link>
+
+        {[
+          ["past", "Past Tense"],
+          ["imperative", "Imperative"],
+          ["imperative-negative", "Negative Imperative"],
+          ["active-participle", "Active Participle"],
+          ["masdar", "Masdar"],
+          ["adverb-time-place", "Noun of Time & Place"],
+          ["root-pattern", "Pattern (Wazan)"],
+        ].map(([path, label]) => (
+          <Link
+            key={path}
+            to={`/verb-forms/${path}`}
+            state={{
+              verb: verb.past,
+              root: verb.root,
+              form: formKey,
+              id: verb.id,
+              wazan: verb.wazan,
+              masdar: verb.masdar,
+              imperative: verb.imperative,
+              negImperative: negativeImperative(
+                verb.present ? verb.present.replace(/^ي/, "ت") : table.jussive?.["أنتَ"],
+                verb.verbType
+              ),
+            }}
+            style={styles.navItem}
+          >
+            {label}
+          </Link>
+        ))}
       </div>
 
       {/* Quick Summary */}

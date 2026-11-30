@@ -21,6 +21,13 @@ import RecommendedStudyPage from "./pages/RecommendedStudyPage";
 import StudyAllVerbsPage from "./pages/StudyAllVerbsPage";
 import VerbPage from "./pages/VerbPage";
 import VerbSummary from "./pages/VerbSummary";
+import ActiveParticiplePage from "./pages/ActiveParticiplePage";
+import AdverbTimePlacePage from "./pages/AdverbTimePlacePage";
+import ImperativeNegativePage from "./pages/ImperativeNegativePage";
+import ImperativePage from "./pages/ImperativePage";
+import MasdarPage from "./pages/MasdarPage";
+import PastPage from "./pages/PastPage";
+import RootPatternPage from "./pages/RootPatternPage";
 import QuranExamplesPage from "./pages/QuranExamplesPage";
 import VerbConjugationPage from "./pages/VerbConjugationPage";
 
@@ -232,6 +239,13 @@ export default function App() {
             <Route path="/flashcards/passive-present" element={<FlashcardsPassivePresentPage />} />
             <Route path="/flashcards/imperative" element={<FlashcardsImperativePage />} />
             <Route path="/flashcards/moods" element={<FlashcardsMoodsPage />} />
+            <Route path="/verb-forms/active-participle" element={<ActiveParticiplePage />} />
+            <Route path="/verb-forms/adverb-time-place" element={<AdverbTimePlacePage />} />
+            <Route path="/verb-forms/imperative-negative" element={<ImperativeNegativePage />} />
+            <Route path="/verb-forms/imperative" element={<ImperativePage />} />
+            <Route path="/verb-forms/masdar" element={<MasdarPage />} />
+            <Route path="/verb-forms/past" element={<PastPage />} />
+            <Route path="/verb-forms/root-pattern" element={<RootPatternPage />} />
 
             {/* TOPICS SYSTEM */}
             <Route path="/topics" element={<TopicPage />} />

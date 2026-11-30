@@ -17,7 +17,7 @@ function ActiveParticiplePage() {
 
   const result = conjugate(root, form);
   const tables = result?.tables || {};
-  const activeParticiple = tables.activeParticiple ?? "—";
+  const activeParticiple = result?.activeParticiple ?? tables.activeParticiple ?? "—";
 
   return (
     <div style={{ padding: "20px", fontSize: "22px" }}>
@@ -33,7 +33,7 @@ function ActiveParticiplePage() {
       </p>
 
       <div style={{ marginTop: "40px" }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${location.state?.id || ""}`}>
           ← Back to Verb Summary
         </Link>
       </div>
