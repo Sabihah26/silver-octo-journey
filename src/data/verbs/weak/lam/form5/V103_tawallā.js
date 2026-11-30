@@ -92,6 +92,10 @@ export default {
     "تَوَلٍّ"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَلٍّ", tr: "tawallin", en: "taking charge; assumption (of office)" }
+  ],
+
   activeParticiple: "مُتَوَلٍّ",
   passiveParticiple: "مُتَوَلًّى",
 

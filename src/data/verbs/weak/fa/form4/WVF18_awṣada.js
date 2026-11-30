@@ -92,6 +92,10 @@ export default {
     "إِيصَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِيصَاد", tr: "ʾīṣād", en: "shutting; closing" }
+  ],
+
   activeParticiple: "مُوصِد",
   passiveParticiple: "مُوصَد",
 

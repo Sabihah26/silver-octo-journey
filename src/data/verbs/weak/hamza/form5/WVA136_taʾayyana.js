@@ -92,6 +92,10 @@ export default {
     "تَأَيُّن"
   ],
 
+  masdarNotes: [
+    { ar: "تَأَيُّن", tr: "taʾayyun", en: "ionization" }
+  ],
+
   activeParticiple: "مُتَأَيِّن",
   passiveParticiple: "",
 

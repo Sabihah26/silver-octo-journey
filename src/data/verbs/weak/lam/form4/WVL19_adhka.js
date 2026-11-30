@@ -92,6 +92,10 @@ export default {
     "إِذْكَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِذْكَاء", tr: "idhkāʾ", en: "kindling; intensification" }
+  ],
+
   activeParticiple: "مُذْكٍ",
   passiveParticiple: "مُذْكًى",
 

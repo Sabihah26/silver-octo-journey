@@ -92,6 +92,10 @@ export default {
     "إِخْرَاج"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْرَاج", tr: "ikhrāj", en: "taking out; removal" }
+  ],
+
   activeParticiple: "مُخْرِج",
   passiveParticiple: "مُخْرَج",
 

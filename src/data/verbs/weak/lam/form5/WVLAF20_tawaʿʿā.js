@@ -92,6 +92,10 @@ export default {
     "تَوَعٍّ"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَعٍّ", tr: "tawaʿʿin", en: "becoming aware; heedfulness" }
+  ],
+
   activeParticiple: "مُتَوَعٍّ",
   passiveParticiple: "",
 

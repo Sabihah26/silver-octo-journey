@@ -92,6 +92,10 @@ export default {
     "تَخَيُّل"
   ],
 
+  masdarNotes: [
+    { ar: "تَخَيُّل", tr: "takhayyul", en: "imagining; imagination" }
+  ],
+
   activeParticiple: "مُتَخَيِّل",
   passiveParticiple: "مُتَخَيَّل",
 

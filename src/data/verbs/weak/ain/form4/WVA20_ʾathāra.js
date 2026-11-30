@@ -92,6 +92,10 @@ export default {
     "إِثَارَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِثَارَة", tr: "ʾithārah", en: "stirring up; arousing" }
+  ],
+
   activeParticiple: "مُثِير",
   passiveParticiple: "مُثَار",
 

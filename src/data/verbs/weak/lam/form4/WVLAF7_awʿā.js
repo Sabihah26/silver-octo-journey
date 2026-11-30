@@ -92,6 +92,10 @@ export default {
     "إِيعَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِيعَاء", tr: "ʾīʿāʾ", en: "retaining; taking in" }
+  ],
+
   activeParticiple: "مُوعٍ",
   passiveParticiple: "مُوعًى",
 

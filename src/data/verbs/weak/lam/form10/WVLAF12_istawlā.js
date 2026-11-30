@@ -92,6 +92,10 @@ export default {
     "اِسْتِيلَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِيلَاء", tr: "istīlāʾ", en: "seizure; takeover" }
+  ],
+
   activeParticiple: "مُسْتَوْلٍ",
   passiveParticiple: "مُسْتَوْلًى",
 

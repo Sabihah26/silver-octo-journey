@@ -92,6 +92,10 @@ export default {
     "اِسْتِكْبَار"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِكْبَار", tr: "istikbār", en: "arrogance; haughtiness" }
+  ],
+
   activeParticiple: "مُسْتَكْبِر",
   passiveParticiple: "",
 

@@ -92,6 +92,10 @@ export default {
     "مُسَاعَدَة"
   ],
 
+  masdarNotes: [
+    { ar: "مُسَاعَدَة", tr: "musāʿada", en: "help; assistance; aid" }
+  ],
+
   activeParticiple: "مُسَاعِد",
   passiveParticiple: "مُسَاعَد",
 

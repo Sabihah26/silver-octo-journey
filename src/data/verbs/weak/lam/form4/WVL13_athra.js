@@ -92,6 +92,10 @@ export default {
     "إِثْرَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِثْرَاء", tr: "ithrāʾ", en: "enrichment; becoming wealthy" }
+  ],
+
   activeParticiple: "مُثْرٍ",
   passiveParticiple: "مُثْرًى",
 

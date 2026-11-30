@@ -92,6 +92,10 @@ export default {
     "إِقْبَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِقْبَال", tr: "ʾiqbāl", en: "approach; eagerness; demand, turnout" }
+  ],
+
   activeParticiple: "مُقْبِل",
   passiveParticiple: "",
 

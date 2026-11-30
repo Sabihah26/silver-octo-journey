@@ -92,6 +92,10 @@ export default {
     "إِخْلَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْلَال", tr: "ʾikhlāl", en: "breach, violation; disturbance" }
+  ],
+
   activeParticiple: "مُخِلّ",
   passiveParticiple: "مُخَلّ",
 

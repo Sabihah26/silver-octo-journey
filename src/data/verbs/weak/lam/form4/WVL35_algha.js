@@ -92,6 +92,10 @@ export default {
     "إِلْغَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِلْغَاء", tr: "ʾilghāʾ", en: "cancellation; abolition" }
+  ],
+
   activeParticiple: "مُلْغٍ",
   passiveParticiple: "مُلْغًى",
 

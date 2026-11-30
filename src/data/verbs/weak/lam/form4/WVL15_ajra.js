@@ -92,6 +92,10 @@ export default {
     "إِجْرَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْرَاء", tr: "ijrāʾ", en: "conducting; carrying out" }
+  ],
+
   activeParticiple: "مُجْرٍ",
   passiveParticiple: "مُجْرًى",
 

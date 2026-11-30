@@ -92,6 +92,10 @@ export default {
     "مُوَازَاة"
   ],
 
+  masdarNotes: [
+    { ar: "مُوَازَاة", tr: "muwāzāh", en: "parallelism; correspondence" }
+  ],
+
   activeParticiple: "مُوَازٍ",
   passiveParticiple: "مُوَازًى",
 

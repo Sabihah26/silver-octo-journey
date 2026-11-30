@@ -92,6 +92,10 @@ export default {
     "تَبْصِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَبْصِير", tr: "tabṣīr", en: "enlightening; making aware" }
+  ],
+
   activeParticiple: "مُبَصِّر",
   passiveParticiple: "مُبَصَّر",
 

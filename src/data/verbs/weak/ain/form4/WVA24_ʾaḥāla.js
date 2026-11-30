@@ -92,6 +92,10 @@ export default {
     "إِحَالَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِحَالَة", tr: "ʾiḥālah", en: "referral; transfer" }
+  ],
+
   activeParticiple: "مُحِيل",
   passiveParticiple: "مُحَال",
 

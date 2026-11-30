@@ -92,6 +92,10 @@ export default {
     "إِضْنَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِضْنَاء", tr: "ʾiḍnāʾ", en: "exhausting; wearing out" }
+  ],
+
   activeParticiple: "مُضْنٍ",
   passiveParticiple: "مُضْنًى",
 

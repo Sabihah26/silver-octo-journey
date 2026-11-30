@@ -92,6 +92,10 @@ export default {
     "إِحْصَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْصَاء", tr: "iḥṣāʾ", en: "counting; enumeration" }
+  ],
+
   activeParticiple: "مُحْصٍ",
   passiveParticiple: "مُحْصًى",
 

@@ -92,6 +92,10 @@ export default {
     "تَأَوُّه"
   ],
 
+  masdarNotes: [
+    { ar: "تَأَوُّه", tr: "taʾawwuh", en: "sighing; moaning" }
+  ],
+
   activeParticiple: "مُتَأَوِّه",
   passiveParticiple: "",
 

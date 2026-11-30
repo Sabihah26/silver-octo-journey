@@ -92,6 +92,10 @@ export default {
     "مُشَاهَدَة"
   ],
 
+  masdarNotes: [
+    { ar: "مُشَاهَدَة", tr: "mushāhada", en: "watching; viewing; observation" }
+  ],
+
   activeParticiple: "مُشَاهِد",
   passiveParticiple: "مُشَاهَد",
 

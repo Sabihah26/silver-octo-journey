@@ -92,6 +92,10 @@ export default {
     "تَأْخِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْخِير", tr: "taʾkhīr", en: "delay" }
+  ],
+
   activeParticiple: "مُؤَخِّر",
   passiveParticiple: "مُؤَخَّر",
 

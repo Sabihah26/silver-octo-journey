@@ -92,6 +92,10 @@ export default {
     "تَأْرِيخ"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْرِيخ", tr: "taʾrīkh", en: "dating; historiography" }
+  ],
+
   activeParticiple: "مُؤَرِّخ",
   passiveParticiple: "مُؤَرَّخ",
 

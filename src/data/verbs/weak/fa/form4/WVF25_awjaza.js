@@ -92,6 +92,10 @@ export default {
     "إِيجَاز"
   ],
 
+  masdarNotes: [
+    { ar: "إِيجَاز", tr: "ʾījāz", en: "summarizing; conciseness" }
+  ],
+
   activeParticiple: "مُوجِز",
   passiveParticiple: "مُوجَز",
 

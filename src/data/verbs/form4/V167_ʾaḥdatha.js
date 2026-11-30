@@ -92,6 +92,10 @@ export default {
     "إِحْدَاث"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْدَاث", tr: "ʾiḥdāth", en: "causing, bringing about" }
+  ],
+
   activeParticiple: "مُحْدِث",
   passiveParticiple: "مُحْدَث",
 

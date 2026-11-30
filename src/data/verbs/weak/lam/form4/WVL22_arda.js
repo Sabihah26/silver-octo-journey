@@ -92,6 +92,10 @@ export default {
     "إِرْضَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْضَاء", tr: "irḍāʾ", en: "satisfaction; pleasing" }
+  ],
+
   activeParticiple: "مُرْضٍ",
   passiveParticiple: "مُرْضًى",
 

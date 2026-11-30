@@ -92,6 +92,10 @@ export default {
     "تَقَبُّل"
   ],
 
+  masdarNotes: [
+    { ar: "تَقَبُّل", tr: "taqabbul", en: "acceptance; receptiveness" }
+  ],
+
   activeParticiple: "مُتَقَبِّل",
   passiveParticiple: "مُتَقَبَّل",
 

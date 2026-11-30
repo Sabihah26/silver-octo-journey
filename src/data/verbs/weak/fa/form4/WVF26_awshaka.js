@@ -92,6 +92,10 @@ export default {
     "إِيشَاك"
   ],
 
+  masdarNotes: [
+    { ar: "إِيشَاك", tr: "ʾīshāk", en: "nearness; imminence" }
+  ],
+
   activeParticiple: "مُوشِك",
   passiveParticiple: "",
 

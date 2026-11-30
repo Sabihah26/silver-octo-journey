@@ -92,6 +92,10 @@ export default {
     "إِخْجَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْجَال", tr: "ʾikhjāl", en: "embarrassing" }
+  ],
+
   activeParticiple: "مُخْجِل",
   passiveParticiple: "مُخْجَل",
 

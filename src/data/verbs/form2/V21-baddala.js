@@ -92,6 +92,10 @@ export default {
     "تَبْدِيل"
   ],
 
+  masdarNotes: [
+    { ar: "تَبْدِيل", tr: "tabdīl", en: "changing; replacement" }
+  ],
+
   activeParticiple: "مُبَدِّل",
   passiveParticiple: "مُبَدَّل",
 

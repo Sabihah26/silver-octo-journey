@@ -92,6 +92,10 @@ export default {
     "تَآخٍ"
   ],
 
+  masdarNotes: [
+    { ar: "تَآخٍ", tr: "taʾākhī", en: "fraternization; brotherhood" }
+  ],
+
   activeParticiple: "مُتَآخٍ",
   passiveParticiple: "",
 

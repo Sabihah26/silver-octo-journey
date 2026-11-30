@@ -92,6 +92,10 @@ export default {
     "إِيصَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِيصَال", tr: "ʾīṣāl", en: "delivery; connection; receipt" }
+  ],
+
   activeParticiple: "مُوصِل",
   passiveParticiple: "مُوصَل",
 

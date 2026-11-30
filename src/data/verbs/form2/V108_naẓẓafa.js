@@ -92,6 +92,10 @@ export default {
     "تَنْظِيف"
   ],
 
+  masdarNotes: [
+    { ar: "تَنْظِيف", tr: "tanẓīf", en: "cleaning" }
+  ],
+
   activeParticiple: "مُنَظِّف",
   passiveParticiple: "مُنَظَّف",
 

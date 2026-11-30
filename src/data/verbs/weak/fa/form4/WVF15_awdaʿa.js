@@ -92,6 +92,10 @@ export default {
     "إِيدَاع"
   ],
 
+  masdarNotes: [
+    { ar: "إِيدَاع", tr: "ʾīdāʿ", en: "depositing; entrusting" }
+  ],
+
   activeParticiple: "مُودِع",
   passiveParticiple: "مُودَع",
 

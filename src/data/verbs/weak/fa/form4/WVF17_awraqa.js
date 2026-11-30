@@ -92,6 +92,10 @@ export default {
     "إِيرَاق"
   ],
 
+  masdarNotes: [
+    { ar: "إِيرَاق", tr: "ʾīrāq", en: "putting forth leaves" }
+  ],
+
   activeParticiple: "مُورِق",
   passiveParticiple: "",
 

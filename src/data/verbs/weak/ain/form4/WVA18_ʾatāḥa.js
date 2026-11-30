@@ -92,6 +92,10 @@ export default {
     "إِتَاحَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِتَاحَة", tr: "ʾitāḥah", en: "making available; provision" }
+  ],
+
   activeParticiple: "مُتِيح",
   passiveParticiple: "مُتَاح",
 

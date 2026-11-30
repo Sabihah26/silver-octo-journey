@@ -93,6 +93,11 @@ export default {
     "مَحَبَّة"
   ],
 
+  masdarNotes: [
+    { ar: "حُبّ", tr: "ḥubb", en: "love" },
+    { ar: "مَحَبَّة", tr: "maḥabba", en: "affection, love" }
+  ],
+
   activeParticiple: "مُحِبّ",
   passiveParticiple: "مَحْبُوب",
 

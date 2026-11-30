@@ -92,6 +92,10 @@ export default {
     "إِيوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِيوَاء", tr: "ʾīwāʾ", en: "sheltering, housing" }
+  ],
+
   activeParticiple: "مُؤْوٍ",
   passiveParticiple: "مُؤْوًى",
 

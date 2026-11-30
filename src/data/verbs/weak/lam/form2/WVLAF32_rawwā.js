@@ -92,6 +92,10 @@ export default {
     "تَرْوِيَة"
   ],
 
+  masdarNotes: [
+    { ar: "تَرْوِيَة", tr: "tarwiya", en: "watering; irrigation" }
+  ],
+
   activeParticiple: "مُرَوٍّ",
   passiveParticiple: "مُرَوًّى",
 

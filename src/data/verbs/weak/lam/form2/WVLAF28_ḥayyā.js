@@ -92,6 +92,10 @@ export default {
     "تَحِيَّة"
   ],
 
+  masdarNotes: [
+    { ar: "تَحِيَّة", tr: "taḥiyya", en: "greeting; salutation" }
+  ],
+
   activeParticiple: "مُحَيٍّ",
   passiveParticiple: "مُحَيًّى",
 

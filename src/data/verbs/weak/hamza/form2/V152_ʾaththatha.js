@@ -92,6 +92,10 @@ export default {
     "تَأْثِيث"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْثِيث", tr: "taʾthīth", en: "furnishing" }
+  ],
+
   activeParticiple: "مُؤَثِّث",
   passiveParticiple: "مُؤَثَّث",
 

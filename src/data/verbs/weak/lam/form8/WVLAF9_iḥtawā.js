@@ -92,6 +92,10 @@ export default {
     "اِحْتِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِحْتِوَاء", tr: "iḥtiwāʾ", en: "containing; inclusion" }
+  ],
+
   activeParticiple: "مُحْتَوٍ",
   passiveParticiple: "مُحْتَوًى",
 

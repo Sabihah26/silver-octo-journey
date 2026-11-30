@@ -92,6 +92,10 @@ export default {
     "اِجْتِمَاع"
   ],
 
+  masdarNotes: [
+    { ar: "اِجْتِمَاع", tr: "ijtimāʿ", en: "meeting; gathering; social (in compounds)" }
+  ],
+
   activeParticiple: "مُجْتَمِع",
   passiveParticiple: "مُجْتَمَع",
 

@@ -92,6 +92,10 @@ export default {
     "مُؤَاخَذَة"
   ],
 
+  masdarNotes: [
+    { ar: "مُؤَاخَذَة", tr: "muʾākhadha", en: "blame, reproach" }
+  ],
+
   activeParticiple: "مُؤَاخِذ",
   passiveParticiple: "مُؤَاخَذ",
 

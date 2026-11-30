@@ -92,6 +92,10 @@ export default {
     "إِبْقَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْقَاء", tr: "ibqāʾ", en: "keeping; preservation" }
+  ],
+
   activeParticiple: "مُبْقٍ",
   passiveParticiple: "مُبْقًى",
 

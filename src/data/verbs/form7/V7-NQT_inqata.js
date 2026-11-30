@@ -92,6 +92,10 @@ export default {
     "اِنْقِطَاع"
   ],
 
+  masdarNotes: [
+    { ar: "اِنْقِطَاع", tr: "inqiṭāʿ", en: "stopping; interruption" }
+  ],
+
   activeParticiple: "مُنْقَطِع",
   passiveParticiple: "مُنْقَطَع",
 

@@ -92,6 +92,10 @@ export default {
     "تَوَاطُؤ"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَاطُؤ", tr: "tawāṭuʾ", en: "collusion; secret agreement" }
+  ],
+
   activeParticiple: "مُتَوَاطِئ",
   passiveParticiple: "مُتَوَاطَأ عَلَيْهِ",
 

@@ -92,6 +92,10 @@ export default {
     "إِمْضَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِمْضَاء", tr: "ʾimḍāʾ", en: "spending time; approval; signing" }
+  ],
+
   activeParticiple: "مُمْضٍ",
   passiveParticiple: "مُمْضًى",
 

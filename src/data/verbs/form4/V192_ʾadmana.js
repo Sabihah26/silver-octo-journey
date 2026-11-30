@@ -92,6 +92,10 @@ export default {
     "إِدْمَان"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْمَان", tr: "ʾidmān", en: "addiction" }
+  ],
+
   activeParticiple: "مُدْمِن",
   passiveParticiple: "مُدْمَن",
 

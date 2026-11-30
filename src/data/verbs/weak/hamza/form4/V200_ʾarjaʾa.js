@@ -92,6 +92,10 @@ export default {
     "إِرْجَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْجَاء", tr: "ʾirjāʾ", en: "postponement, deferral" }
+  ],
+
   activeParticiple: "مُرْجِئ",
   passiveParticiple: "مُرْجَأ",
 

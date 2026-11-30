@@ -13,8 +13,8 @@ export default {
     "passive-past": "huyyiʾa",
     "passive-present": "yuhayyaʾu",
 
-    masdar1: "tahyīʾah",
-    masdar2: "tahyīʾ",
+    masdar1: "tahyiʾa",
+    masdar2: "",
 
     "active-participle": "muhayyiʾ",
     "passive-participle": "muhayyaʾ",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يُهَيِّئُ",
 
   masdar: [
-    "تَهْيِئَة",
-    "تَهْيِيء"
+    "تَهْيِئَة"
+  ],
+
+  masdarNotes: [
+    { ar: "تَهْيِئَة", tr: "tahyiʾa", en: "preparation" }
   ],
 
   activeParticiple: "مُهَيِّئ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "يُهَيَّأُ",
 
     masdar: [
-      "تَهْيِئَة",
-      "تَهْيِيء"
+      "تَهْيِئَة"
     ],
 
     form1VowelClass: ""

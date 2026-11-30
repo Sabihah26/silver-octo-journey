@@ -92,6 +92,10 @@ export default {
     "إِرْسَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْسَاء", tr: "irsāʾ", en: "anchoring; establishment" }
+  ],
+
   activeParticiple: "مُرْسٍ",
   passiveParticiple: "مُرْسًى",
 

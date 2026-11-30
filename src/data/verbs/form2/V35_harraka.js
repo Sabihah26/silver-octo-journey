@@ -92,6 +92,10 @@ export default {
     "تَحْرِيك"
   ],
 
+  masdarNotes: [
+    { ar: "تَحْرِيك", tr: "taḥrīk", en: "moving; motion" }
+  ],
+
   activeParticiple: "مُحَرِّك",
   passiveParticiple: "مُحَرَّك",
 

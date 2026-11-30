@@ -92,6 +92,10 @@ export default {
     "إِدْهَاش"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْهَاش", tr: "ʾidhāsh", en: "amazing" }
+  ],
+
   activeParticiple: "مُدْهِش",
   passiveParticiple: "مُدْهَش",
 

@@ -92,6 +92,10 @@ export default {
     "اِلْتِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِلْتِوَاء", tr: "iltiwāʾ", en: "twisting; turning aside" }
+  ],
+
   activeParticiple: "مُلْتَوٍ",
   passiveParticiple: "مُلْتَوًى",
 

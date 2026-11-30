@@ -92,6 +92,10 @@ export default {
     "إِيمَاض"
   ],
 
+  masdarNotes: [
+    { ar: "إِيمَاض", tr: "ʾīmāḍ", en: "flashing; gleaming" }
+  ],
+
   activeParticiple: "مُومِض",
   passiveParticiple: "",
 

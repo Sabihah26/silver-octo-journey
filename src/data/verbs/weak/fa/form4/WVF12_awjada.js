@@ -92,6 +92,10 @@ export default {
     "إِيجَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِيجَاد", tr: "ʾījād", en: "creation; bringing into existence" }
+  ],
+
   activeParticiple: "مُوجِد",
   passiveParticiple: "مُوجَد",
 

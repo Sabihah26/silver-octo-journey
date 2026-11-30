@@ -92,6 +92,10 @@ export default {
     "إِيحَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِيحَال", tr: "ʾīḥāl", en: "bogging down; embroiling" }
+  ],
+
   activeParticiple: "مُوحِل",
   passiveParticiple: "مُوحَل",
 

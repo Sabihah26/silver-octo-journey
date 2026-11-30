@@ -92,6 +92,10 @@ export default {
     "إِزْجَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِزْجَاء", tr: "izjāʾ", en: "guiding along; gentle propulsion" }
+  ],
+
   activeParticiple: "مُزْجٍ",
   passiveParticiple: "مُزْجًى",
 

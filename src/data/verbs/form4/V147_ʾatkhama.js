@@ -92,6 +92,10 @@ export default {
     "إِتْخَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِتْخَام", tr: "ʾitkhām", en: "overfeeding" }
+  ],
+
   activeParticiple: "مُتْخِم",
   passiveParticiple: "مُتْخَم",
 

@@ -92,6 +92,10 @@ export default {
     "إِجْهَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْهَاد", tr: "ʾijhād", en: "exhaustion, strain, stress" }
+  ],
+
   activeParticiple: "مُجْهِد",
   passiveParticiple: "مُجْهَد",
 

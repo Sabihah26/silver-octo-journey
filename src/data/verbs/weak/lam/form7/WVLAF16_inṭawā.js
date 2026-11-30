@@ -92,6 +92,10 @@ export default {
     "اِنْطِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِنْطِوَاء", tr: "inṭiwāʾ", en: "folding; being folded" }
+  ],
+
   activeParticiple: "مُنْطَوٍ",
   passiveParticiple: "",
 

@@ -92,6 +92,10 @@ export default {
     "تَرَوٍّ"
   ],
 
+  masdarNotes: [
+    { ar: "تَرَوٍّ", tr: "tarawwin", en: "deliberation; careful thought" }
+  ],
+
   activeParticiple: "مُتَرَوٍّ",
   passiveParticiple: "",
 

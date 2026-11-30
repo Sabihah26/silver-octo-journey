@@ -13,7 +13,7 @@ export default {
     "passive-past": "nūwiʾa",
     "passive-present": "yunāwaʾu",
 
-    masdar1: "munāwaʾah",
+    masdar1: "munāwaʾa",
     masdar2: "niwāʾ",
 
     "active-participle": "munāwiʾ",
@@ -91,6 +91,11 @@ export default {
   masdar: [
     "مُنَاوَأَة",
     "نِوَاء"
+  ],
+
+  masdarNotes: [
+    { ar: "مُنَاوَأَة", tr: "munāwaʾa", en: "opposition, hostility" },
+    { ar: "نِوَاء", tr: "niwāʾ", en: "hostility (classical)" }
   ],
 
   activeParticiple: "مُنَاوِئ",

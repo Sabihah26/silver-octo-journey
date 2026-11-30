@@ -92,6 +92,10 @@ export default {
     "إِخْضَاع"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْضَاع", tr: "ʾikhḍāʿ", en: "subjection, subjugation" }
+  ],
+
   activeParticiple: "مُخْضِع",
   passiveParticiple: "مُخْضَع",
 

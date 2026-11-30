@@ -92,6 +92,10 @@ export default {
     "إِيجَاع"
   ],
 
+  masdarNotes: [
+    { ar: "إِيجَاع", tr: "ʾījāʿ", en: "causing pain" }
+  ],
+
   activeParticiple: "مُوجِع",
   passiveParticiple: "مُوجَع",
 

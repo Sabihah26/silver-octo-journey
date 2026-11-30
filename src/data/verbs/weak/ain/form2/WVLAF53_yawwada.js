@@ -92,6 +92,10 @@ export default {
     "تَيْوِيد"
   ],
 
+  masdarNotes: [
+    { ar: "تَيْوِيد", tr: "taywīd", en: "adding iodine" }
+  ],
+
   activeParticiple: "مُيَوِّد",
   passiveParticiple: "مُيَوَّد",
 

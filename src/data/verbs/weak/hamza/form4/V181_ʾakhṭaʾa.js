@@ -92,6 +92,10 @@ export default {
     "إِخْطَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْطَاء", tr: "ʾikhṭāʾ", en: "erring, mistake" }
+  ],
+
   activeParticiple: "مُخْطِئ",
   passiveParticiple: "مُخْطَأ",
 

@@ -92,6 +92,10 @@ export default {
     "اِحْتِيَار"
   ],
 
+  masdarNotes: [
+    { ar: "اِحْتِيَار", tr: "iḥtiyār", en: "confusion; perplexity" }
+  ],
+
   activeParticiple: "مُحْتَار",
   passiveParticiple: "",
 

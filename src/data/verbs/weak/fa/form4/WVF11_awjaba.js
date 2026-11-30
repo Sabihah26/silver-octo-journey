@@ -92,6 +92,10 @@ export default {
     "إِيجَاب"
   ],
 
+  masdarNotes: [
+    { ar: "إِيجَاب", tr: "ʾījāb", en: "requiring; making obligatory" }
+  ],
+
   activeParticiple: "مُوجِب",
   passiveParticiple: "مُوجَب",
 

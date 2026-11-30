@@ -92,6 +92,10 @@ export default {
     "إِعْدَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِعْدَاء", tr: "ʾiʿdāʾ", en: "infecting; transmission" }
+  ],
+
   activeParticiple: "مُعْدٍ",
   passiveParticiple: "مُعْدًى",
 

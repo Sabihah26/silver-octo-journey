@@ -92,6 +92,10 @@ export default {
     "اِسْتِمَاع"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِمَاع", tr: "istimāʿ", en: "listening" }
+  ],
+
   activeParticiple: "مُسْتَمِع",
   passiveParticiple: "مُسْتَمَع",
 

@@ -92,6 +92,10 @@ export default {
     "تَوَجُّه"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَجُّه", tr: "tawajjuh", en: "heading, going; orientation; trend, tendency" }
+  ],
+
   activeParticiple: "مُتَوَجِّه",
   passiveParticiple: "",
 

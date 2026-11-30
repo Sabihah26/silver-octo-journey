@@ -92,6 +92,10 @@ export default {
     "إِثْبَات"
   ],
 
+  masdarNotes: [
+    { ar: "إِثْبَات", tr: "ʾithbāt", en: "proof, evidence; confirmation" }
+  ],
+
   activeParticiple: "مُثْبِت",
   passiveParticiple: "مُثْبَت",
 

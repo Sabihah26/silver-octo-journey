@@ -92,6 +92,10 @@ export default {
     "إِبْغَاض"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْغَاض", tr: "ʾibghāḍ", en: "hatred; usually بُغْض" }
+  ],
+
   activeParticiple: "مُبْغِض",
   passiveParticiple: "مُبْغَض",
 

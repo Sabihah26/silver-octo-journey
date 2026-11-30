@@ -92,6 +92,10 @@ export default {
     "إِجْلَاس"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْلَاس", tr: "ʾijlās", en: "seating" }
+  ],
+
   activeParticiple: "مُجْلِس",
   passiveParticiple: "مُجْلَس",
 

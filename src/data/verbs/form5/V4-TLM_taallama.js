@@ -92,6 +92,10 @@ export default {
     "تَعَلُّم"
   ],
 
+  masdarNotes: [
+    { ar: "تَعَلُّم", tr: "taʿallum", en: "learning" }
+  ],
+
   activeParticiple: "مُتَعَلِّم",
   passiveParticiple: "مُتَعَلَّم",
 

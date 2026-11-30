@@ -92,6 +92,10 @@ export default {
     "إِثْمَار"
   ],
 
+  masdarNotes: [
+    { ar: "إِثْمَار", tr: "ʾithmār", en: "fruiting; yield" }
+  ],
+
   activeParticiple: "مُثْمِر",
   passiveParticiple: "",
 

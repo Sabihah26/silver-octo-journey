@@ -92,6 +92,10 @@ export default {
     "إِرْغَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْغَاء", tr: "irghāʾ", en: "frothing; foaming" }
+  ],
+
   activeParticiple: "مُرْغٍ",
   passiveParticiple: "مُرْغًى",
 

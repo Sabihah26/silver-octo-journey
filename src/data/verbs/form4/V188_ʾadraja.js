@@ -92,6 +92,10 @@ export default {
     "إِدْرَاج"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْرَاج", tr: "ʾidrāj", en: "inclusion, insertion; listing" }
+  ],
+
   activeParticiple: "مُدْرِج",
   passiveParticiple: "مُدْرَج",
 

@@ -92,6 +92,10 @@ export default {
     "إِيرَاث"
   ],
 
+  masdarNotes: [
+    { ar: "إِيرَاث", tr: "ʾīrāth", en: "bequeathing; causing someone to inherit" }
+  ],
+
   activeParticiple: "مُورِث",
   passiveParticiple: "مُورَث",
 

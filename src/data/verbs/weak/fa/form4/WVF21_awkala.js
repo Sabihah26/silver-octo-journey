@@ -92,6 +92,10 @@ export default {
     "إِيكَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِيكَال", tr: "ʾīkāl", en: "entrusting; assignment" }
+  ],
+
   activeParticiple: "مُوكِل",
   passiveParticiple: "مُوكَل",
 

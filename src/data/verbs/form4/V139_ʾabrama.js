@@ -92,6 +92,10 @@ export default {
     "إِبْرَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْرَام", tr: "ʾibrām", en: "conclusion, signing (of an agreement)" }
+  ],
+
   activeParticiple: "مُبْرِم",
   passiveParticiple: "مُبْرَم",
 

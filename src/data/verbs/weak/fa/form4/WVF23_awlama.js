@@ -92,6 +92,10 @@ export default {
     "إِيلَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِيلَام", tr: "ʾīlām", en: "hosting a banquet" }
+  ],
+
   activeParticiple: "مُولِم",
   passiveParticiple: "",
 

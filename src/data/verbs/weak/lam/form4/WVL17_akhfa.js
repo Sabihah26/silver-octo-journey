@@ -92,6 +92,10 @@ export default {
     "إِخْفَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْفَاء", tr: "ikhfāʾ", en: "hiding; concealment" }
+  ],
+
   activeParticiple: "مُخْفٍ",
   passiveParticiple: "مُخْفًى",
 

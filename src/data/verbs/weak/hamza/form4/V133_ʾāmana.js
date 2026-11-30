@@ -92,6 +92,10 @@ export default {
     "إِيمَان"
   ],
 
+  masdarNotes: [
+    { ar: "إِيمَان", tr: "ʾīmān", en: "faith; belief" }
+  ],
+
   activeParticiple: "مُؤْمِن",
   passiveParticiple: "مُؤْمَن",
 

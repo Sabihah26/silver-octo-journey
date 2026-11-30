@@ -93,6 +93,11 @@ export default {
     "دِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "مُدَاوَاة", tr: "mudāwāh", en: "treatment, medical care" },
+    { ar: "دِوَاء", tr: "diwāʾ", en: "treatment (classical)" }
+  ],
+
   activeParticiple: "مُدَاوٍ",
   passiveParticiple: "مُدَاوًى",
 

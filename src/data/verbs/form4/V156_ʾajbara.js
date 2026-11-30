@@ -92,6 +92,10 @@ export default {
     "إِجْبَار"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْبَار", tr: "ʾijbār", en: "forcing, compulsion" }
+  ],
+
   activeParticiple: "مُجْبِر",
   passiveParticiple: "مُجْبَر",
 

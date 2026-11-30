@@ -92,6 +92,10 @@ export default {
     "اِنْطِلَاق"
   ],
 
+  masdarNotes: [
+    { ar: "اِنْطِلَاق", tr: "inṭilāq", en: "departure; start; launch; starting point" }
+  ],
+
   activeParticiple: "مُنْطَلِق",
   passiveParticiple: "",
 

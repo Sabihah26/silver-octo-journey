@@ -92,6 +92,10 @@ export default {
     "إِحَاطَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِحَاطَة", tr: "ʾiḥāṭah", en: "surrounding; comprehension" }
+  ],
+
   activeParticiple: "مُحِيط",
   passiveParticiple: "مُحَاط",
 

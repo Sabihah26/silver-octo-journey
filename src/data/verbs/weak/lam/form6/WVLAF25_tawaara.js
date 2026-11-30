@@ -92,6 +92,10 @@ export default {
     "تَوَارٍ"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَارٍ", tr: "tawārin", en: "hiding; disappearance" }
+  ],
+
   activeParticiple: "مُتَوَارٍ",
   passiveParticiple: "",
 

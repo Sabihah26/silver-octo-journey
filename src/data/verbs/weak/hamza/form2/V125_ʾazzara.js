@@ -92,6 +92,10 @@ export default {
     "تَأْزِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْزِير", tr: "taʾzīr", en: "support, strengthening; wrapping in an izār" }
+  ],
+
   activeParticiple: "مُؤَزِّر",
   passiveParticiple: "مُؤَزَّر",
 

@@ -92,6 +92,10 @@ export default {
     "تَخْرِيج"
   ],
 
+  masdarNotes: [
+    { ar: "تَخْرِيج", tr: "takhrīj", en: "graduating (students); training; tracing of hadith (takhrīj)" }
+  ],
+
   activeParticiple: "مُخَرِّج",
   passiveParticiple: "مُخَرَّج",
 

@@ -92,6 +92,10 @@ export default {
     "إِقْصَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِقْصَاء", tr: "ʾiqṣāʾ", en: "exclusion; removing" }
+  ],
+
   activeParticiple: "مُقْصٍ",
   passiveParticiple: "مُقْصًى",
 

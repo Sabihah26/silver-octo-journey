@@ -92,6 +92,10 @@ export default {
     "تَصْوِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَصْوِير", tr: "taṣwīr", en: "photography; filming; depiction; photocopying" }
+  ],
+
   activeParticiple: "مُصَوِّر",
   passiveParticiple: "مُصَوَّر",
 

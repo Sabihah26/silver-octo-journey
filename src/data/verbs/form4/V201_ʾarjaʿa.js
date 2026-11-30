@@ -92,6 +92,10 @@ export default {
     "إِرْجَاع"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْجَاع", tr: "ʾirjāʿ", en: "return, giving back" }
+  ],
+
   activeParticiple: "مُرْجِع",
   passiveParticiple: "مُرْجَع",
 

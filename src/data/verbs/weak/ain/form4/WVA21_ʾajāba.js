@@ -92,6 +92,10 @@ export default {
     "إِجَابَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِجَابَة", tr: "ʾijābah", en: "answer; response" }
+  ],
+
   activeParticiple: "مُجِيب",
   passiveParticiple: "مُجَاب",
 

@@ -93,6 +93,11 @@ export default {
     "مُقَاتَلَة"
   ],
 
+  masdarNotes: [
+    { ar: "قِتَال", tr: "qitāl", en: "fighting, combat" },
+    { ar: "مُقَاتَلَة", tr: "muqātala", en: "fighting, combat (formal)" }
+  ],
+
   activeParticiple: "مُقَاتِل",
   passiveParticiple: "مُقَاتَل",
 

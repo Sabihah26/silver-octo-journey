@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuḥaddathu",
 
     masdar1: "taḥdīth",
-    masdar2: "",
+    masdar2: "ḥadīth",
 
     "active-participle": "muḥaddith",
     "passive-participle": "muḥaddath",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يُحَدِّثُ",
 
   masdar: [
-    "تَحْدِيث"
+    "تَحْدِيث",
+    "حَدِيث"
+  ],
+
+  masdarNotes: [
+    { ar: "تَحْدِيث", tr: "taḥdīth", en: "talking, narrating; updating" },
+    { ar: "حَدِيث", tr: "ḥadīth", en: "talk, conversation; hadith" }
   ],
 
   activeParticiple: "مُحَدِّث",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُحَدَّثُ",
 
     masdar: [
-      "تَحْدِيث"
+      "تَحْدِيث",
+      "حَدِيث"
     ]
   },
 

@@ -92,6 +92,10 @@ export default {
     "إِبْدَاع"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْدَاع", tr: "ʾibdāʿ", en: "creativity; creation, innovation" }
+  ],
+
   activeParticiple: "مُبْدِع",
   passiveParticiple: "مُبْدَع",
 

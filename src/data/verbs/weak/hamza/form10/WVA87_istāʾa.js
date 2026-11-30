@@ -92,6 +92,10 @@ export default {
     "اِسْتِيَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِيَاء", tr: "istiyāʾ", en: "being upset; displeasure" }
+  ],
+
   activeParticiple: "مُسْتَاء",
   passiveParticiple: "",
 

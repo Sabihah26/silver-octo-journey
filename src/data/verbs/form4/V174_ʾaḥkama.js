@@ -92,6 +92,10 @@ export default {
     "إِحْكَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْكَام", tr: "ʾiḥkām", en: "precision, perfection; tightening" }
+  ],
+
   activeParticiple: "مُحْكِم",
   passiveParticiple: "مُحْكَم",
 

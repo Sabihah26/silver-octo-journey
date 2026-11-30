@@ -92,6 +92,10 @@ export default {
     "تَوَقٍّ"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَقٍّ", tr: "tawaqqin", en: "avoiding; taking precautions" }
+  ],
+
   activeParticiple: "مُتَوَقٍّ",
   passiveParticiple: "مُتَوَقًّى",
 

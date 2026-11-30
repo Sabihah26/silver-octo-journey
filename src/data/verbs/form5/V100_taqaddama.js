@@ -92,6 +92,10 @@ export default {
     "تَقَدُّم"
   ],
 
+  masdarNotes: [
+    { ar: "تَقَدُّم", tr: "taqaddum", en: "progress; advance; development" }
+  ],
+
   activeParticiple: "مُتَقَدِّم",
   passiveParticiple: "",
 

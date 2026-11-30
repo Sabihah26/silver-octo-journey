@@ -92,6 +92,10 @@ export default {
     "إِحْرَاج"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْرَاج", tr: "ʾiḥrāj", en: "embarrassing; embarrassment" }
+  ],
+
   activeParticiple: "مُحْرِج",
   passiveParticiple: "مُحْرَج",
 

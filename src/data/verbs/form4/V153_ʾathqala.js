@@ -92,6 +92,10 @@ export default {
     "إِثْقَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِثْقَال", tr: "ʾithqāl", en: "burdening, overloading" }
+  ],
+
   activeParticiple: "مُثْقِل",
   passiveParticiple: "مُثْقَل",
 

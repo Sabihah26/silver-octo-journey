@@ -92,6 +92,10 @@ export default {
     "إِخْمَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْمَاد", tr: "ʾikhmād", en: "extinguishing; suppression" }
+  ],
+
   activeParticiple: "مُخْمِد",
   passiveParticiple: "مُخْمَد",
 

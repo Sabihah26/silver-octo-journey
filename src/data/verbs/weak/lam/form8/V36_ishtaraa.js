@@ -92,6 +92,10 @@ export default {
     "اِشْتِرَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِشْتِرَاء", tr: "ishtirāʾ", en: "buying; purchase" }
+  ],
+
   activeParticiple: "مُشْتَرٍ",
   passiveParticiple: "مُشْتَرًى",
 

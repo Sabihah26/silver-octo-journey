@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuʾadhdhanu",
 
     masdar1: "ʾadhān",
-    masdar2: "",
+    masdar2: "taʾdhīn",
 
     "active-participle": "muʾadhdhin",
     "passive-participle": "",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يُؤَذِّنُ",
 
   masdar: [
-    "أَذَان"
+    "أَذَان",
+    "تَأْذِين"
+  ],
+
+  masdarNotes: [
+    { ar: "أَذَان", tr: "ʾadhān", en: "the call to prayer" },
+    { ar: "تَأْذِين", tr: "taʾdhīn", en: "calling to prayer" }
   ],
 
   activeParticiple: "مُؤَذِّن",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُؤَذَّنُ",
 
     masdar: [
-      "أَذَان"
+      "أَذَان",
+      "تَأْذِين"
     ]
   },
 

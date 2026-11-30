@@ -92,6 +92,10 @@ export default {
     "إِيلَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِيلَام", tr: "ʾīlām", en: "hurting; causing pain" }
+  ],
+
   activeParticiple: "مُؤْلِم",
   passiveParticiple: "مُؤْلَم",
 

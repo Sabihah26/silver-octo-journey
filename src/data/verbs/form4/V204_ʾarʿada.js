@@ -92,6 +92,10 @@ export default {
     "إِرْعَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْعَاد", tr: "ʾirʿād", en: "thundering" }
+  ],
+
   activeParticiple: "مُرْعِد",
   passiveParticiple: "",
 

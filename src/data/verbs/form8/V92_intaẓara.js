@@ -92,6 +92,10 @@ export default {
     "اِنْتِظَار"
   ],
 
+  masdarNotes: [
+    { ar: "اِنْتِظَار", tr: "intiẓār", en: "waiting; expectation" }
+  ],
+
   activeParticiple: "مُنْتَظِر",
   passiveParticiple: "مُنْتَظَر",
 

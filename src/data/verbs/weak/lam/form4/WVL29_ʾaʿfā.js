@@ -92,6 +92,10 @@ export default {
     "إِعْفَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِعْفَاء", tr: "ʾiʿfāʾ", en: "exemption; dismissal (from a post)" }
+  ],
+
   activeParticiple: "مُعْفٍ",
   passiveParticiple: "مُعْفًى",
 

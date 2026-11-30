@@ -92,6 +92,10 @@ export default {
     "إِجْدَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْدَاء", tr: "ijdāʾ", en: "usefulness; benefit" }
+  ],
+
   activeParticiple: "مُجْدٍ",
   passiveParticiple: "مُجْدًى",
 

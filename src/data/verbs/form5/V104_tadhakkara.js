@@ -92,6 +92,10 @@ export default {
     "تَذَكُّر"
   ],
 
+  masdarNotes: [
+    { ar: "تَذَكُّر", tr: "tadhakkur", en: "remembering; recollection" }
+  ],
+
   activeParticiple: "مُتَذَكِّر",
   passiveParticiple: "مُتَذَكَّر",
 

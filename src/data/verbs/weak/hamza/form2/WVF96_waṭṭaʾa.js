@@ -92,6 +92,10 @@ export default {
     "تَوْطِئَة"
   ],
 
+  masdarNotes: [
+    { ar: "تَوْطِئَة", tr: "tawṭiʾah", en: "preparation; paving the way" }
+  ],
+
   activeParticiple: "مُوَطِّئ",
   passiveParticiple: "مُوَطَّأ",
 

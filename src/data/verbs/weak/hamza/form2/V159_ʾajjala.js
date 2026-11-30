@@ -92,6 +92,10 @@ export default {
     "تَأْجِيل"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْجِيل", tr: "taʾjīl", en: "postponement" }
+  ],
+
   activeParticiple: "مُؤَجِّل",
   passiveParticiple: "مُؤَجَّل",
 

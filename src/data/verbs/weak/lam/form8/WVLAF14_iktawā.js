@@ -92,6 +92,10 @@ export default {
     "اِكْتِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِكْتِوَاء", tr: "iktiwāʾ", en: "cauterization" }
+  ],
+
   activeParticiple: "مُكْتَوٍ",
   passiveParticiple: "مُكْتَوًى",
 

@@ -92,6 +92,10 @@ export default {
     "إِذْلَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِذْلَال", tr: "ʾidhlāl", en: "humiliation" }
+  ],
+
   activeParticiple: "مُذِلّ",
   passiveParticiple: "مُذَلّ",
 

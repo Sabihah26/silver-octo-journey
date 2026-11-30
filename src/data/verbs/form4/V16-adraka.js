@@ -92,6 +92,10 @@ export default {
     "إِدْرَاك"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْرَاك", tr: "idrāk", en: "reaching; realization" }
+  ],
+
   activeParticiple: "مُدْرِك",
   passiveParticiple: "مُدْرَك",
 

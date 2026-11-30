@@ -92,6 +92,10 @@ export default {
     "اِسْتِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِوَاء", tr: "istiwāʾ", en: "becoming level; settling" }
+  ],
+
   activeParticiple: "مُسْتَوٍ",
   passiveParticiple: "مُسْتَوًى",
 

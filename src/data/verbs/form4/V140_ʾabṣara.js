@@ -92,6 +92,10 @@ export default {
     "إِبْصَار"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْصَار", tr: "ʾibṣār", en: "sight, vision" }
+  ],
+
   activeParticiple: "مُبْصِر",
   passiveParticiple: "مُبْصَر",
 

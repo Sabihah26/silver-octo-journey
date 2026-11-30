@@ -92,6 +92,10 @@ export default {
     "إِخْلَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْلَاء", tr: "ikhlāʾ", en: "emptying; evacuation" }
+  ],
+
   activeParticiple: "مُخْلٍ",
   passiveParticiple: "مُخْلًى",
 

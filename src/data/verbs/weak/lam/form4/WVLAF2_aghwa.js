@@ -92,6 +92,10 @@ export default {
     "إِغْوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِغْوَاء", tr: "ʾighwāʾ", en: "leading astray; temptation" }
+  ],
+
   activeParticiple: "مُغْوٍ",
   passiveParticiple: "مُغْوًى",
 

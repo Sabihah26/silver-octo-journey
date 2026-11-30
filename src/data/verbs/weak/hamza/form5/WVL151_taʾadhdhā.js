@@ -13,7 +13,7 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "taʾadhdhī",
+    masdar1: "taʾadhdhin",
     masdar2: "",
 
     "active-participle": "mutaʾadhdhin",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَتَأَذَّى",
 
   masdar: [
-    "تَأَذٍّ",
-    "تَأَذِّيًا"
+    "تَأَذٍّ"
+  ],
+
+  masdarNotes: [
+    { ar: "تَأَذٍّ", tr: "taʾadhdhin", en: "suffering harm; distress" }
   ],
 
   activeParticiple: "مُتَأَذٍّ",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "تَأَذٍّ",
-      "تَأَذِّيًا"
+      "تَأَذٍّ"
     ],
 
     form1VowelClass: ""

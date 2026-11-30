@@ -92,6 +92,10 @@ export default {
     "إِتْبَاع"
   ],
 
+  masdarNotes: [
+    { ar: "إِتْبَاع", tr: "ʾitbāʿ", en: "following up; adding" }
+  ],
+
   activeParticiple: "مُتْبِع",
   passiveParticiple: "مُتْبَع",
 

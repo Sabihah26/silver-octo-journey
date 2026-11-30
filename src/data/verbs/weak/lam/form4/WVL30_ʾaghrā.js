@@ -92,6 +92,10 @@ export default {
     "إِغْرَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِغْرَاء", tr: "ʾighrāʾ", en: "temptation; enticement" }
+  ],
+
   activeParticiple: "مُغْرٍ",
   passiveParticiple: "مُغْرًى",
 

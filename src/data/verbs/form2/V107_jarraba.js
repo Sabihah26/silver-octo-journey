@@ -13,8 +13,8 @@ export default {
     "passive-past": "jurriba",
     "passive-present": "yujarrabu",
 
-    masdar1: "tajrīb",
-    masdar2: "tajriba",
+    masdar1: "tajriba",
+    masdar2: "tajrīb",
 
     "active-participle": "mujarrib",
     "passive-participle": "mujarrab",
@@ -89,8 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يُجَرِّبُ",
 
   masdar: [
-    "تَجْرِيب",
-    "تَجْرِبَة"
+    "تَجْرِبَة",
+    "تَجْرِيب"
+  ],
+
+  masdarNotes: [
+    { ar: "تَجْرِبَة", tr: "tajriba", en: "experience; experiment" },
+    { ar: "تَجْرِيب", tr: "tajrīb", en: "trying, testing" }
   ],
 
   activeParticiple: "مُجَرِّب",
@@ -103,8 +108,8 @@ export default {
     passivePresent: "يُجَرَّبُ",
 
     masdar: [
-      "تَجْرِيب",
-      "تَجْرِبَة"
+      "تَجْرِبَة",
+      "تَجْرِيب"
     ]
   },
 

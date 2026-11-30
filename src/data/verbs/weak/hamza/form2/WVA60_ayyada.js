@@ -92,6 +92,10 @@ export default {
     "تَأْيِيد"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْيِيد", tr: "taʾyīd", en: "support; endorsement" }
+  ],
+
   activeParticiple: "مُؤَيِّد",
   passiveParticiple: "مُؤَيَّد",
 

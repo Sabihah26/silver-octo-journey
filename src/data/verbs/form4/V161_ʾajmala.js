@@ -92,6 +92,10 @@ export default {
     "إِجْمَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْمَال", tr: "ʾijmāl", en: "summing up; totality" }
+  ],
+
   activeParticiple: "مُجْمِل",
   passiveParticiple: "مُجْمَل",
 

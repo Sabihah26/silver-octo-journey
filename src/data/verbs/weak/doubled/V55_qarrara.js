@@ -92,6 +92,10 @@ export default {
     "تَقْرِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَقْرِير", tr: "taqrīr", en: "deciding; report; determination" }
+  ],
+
   activeParticiple: "مُقَرِّر",
   passiveParticiple: "مُقَرَّر",
 

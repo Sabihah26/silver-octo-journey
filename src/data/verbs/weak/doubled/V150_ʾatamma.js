@@ -92,6 +92,10 @@ export default {
     "إِتْمَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِتْمَام", tr: "ʾitmām", en: "completion" }
+  ],
+
   activeParticiple: "مُتِمّ",
   passiveParticiple: "مُتَمّ",
 

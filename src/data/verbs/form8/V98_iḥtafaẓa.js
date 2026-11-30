@@ -92,6 +92,10 @@ export default {
     "اِحْتِفَاظ"
   ],
 
+  masdarNotes: [
+    { ar: "اِحْتِفَاظ", tr: "iḥtifāẓ", en: "keeping; retention; preservation" }
+  ],
+
   activeParticiple: "مُحْتَفِظ",
   passiveParticiple: "مُحْتَفَظ",
 

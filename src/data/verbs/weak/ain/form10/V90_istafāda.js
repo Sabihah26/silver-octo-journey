@@ -92,6 +92,10 @@ export default {
     "اِسْتِفَادَة"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِفَادَة", tr: "istifāda", en: "benefit; making use; utilisation" }
+  ],
+
   activeParticiple: "مُسْتَفِيد",
   passiveParticiple: "مُسْتَفَاد",
 

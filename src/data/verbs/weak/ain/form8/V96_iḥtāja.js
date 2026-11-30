@@ -92,6 +92,10 @@ export default {
     "اِحْتِيَاج"
   ],
 
+  masdarNotes: [
+    { ar: "اِحْتِيَاج", tr: "iḥtiyāj", en: "need; requirement" }
+  ],
+
   activeParticiple: "مُحْتَاج",
   passiveParticiple: "مُحْتَاج",
 

@@ -92,6 +92,10 @@ export default {
     "تَسْمِيَة"
   ],
 
+  masdarNotes: [
+    { ar: "تَسْمِيَة", tr: "tasmiya", en: "naming; name, designation; saying bismillāh" }
+  ],
+
   activeParticiple: "مُسَمٍّ",
   passiveParticiple: "مُسَمًّى",
 

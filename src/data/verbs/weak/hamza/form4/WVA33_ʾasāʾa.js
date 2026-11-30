@@ -92,6 +92,10 @@ export default {
     "إِسَاءَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِسَاءَة", tr: "ʾisāʾah", en: "wrongdoing; mistreatment" }
+  ],
+
   activeParticiple: "مُسِيء",
   passiveParticiple: "مُسَاء",
 

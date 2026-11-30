@@ -13,7 +13,7 @@ export default {
     "passive-past": "wuswisa",
     "passive-present": "yuwaswasu",
 
-    masdar1: "waswasah",
+    masdar1: "waswasa",
     masdar2: "waswās",
 
     "active-participle": "muwaswis",
@@ -91,6 +91,11 @@ export default {
   masdar: [
     "وَسْوَسَة",
     "وَسْوَاس"
+  ],
+
+  masdarNotes: [
+    { ar: "وَسْوَسَة", tr: "waswasa", en: "whispering; evil suggestion" },
+    { ar: "وَسْوَاس", tr: "waswās", en: "obsession; troubling thoughts" }
   ],
 
   activeParticiple: "مُوَسْوِس",

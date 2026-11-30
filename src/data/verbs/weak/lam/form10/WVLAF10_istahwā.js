@@ -92,6 +92,10 @@ export default {
     "اِسْتِهْوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِهْوَاء", tr: "istihwāʾ", en: "captivation; enticement" }
+  ],
+
   activeParticiple: "مُسْتَهْوٍ",
   passiveParticiple: "مُسْتَهْوًى",
 

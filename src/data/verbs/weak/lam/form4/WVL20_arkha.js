@@ -92,6 +92,10 @@ export default {
     "إِرْخَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْخَاء", tr: "irkhāʾ", en: "loosening; lowering" }
+  ],
+
   activeParticiple: "مُرْخٍ",
   passiveParticiple: "مُرْخًى",
 

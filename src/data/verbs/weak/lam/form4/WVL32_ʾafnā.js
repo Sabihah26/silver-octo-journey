@@ -92,6 +92,10 @@ export default {
     "إِفْنَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِفْنَاء", tr: "ʾifnāʾ", en: "annihilation; extermination" }
+  ],
+
   activeParticiple: "مُفْنٍ",
   passiveParticiple: "مُفْنًى",
 

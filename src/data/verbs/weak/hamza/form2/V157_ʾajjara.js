@@ -92,6 +92,10 @@ export default {
     "تَأْجِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْجِير", tr: "taʾjīr", en: "renting out, letting" }
+  ],
+
   activeParticiple: "مُؤَجِّر",
   passiveParticiple: "مُؤَجَّر",
 

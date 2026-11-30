@@ -92,6 +92,10 @@ export default {
     "تَوَصُّل"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَصُّل", tr: "tawaṣṣul", en: "reaching; arriving at (a result)" }
+  ],
+
   activeParticiple: "مُتَوَصِّل",
   passiveParticiple: "مُتَوَصَّل",
 

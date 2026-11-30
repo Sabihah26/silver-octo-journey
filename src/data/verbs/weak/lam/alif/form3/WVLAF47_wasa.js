@@ -92,6 +92,10 @@ export default {
     "مُوَاسَاة"
   ],
 
+  masdarNotes: [
+    { ar: "مُوَاسَاة", tr: "muwāsāh", en: "consoling; comfort" }
+  ],
+
   activeParticiple: "مُوَاسٍ",
   passiveParticiple: "مُوَاسًى",
 

@@ -92,6 +92,10 @@ export default {
     "إِطْلَاق"
   ],
 
+  masdarNotes: [
+    { ar: "إِطْلَاق", tr: "ʾiṭlāq", en: "release; launch; firing" }
+  ],
+
   activeParticiple: "مُطْلِق",
   passiveParticiple: "مُطْلَق",
 

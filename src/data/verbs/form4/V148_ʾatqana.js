@@ -92,6 +92,10 @@ export default {
     "إِتْقَان"
   ],
 
+  masdarNotes: [
+    { ar: "إِتْقَان", tr: "ʾitqān", en: "mastery, perfection, precision" }
+  ],
+
   activeParticiple: "مُتْقِن",
   passiveParticiple: "مُتْقَن",
 

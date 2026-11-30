@@ -92,6 +92,10 @@ export default {
     "اِنْضِمَام"
   ],
 
+  masdarNotes: [
+    { ar: "اِنْضِمَام", tr: "inḍimām", en: "joining; accession; membership" }
+  ],
+
   activeParticiple: "مُنْضَمّ",
   passiveParticiple: "",
 

@@ -92,6 +92,10 @@ export default {
     "تَأْوِيل"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْوِيل", tr: "taʾwīl", en: "interpretation; explanation" }
+  ],
+
   activeParticiple: "مُؤَوِّل",
   passiveParticiple: "مُؤَوَّل",
 

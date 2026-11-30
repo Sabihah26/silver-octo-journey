@@ -92,6 +92,10 @@ export default {
     "اِنْزِوَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِنْزِوَاء", tr: "inziwāʾ", en: "withdrawal; seclusion" }
+  ],
+
   activeParticiple: "مُنْزَوٍ",
   passiveParticiple: "",
 

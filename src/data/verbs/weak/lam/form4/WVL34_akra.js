@@ -92,6 +92,10 @@ export default {
     "إِكْرَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِكْرَاء", tr: "ʾikrāʾ", en: "renting out; leasing" }
+  ],
+
   activeParticiple: "مُكْرٍ",
   passiveParticiple: "مُكْرًى",
 

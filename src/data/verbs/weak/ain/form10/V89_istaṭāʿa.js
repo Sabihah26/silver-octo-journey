@@ -92,6 +92,10 @@ export default {
     "اِسْتِطَاعَة"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِطَاعَة", tr: "istiṭāʿa", en: "ability; capability; means" }
+  ],
+
   activeParticiple: "مُسْتَطِيع",
   passiveParticiple: "مُسْتَطَاع",
 

@@ -92,6 +92,10 @@ export default {
     "تَلَوٍّ"
   ],
 
+  masdarNotes: [
+    { ar: "تَلَوٍّ", tr: "talawwin", en: "twisting; writhing" }
+  ],
+
   activeParticiple: "مُتَلَوٍّ",
   passiveParticiple: "",
 

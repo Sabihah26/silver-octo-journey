@@ -92,6 +92,10 @@ export default {
     "إِحْرَاز"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْرَاز", tr: "ʾiḥrāz", en: "scoring; achievement" }
+  ],
+
   activeParticiple: "مُحْرِز",
   passiveParticiple: "مُحْرَز",
 

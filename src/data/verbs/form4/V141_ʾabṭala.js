@@ -92,6 +92,10 @@ export default {
     "إِبْطَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْطَال", tr: "ʾibṭāl", en: "annulment, cancellation" }
+  ],
+
   activeParticiple: "مُبْطِل",
   passiveParticiple: "مُبْطَل",
 

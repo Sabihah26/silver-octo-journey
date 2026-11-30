@@ -92,6 +92,10 @@ export default {
     "تَهْوِيَة"
   ],
 
+  masdarNotes: [
+    { ar: "تَهْوِيَة", tr: "tahwiya", en: "ventilation; airing" }
+  ],
+
   activeParticiple: "مُهَوٍّ",
   passiveParticiple: "مُهَوًّى",
 

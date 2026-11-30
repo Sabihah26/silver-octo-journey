@@ -92,6 +92,10 @@ export default {
     "إِينَاس"
   ],
 
+  masdarNotes: [
+    { ar: "إِينَاس", tr: "ʾīnās", en: "perceiving; keeping company, cheering up" }
+  ],
+
   activeParticiple: "مُؤْنِس",
   passiveParticiple: "مُؤْنَس",
 

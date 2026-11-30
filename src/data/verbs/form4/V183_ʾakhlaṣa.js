@@ -92,6 +92,10 @@ export default {
     "إِخْلَاص"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْلَاص", tr: "ʾikhlāṣ", en: "sincerity, loyalty, devotion" }
+  ],
+
   activeParticiple: "مُخْلِص",
   passiveParticiple: "",
 

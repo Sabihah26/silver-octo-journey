@@ -92,6 +92,10 @@ export default {
     "اِحْمِرَار"
   ],
 
+  masdarNotes: [
+    { ar: "اِحْمِرَار", tr: "iḥmirār", en: "turning red; redness" }
+  ],
+
   activeParticiple: "مُحْمَرّ",
   passiveParticiple: "",
 

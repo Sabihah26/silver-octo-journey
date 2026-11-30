@@ -92,6 +92,10 @@ export default {
     "إِيلَاج"
   ],
 
+  masdarNotes: [
+    { ar: "إِيلَاج", tr: "ʾīlāj", en: "insertion; causing to enter" }
+  ],
+
   activeParticiple: "مُولِج",
   passiveParticiple: "مُولَج",
 

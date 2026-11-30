@@ -92,6 +92,10 @@ export default {
     "إِبْعَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْعَاد", tr: "ʾibʿād", en: "removal; deportation, expulsion" }
+  ],
+
   activeParticiple: "مُبْعِد",
   passiveParticiple: "مُبْعَد",
 

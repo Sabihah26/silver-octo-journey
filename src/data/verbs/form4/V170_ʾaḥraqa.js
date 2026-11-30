@@ -92,6 +92,10 @@ export default {
     "إِحْرَاق"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْرَاق", tr: "ʾiḥrāq", en: "burning; cremation" }
+  ],
+
   activeParticiple: "مُحْرِق",
   passiveParticiple: "مُحْرَق",
 

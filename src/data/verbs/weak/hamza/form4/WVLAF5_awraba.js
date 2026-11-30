@@ -92,6 +92,10 @@ export default {
     "أَوْرَبَة"
   ],
 
+  masdarNotes: [
+    { ar: "أَوْرَبَة", tr: "ʾawrabah", en: "Europeanization" }
+  ],
+
   activeParticiple: "مُؤَوْرِب",
   passiveParticiple: "مُؤَوْرَب",
 

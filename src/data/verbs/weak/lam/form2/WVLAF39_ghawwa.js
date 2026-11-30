@@ -92,6 +92,10 @@ export default {
     "تَغْوِيَة"
   ],
 
+  masdarNotes: [
+    { ar: "تَغْوِيَة", tr: "taghwiyah", en: "misleading; leading astray" }
+  ],
+
   activeParticiple: "مُغَوٍّ",
   passiveParticiple: "مُغَوًّى",
 

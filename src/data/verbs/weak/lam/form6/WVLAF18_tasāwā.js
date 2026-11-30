@@ -92,6 +92,10 @@ export default {
     "تَسَاوٍ"
   ],
 
+  masdarNotes: [
+    { ar: "تَسَاوٍ", tr: "tasāwin", en: "equality; being equal" }
+  ],
+
   activeParticiple: "مُتَسَاوٍ",
   passiveParticiple: "",
 

@@ -92,6 +92,10 @@ export default {
     "إِحْبَاط"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْبَاط", tr: "ʾiḥbāṭ", en: "frustration; foiling" }
+  ],
+
   activeParticiple: "مُحْبِط",
   passiveParticiple: "مُحْبَط",
 

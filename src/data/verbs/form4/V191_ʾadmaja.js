@@ -92,6 +92,10 @@ export default {
     "إِدْمَاج"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْمَاج", tr: "ʾidmāj", en: "integration, merging" }
+  ],
+
   activeParticiple: "مُدْمِج",
   passiveParticiple: "مُدْمَج",
 

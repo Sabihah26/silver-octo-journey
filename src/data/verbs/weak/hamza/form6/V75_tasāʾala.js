@@ -92,6 +92,10 @@ export default {
     "تَسَاؤُل"
   ],
 
+  masdarNotes: [
+    { ar: "تَسَاؤُل", tr: "tasāʾul", en: "wondering; question; query" }
+  ],
+
   activeParticiple: "مُتَسَائِل",
   passiveParticiple: "",
 

@@ -92,6 +92,10 @@ export default {
     "إِخَافَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِخَافَة", tr: "ʾikhāfah", en: "frightening; alarm" }
+  ],
+
   activeParticiple: "مُخِيف",
   passiveParticiple: "مُخَاف",
 

@@ -92,6 +92,10 @@ export default {
     "تَوَدُّد"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَدُّد", tr: "tawaddud", en: "showing affection; ingratiation" }
+  ],
+
   activeParticiple: "مُتَوَدِّد",
   passiveParticiple: "مُتَوَدَّد",
 

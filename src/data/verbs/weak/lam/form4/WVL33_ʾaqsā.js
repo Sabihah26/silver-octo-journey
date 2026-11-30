@@ -92,6 +92,10 @@ export default {
     "إِقْسَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِقْسَاء", tr: "ʾiqsāʾ", en: "hardening" }
+  ],
+
   activeParticiple: "مُقْسٍ",
   passiveParticiple: "مُقْسًى",
 

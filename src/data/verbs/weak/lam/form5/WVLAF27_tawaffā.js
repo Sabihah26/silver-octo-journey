@@ -93,6 +93,11 @@ export default {
     "وَفَاة"
   ],
 
+  masdarNotes: [
+    { ar: "تَوَفٍّ", tr: "tawaffin", en: "taking (of the soul)" },
+    { ar: "وَفَاة", tr: "wafāh", en: "death" }
+  ],
+
   activeParticiple: "مُتَوَفٍّ",
   passiveParticiple: "مُتَوَفًّى",
 

@@ -92,6 +92,10 @@ export default {
     "إِكْمَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِكْمَال", tr: "ʾikmāl", en: "completion; continuation" }
+  ],
+
   activeParticiple: "مُكْمِل",
   passiveParticiple: "مُكْمَل",
 

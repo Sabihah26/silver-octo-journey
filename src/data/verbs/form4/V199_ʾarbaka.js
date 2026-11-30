@@ -92,6 +92,10 @@ export default {
     "إِرْبَاك"
   ],
 
+  masdarNotes: [
+    { ar: "إِرْبَاك", tr: "ʾirbāk", en: "confusing; disruption" }
+  ],
+
   activeParticiple: "مُرْبِك",
   passiveParticiple: "مُرْبَك",
 

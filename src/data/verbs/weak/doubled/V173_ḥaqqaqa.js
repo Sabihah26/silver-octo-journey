@@ -92,6 +92,10 @@ export default {
     "تَحْقِيق"
   ],
 
+  masdarNotes: [
+    { ar: "تَحْقِيق", tr: "taḥqīq", en: "achievement; investigation" }
+  ],
+
   activeParticiple: "مُحَقِّق",
   passiveParticiple: "مُحَقَّق",
 

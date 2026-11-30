@@ -92,6 +92,10 @@ export default {
     "تَزْوِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَزْوِير", tr: "tazwīr", en: "forgery; falsification; (election) rigging" }
+  ],
+
   activeParticiple: "مُزَوِّر",
   passiveParticiple: "مُزَوَّر",
 

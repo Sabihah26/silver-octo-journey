@@ -92,6 +92,10 @@ export default {
     "إِيمَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِيمَاء", tr: "ʾīmāʾ", en: "gesturing; signaling" }
+  ],
+
   activeParticiple: "مُومِئ",
   passiveParticiple: "مُومَأ",
 

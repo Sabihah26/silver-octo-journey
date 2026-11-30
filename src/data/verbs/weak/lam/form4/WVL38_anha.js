@@ -92,6 +92,10 @@ export default {
     "إِنْهَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِنْهَاء", tr: "ʾinhāʾ", en: "finishing; completion" }
+  ],
+
   activeParticiple: "مُنْهٍ",
   passiveParticiple: "مُنْهًى",
 

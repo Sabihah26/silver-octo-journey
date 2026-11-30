@@ -92,6 +92,10 @@ export default {
     "إِدَارَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِدَارَة", tr: "ʾidāra", en: "management, administration" }
+  ],
+
   activeParticiple: "مُدِير",
   passiveParticiple: "مُدَار",
 

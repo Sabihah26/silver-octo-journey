@@ -92,6 +92,10 @@ export default {
     "إِضَاءَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِضَاءَة", tr: "ʾiḍāʾah", en: "illumination; lighting" }
+  ],
+
   activeParticiple: "مُضِيء",
   passiveParticiple: "مُضَاء",
 

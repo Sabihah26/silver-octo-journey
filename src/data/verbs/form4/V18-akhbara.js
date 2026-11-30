@@ -92,6 +92,10 @@ export default {
     "إِخْبَار"
   ],
 
+  masdarNotes: [
+    { ar: "إِخْبَار", tr: "ikhbār", en: "informing; information" }
+  ],
+
   activeParticiple: "مُخْبِر",
   passiveParticiple: "مُخْبَر",
 

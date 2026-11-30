@@ -92,6 +92,10 @@ export default {
     "اِسْتِخْدَام"
   ],
 
+  masdarNotes: [
+    { ar: "اِسْتِخْدَام", tr: "istikhdām", en: "use; usage; employment" }
+  ],
+
   activeParticiple: "مُسْتَخْدِم",
   passiveParticiple: "مُسْتَخْدَم",
 

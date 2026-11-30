@@ -92,6 +92,10 @@ export default {
     "إِدْغَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْغَام", tr: "ʾidghām", en: "assimilation, idghām" }
+  ],
+
   activeParticiple: "مُدْغِم",
   passiveParticiple: "مُدْغَم",
 

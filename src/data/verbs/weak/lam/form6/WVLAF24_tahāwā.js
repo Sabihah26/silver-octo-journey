@@ -92,6 +92,10 @@ export default {
     "تَهَاوٍ"
   ],
 
+  masdarNotes: [
+    { ar: "تَهَاوٍ", tr: "tahāwin", en: "collapse; tumbling down" }
+  ],
+
   activeParticiple: "مُتَهَاوٍ",
   passiveParticiple: "",
 

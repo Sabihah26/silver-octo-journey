@@ -92,6 +92,10 @@ export default {
     "إِبْهَار"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْهَار", tr: "ʾibhār", en: "dazzling effect, spectacle" }
+  ],
+
   activeParticiple: "مُبْهِر",
   passiveParticiple: "مُبْهَر",
 

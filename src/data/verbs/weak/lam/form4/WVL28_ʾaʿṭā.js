@@ -92,6 +92,10 @@ export default {
     "إِعْطَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِعْطَاء", tr: "ʾiʿṭāʾ", en: "giving; granting" }
+  ],
+
   activeParticiple: "مُعْطٍ",
   passiveParticiple: "مُعْطًى",
 

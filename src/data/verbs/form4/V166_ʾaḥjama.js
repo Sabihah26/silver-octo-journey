@@ -92,6 +92,10 @@ export default {
     "إِحْجَام"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْجَام", tr: "ʾiḥjām", en: "refraining, reluctance" }
+  ],
+
   activeParticiple: "مُحْجِم",
   passiveParticiple: "",
 

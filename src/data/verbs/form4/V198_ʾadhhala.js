@@ -92,6 +92,10 @@ export default {
     "إِذْهَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِذْهَال", tr: "ʾidhhāl", en: "stunning" }
+  ],
+
   activeParticiple: "مُذْهِل",
   passiveParticiple: "مُذْهَل",
 

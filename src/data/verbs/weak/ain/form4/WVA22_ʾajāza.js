@@ -92,6 +92,10 @@ export default {
     "إِجَازَة"
   ],
 
+  masdarNotes: [
+    { ar: "إِجَازَة", tr: "ʾijāzah", en: "permission; approval" }
+  ],
+
   activeParticiple: "مُجِيز",
   passiveParticiple: "مُجَاز",
 

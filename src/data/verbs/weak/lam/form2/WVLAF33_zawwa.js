@@ -92,6 +92,10 @@ export default {
     "تَزْوِيَة"
   ],
 
+  masdarNotes: [
+    { ar: "تَزْوِيَة", tr: "tazwiyah", en: "folding; gathering together" }
+  ],
+
   activeParticiple: "مُزَوٍّ",
   passiveParticiple: "مُزَوًّى",
 

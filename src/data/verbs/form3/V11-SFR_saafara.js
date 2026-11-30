@@ -14,7 +14,7 @@ export default {
     "passive-present": "yusāfaru",
 
     masdar1: "safar",
-    masdar2: "musāfarah",
+    masdar2: "musāfara",
 
     "active-participle": "musāfir",
     "passive-participle": "musāfar",
@@ -91,6 +91,11 @@ export default {
   masdar: [
     "سَفَر",
     "مُسَافَرَة"
+  ],
+
+  masdarNotes: [
+    { ar: "سَفَر", tr: "safar", en: "travel, journey" },
+    { ar: "مُسَافَرَة", tr: "musāfara", en: "travelling (formal)" }
   ],
 
   activeParticiple: "مُسَافِر",

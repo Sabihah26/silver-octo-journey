@@ -92,6 +92,10 @@ export default {
     "تَأْثِير"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْثِير", tr: "taʾthīr", en: "influence; effect; impact" }
+  ],
+
   activeParticiple: "مُؤَثِّر",
   passiveParticiple: "مُؤَثَّر",
 

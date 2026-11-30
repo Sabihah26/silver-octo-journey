@@ -92,6 +92,10 @@ export default {
     "إِدْخَال"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْخَال", tr: "ʾidkhāl", en: "insertion; input; admission" }
+  ],
+
   activeParticiple: "مُدْخِل",
   passiveParticiple: "مُدْخَل",
 

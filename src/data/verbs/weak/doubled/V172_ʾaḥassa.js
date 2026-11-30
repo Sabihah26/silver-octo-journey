@@ -92,6 +92,10 @@ export default {
     "إِحْسَاس"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْسَاس", tr: "ʾiḥsās", en: "feeling, sensation" }
+  ],
+
   activeParticiple: "مُحِسّ",
   passiveParticiple: "مُحَسّ",
 

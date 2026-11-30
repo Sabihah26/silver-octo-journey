@@ -92,6 +92,10 @@ export default {
     "إِحْزَان"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْزَان", tr: "ʾiḥzān", en: "saddening" }
+  ],
+
   activeParticiple: "مُحْزِن",
   passiveParticiple: "مُحْزَن",
 

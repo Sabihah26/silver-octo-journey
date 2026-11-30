@@ -92,6 +92,10 @@ export default {
     "اِرْتِئَاء"
   ],
 
+  masdarNotes: [
+    { ar: "اِرْتِئَاء", tr: "irtiʾāʾ", en: "consideration; opinion" }
+  ],
+
   activeParticiple: "مُرْتَئٍ",
   passiveParticiple: "مُرْتَأًى",
 

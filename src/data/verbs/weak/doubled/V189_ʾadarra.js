@@ -92,6 +92,10 @@ export default {
     "إِدْرَار"
   ],
 
+  masdarNotes: [
+    { ar: "إِدْرَار", tr: "ʾidrār", en: "yielding; (medical) urination" }
+  ],
+
   activeParticiple: "مُدِرّ",
   passiveParticiple: "مُدَرّ",
 

@@ -92,6 +92,10 @@ export default {
     "تَأْجِيج"
   ],
 
+  masdarNotes: [
+    { ar: "تَأْجِيج", tr: "taʾjīj", en: "stirring up, fuelling" }
+  ],
+
   activeParticiple: "مُؤَجِّج",
   passiveParticiple: "مُؤَجَّج",
 

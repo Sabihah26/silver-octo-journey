@@ -92,6 +92,10 @@ export default {
     "إِيقَاف"
   ],
 
+  masdarNotes: [
+    { ar: "إِيقَاف", tr: "ʾīqāf", en: "stopping; suspension" }
+  ],
+
   activeParticiple: "مُوقِف",
   passiveParticiple: "مُوقَف",
 

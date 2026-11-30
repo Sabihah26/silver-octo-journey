@@ -14,7 +14,7 @@ export default {
     "passive-present": "yuʾaddā",
 
     masdar1: "ʾadāʾ",
-    masdar2: "",
+    masdar2: "taʾdiya",
 
     "active-participle": "muʾaddin",
     "passive-participle": "muʾaddan",
@@ -89,7 +89,13 @@ export default {
   future_sawfa: "سَوْفَ يُؤَدِّي",
 
   masdar: [
-    "أَدَاء"
+    "أَدَاء",
+    "تَأْدِيَة"
+  ],
+
+  masdarNotes: [
+    { ar: "أَدَاء", tr: "ʾadāʾ", en: "performance; paying (a debt)" },
+    { ar: "تَأْدِيَة", tr: "taʾdiya", en: "carrying out, performing" }
   ],
 
   activeParticiple: "مُؤَدٍّ",
@@ -102,7 +108,8 @@ export default {
     passivePresent: "يُؤَدَّى",
 
     masdar: [
-      "أَدَاء"
+      "أَدَاء",
+      "تَأْدِيَة"
     ]
   },
 

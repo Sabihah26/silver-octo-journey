@@ -92,6 +92,10 @@ export default {
     "إِحْيَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْيَاء", tr: "ʾiḥyāʾ", en: "reviving; revival; commemoration" }
+  ],
+
   activeParticiple: "مُحْيٍ",
   passiveParticiple: "مُحْيًا",
 

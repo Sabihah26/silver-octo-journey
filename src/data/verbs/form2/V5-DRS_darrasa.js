@@ -92,6 +92,10 @@ export default {
     "تَدْرِيس"
   ],
 
+  masdarNotes: [
+    { ar: "تَدْرِيس", tr: "tadrīs", en: "teaching" }
+  ],
+
   activeParticiple: "مُدَرِّس",
   passiveParticiple: "مُدَرَّس",
 

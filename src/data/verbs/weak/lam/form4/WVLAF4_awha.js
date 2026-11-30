@@ -92,6 +92,10 @@ export default {
     "إِيهَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِيهَاء", tr: "ʾīhāʾ", en: "weakening; undermining" }
+  ],
+
   activeParticiple: "مُوهٍ",
   passiveParticiple: "مُوهًى",
 

@@ -92,6 +92,10 @@ export default {
     "اِحْتِرَام"
   ],
 
+  masdarNotes: [
+    { ar: "اِحْتِرَام", tr: "iḥtirām", en: "respect; esteem" }
+  ],
+
   activeParticiple: "مُحْتَرِم",
   passiveParticiple: "مُحْتَرَم",
 

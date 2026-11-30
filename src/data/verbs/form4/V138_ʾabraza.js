@@ -92,6 +92,10 @@ export default {
     "إِبْرَاز"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْرَاز", tr: "ʾibrāz", en: "highlighting, emphasis; presentation" }
+  ],
+
   activeParticiple: "مُبْرِز",
   passiveParticiple: "مُبْرَز",
 

@@ -92,6 +92,10 @@ export default {
     "تَقَيُّؤ"
   ],
 
+  masdarNotes: [
+    { ar: "تَقَيُّؤ", tr: "taqayyuʾ", en: "vomiting" }
+  ],
+
   activeParticiple: "مُتَقَيِّئ",
   passiveParticiple: "",
 

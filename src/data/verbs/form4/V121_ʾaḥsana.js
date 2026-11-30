@@ -92,6 +92,10 @@ export default {
     "إِحْسَان"
   ],
 
+  masdarNotes: [
+    { ar: "إِحْسَان", tr: "ʾiḥsān", en: "doing good; kindness; excellence" }
+  ],
+
   activeParticiple: "مُحْسِن",
   passiveParticiple: "مُحْسَن",
 

@@ -92,6 +92,10 @@ export default {
     "إِتْلَاف"
   ],
 
+  masdarNotes: [
+    { ar: "إِتْلَاف", tr: "ʾitlāf", en: "destruction, damage; disposal" }
+  ],
+
   activeParticiple: "مُتْلِف",
   passiveParticiple: "مُتْلَف",
 

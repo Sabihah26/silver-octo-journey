@@ -92,6 +92,10 @@ export default {
     "إِيحَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِيحَاء", tr: "ʾīḥāʾ", en: "revelation; inspiration" }
+  ],
+
   activeParticiple: "مُوحٍ",
   passiveParticiple: "مُوحًى",
 

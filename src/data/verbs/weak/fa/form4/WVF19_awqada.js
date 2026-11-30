@@ -92,6 +92,10 @@ export default {
     "إِيقَاد"
   ],
 
+  masdarNotes: [
+    { ar: "إِيقَاد", tr: "ʾīqād", en: "lighting; ignition" }
+  ],
+
   activeParticiple: "مُوقِد",
   passiveParticiple: "مُوقَد",
 

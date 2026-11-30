@@ -92,6 +92,10 @@ export default {
     "إِبْدَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْدَاء", tr: "ibdāʾ", en: "showing; expression" }
+  ],
+
   activeParticiple: "مُبْدٍ",
   passiveParticiple: "مُبْدًى",
 

@@ -13,8 +13,8 @@ export default {
     "passive-past": "wulwila",
     "passive-present": "yuwalwalu",
 
-    masdar1: "walwalah",
-    masdar2: "walwāl",
+    masdar1: "walwala",
+    masdar2: "",
 
     "active-participle": "muwalwil",
     "passive-participle": "muwalwal",
@@ -89,8 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يُوَلْوِلُ",
 
   masdar: [
-    "وَلْوَلَة",
-    "وَلْوَال"
+    "وَلْوَلَة"
+  ],
+
+  masdarNotes: [
+    { ar: "وَلْوَلَة", tr: "walwala", en: "wailing, lamentation" }
   ],
 
   activeParticiple: "مُوَلْوِل",
@@ -103,8 +106,7 @@ export default {
     passivePresent: "يُوَلْوَلُ",
 
     masdar: [
-      "وَلْوَلَة",
-      "وَلْوَال"
+      "وَلْوَلَة"
     ]
   },
 

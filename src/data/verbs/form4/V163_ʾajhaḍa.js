@@ -92,6 +92,10 @@ export default {
     "إِجْهَاض"
   ],
 
+  masdarNotes: [
+    { ar: "إِجْهَاض", tr: "ʾijhāḍ", en: "miscarriage; abortion" }
+  ],
+
   activeParticiple: "مُجْهِض",
   passiveParticiple: "مُجْهَض",
 

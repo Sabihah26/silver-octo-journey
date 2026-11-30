@@ -92,6 +92,10 @@ export default {
     "إِصْغَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِصْغَاء", tr: "iṣghāʾ", en: "attentive listening" }
+  ],
+
   activeParticiple: "مُصْغٍ",
   passiveParticiple: "مُصْغًى",
 

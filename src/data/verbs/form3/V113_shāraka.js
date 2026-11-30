@@ -92,6 +92,10 @@ export default {
     "مُشَارَكَة"
   ],
 
+  masdarNotes: [
+    { ar: "مُشَارَكَة", tr: "mushāraka", en: "participation; sharing" }
+  ],
+
   activeParticiple: "مُشَارِك",
   passiveParticiple: "مُشَارَك",
 

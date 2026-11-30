@@ -92,6 +92,10 @@ export default {
     "إِلْقَاء"
   ],
 
+  masdarNotes: [
+    { ar: "إِلْقَاء", tr: "ʾilqāʾ", en: "throwing; delivery" }
+  ],
+
   activeParticiple: "مُلْقٍ",
   passiveParticiple: "مُلْقًى",
 

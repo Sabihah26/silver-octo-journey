@@ -92,6 +92,10 @@ export default {
     "مُطَالَبَة"
   ],
 
+  masdarNotes: [
+    { ar: "مُطَالَبَة", tr: "muṭālaba", en: "demand; claim; call" }
+  ],
+
   activeParticiple: "مُطَالِب",
   passiveParticiple: "مُطَالَب",
 

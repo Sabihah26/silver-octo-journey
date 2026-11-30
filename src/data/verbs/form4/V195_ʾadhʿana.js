@@ -92,6 +92,10 @@ export default {
     "إِذْعَان"
   ],
 
+  masdarNotes: [
+    { ar: "إِذْعَان", tr: "ʾidhʿān", en: "submission, compliance" }
+  ],
+
   activeParticiple: "مُذْعِن",
   passiveParticiple: "",
 

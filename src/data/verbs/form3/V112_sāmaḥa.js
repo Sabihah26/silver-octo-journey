@@ -92,6 +92,10 @@ export default {
     "مُسَامَحَة"
   ],
 
+  masdarNotes: [
+    { ar: "مُسَامَحَة", tr: "musāmaḥa", en: "forgiveness; pardon; tolerance" }
+  ],
+
   activeParticiple: "مُسَامِح",
   passiveParticiple: "مُسَامَح",
 

@@ -14,7 +14,7 @@ export default {
     "passive-present": "yūṣā",
 
     masdar1: "ʾīṣāʾ",
-    masdar2: "waṣiyyah",
+    masdar2: "waṣiyya",
 
     "active-participle": "mūṣin",
     "passive-participle": "mūṣan",
@@ -90,7 +90,12 @@ export default {
 
   masdar: [
     "إِيصَاء",
-    "وَصِيَّة"
+    "وَصِيَّة"
+  ],
+
+  masdarNotes: [
+    { ar: "إِيصَاء", tr: "ʾīṣāʾ", en: "recommending; bequeathing" },
+    { ar: "وَصِيَّة", tr: "waṣiyya", en: "will, testament; recommendation" }
   ],
 
   activeParticiple: "مُوصٍ",
@@ -104,7 +109,7 @@ export default {
 
     masdar: [
       "إِيصَاء",
-      "وَصِيَّة"
+      "وَصِيَّة"
     ]
   },
 

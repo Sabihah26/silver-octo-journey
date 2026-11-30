@@ -92,6 +92,10 @@ export default {
     "إِبْهَاج"
   ],
 
+  masdarNotes: [
+    { ar: "إِبْهَاج", tr: "ʾibhāj", en: "bringing joy" }
+  ],
+
   activeParticiple: "مُبْهِج",
   passiveParticiple: "مُبْهَج",
 
