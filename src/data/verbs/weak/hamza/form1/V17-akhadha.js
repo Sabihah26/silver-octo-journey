@@ -74,7 +74,7 @@ export default {
     cefr: "A1",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "Very common in everyday conversation.",
+    usage: "Very common in everyday conversation. Useful phrases: أَخَذَ إِجَازَةً “to take a holiday / leave”, أَخَذَ الكَلِمَةَ “to take the floor (to speak)”, أَخَذَ بِالنَّصِيحَةِ “to follow the advice”, أَخَذَ البَصَمَاتِ “to take fingerprints”, أَخَذَ لَقْطَةَ شَاشَةٍ “to take a screenshot”, أَخَذَ جُرْعَةً زَائِدَةً “to take an overdose”, أَخَذَ دَوْرَهُ “to take his turn”, أَخَذَ وَقْتًا “to take time”, أَخَذَ بِعَيْنِ الاعْتِبَارِ “to take into account”. Followed by a present verb it means “to start”: أَخَذَ يَبْكِي “he began to cry”.",
     learnerNotes: "The imperative is خُذْ (khudh); the initial hamza is dropped.",
     corpusRank: 50
   },
