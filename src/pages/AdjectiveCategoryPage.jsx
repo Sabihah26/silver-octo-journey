@@ -35,7 +35,8 @@ export default function AdjectiveCategoryPage() {
           display: "grid",
           gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
           gap: 20,
-          maxWidth: 1000,
+          // 16 categories: at most 4 per row (4 × 4) on desktop; still wraps on phones
+          maxWidth: 900,
           margin: "0 auto",
           justifyItems: "center",
         }}
