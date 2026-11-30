@@ -73,6 +73,15 @@ export default function AboutPage() {
           </ul>
         </div>
 
+        {/* SOURCES */}
+        <div style={sectionBox}>
+          <h2 style={sectionTitle}>Sources &amp; Credits</h2>
+          <p style={sectionText}>
+            Qur’an examples come from the Quranic Arabic Corpus, and entries are checked against
+            Wiktionary. <Link to="/sources" style={{ color: "#8cb9e5" }}>See all sources and licences →</Link>
+          </p>
+        </div>
+
         {/* CONTACT */}
         <div style={sectionBox}>
           <h2 style={sectionTitle}>Contact</h2>

@@ -110,7 +110,8 @@ import SuperStudyMode from "./pages/SuperStudyMode";
 import VerbQuiz from "./pages/VerbQuiz";
 
 // ⭐ NEW ABOUT + CONTACT ROUTES
-import AboutPage from "./pages/AboutPage";       // ← NEW
+import AboutPage from "./pages/AboutPage";
+import SourcesPage from "./pages/SourcesPage";       // ← NEW
 import ContactPage from "./pages/ContactPage";   // ← NEW
 
 // ⭐ NEW REPORT ERROR PAGE
@@ -260,6 +261,7 @@ export default function App() {
 
             {/* ⭐ NEW ABOUT + CONTACT ROUTES */}
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/sources" element={<SourcesPage />} />
             <Route path="/contact" element={<ContactPage />} />
 
             {/* ⭐ NEW REPORT ERROR ROUTE */}
