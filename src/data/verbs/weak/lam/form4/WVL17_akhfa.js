@@ -74,7 +74,7 @@ export default {
     cefr: "A2",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "Common in everyday conversation.",
+    usage: "Common in everyday conversation. Transitive, with عَنْ for the person something is hidden from: أَخْفَى الحَقِيقَةَ عَنْ أُمِّهِ “he hid the truth from his mother”. Phrases: أَخْفَى فِي صَدْرِهِ / فِي نَفْسِهِ “to keep to himself, hide in his heart”, أَخْفَى بِسُرْعَةٍ “to hide quickly, whisk out of sight”, لَا يَخْفَى عَلَى أَحَدٍ أَنَّ … “it is no secret that …” (Form I).",
     learnerNotes: "This is a weak-final verb. Its imperative is أَخْفِ (akhfi).",
     corpusRank: 150
   },
