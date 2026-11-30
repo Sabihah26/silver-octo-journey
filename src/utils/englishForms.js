@@ -1,7 +1,7 @@
 // src/utils/englishForms.js
 // ------------------------------------------------------------------
 // English gloss for one person of one tense, e.g.
-//   englishForPerson(verb, "past", "3mp")        → "they bought"
+//   englishForPerson(verb, "past", "3mp")        → "they (m) bought"
 //   englishForPerson(verb, "present", "1s")      → "I buy"
 //   englishForPerson(verb, "passivePast", "2fs") → "you (f) were sent"
 // Built from the verb's own "he …" phrases (englishByType) so irregular
@@ -42,42 +42,55 @@ const TYPE_KEY = {
 };
 
 const isThirdSingular = (p) => p === "3ms" || p === "3fs";
+const ARABIC = /[؀-ۿ]/;
 
-/** "to take part, share; to join" → "take part" */
-export function bareVerb(verb) {
-  const simple = verb?.english?.simple || "";
-  return simple.split(/[;,]/)[0].replace(/^\s*to\s+/i, "").trim();
+function escapeRe(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** Put the right pronoun on a "he …" / "it …" phrase and fix be/do/have agreement. */
+/** "to take part, share; to join" → "take part". Skips Arabic phrases. */
+export function bareVerb(verb) {
+  const simple = verb?.english?.simple || "";
+  const part = simple.split(/[;,]/).find((x) => x.trim() && !ARABIC.test(x)) || "";
+  return part.replace(/^\s*to\s+/i, "").trim();
+}
+
+/** Put the right pronoun on a "he …" / "it …" / "they …" phrase and fix be/do/have agreement. */
 function swapSubject(phrase, p) {
   const pron = EN_PRONOUNS[p];
+  const start = (verbWord) => new RegExp(`^(${escapeRe(pron)}) ${verbWord}\\b`);
   return phrase
     .split(/\s*;\s*/)
     .map((seg) => {
+      if (/^they\b/i.test(seg)) {
+        // "they were equal" → "she was equal", "I was equal"
+        let t = seg.replace(/^they\b/i, pron);
+        if (isThirdSingular(p) || p === "1s") {
+          t = t
+            .replace(start("were"), "$1 was")
+            .replace(start("are"), `$1 ${p === "1s" ? "am" : "is"}`);
+        }
+        return t;
+      }
       if (!/^(he|she|it)\b/i.test(seg)) return seg;
       let s = seg.replace(/^(he|she|it)\b/i, pron);
       if (!isThirdSingular(p)) {
         const I = p === "1s";
         s = s
-          .replace(new RegExp(`^(${escape(pron)}) was\\b`), `$1 ${I ? "was" : "were"}`)
-          .replace(new RegExp(`^(${escape(pron)}) is\\b`), `$1 ${I ? "am" : "are"}`)
-          .replace(new RegExp(`^(${escape(pron)}) does\\b`), "$1 do")
-          .replace(new RegExp(`^(${escape(pron)}) has\\b`), "$1 have");
+          .replace(start("was"), `$1 ${I ? "was" : "were"}`)
+          .replace(start("is"), `$1 ${I ? "am" : "are"}`)
+          .replace(start("does"), "$1 do")
+          .replace(start("has"), "$1 have");
       }
       return s;
     })
     .join("; ");
 }
 
-function escape(s) {
-  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
 /**
- * @param {object} verb      verb data object
- * @param {string} tense     engine tense name (past, present, passivePast, jussive, …)
- * @param {string} p         person key (3ms … 1p)
+ * @param {object} verb   verb data object
+ * @param {string} tense  engine tense name (past, present, passivePast, jussive, …)
+ * @param {string} p      person key (3ms … 1p)
  */
 export function englishForPerson(verb, tense, p) {
   const byType = verb?.englishByType || {};
@@ -88,7 +101,7 @@ export function englishForPerson(verb, tense, p) {
   switch (tense) {
     case "present":
       // "he buys" from the data for he/she; everyone else takes the bare verb
-      if (isThirdSingular(p) && phrase) return swapSubject(phrase, p);
+      if (isThirdSingular(p) && phrase && /^(he|she|it)\b/i.test(phrase)) return swapSubject(phrase, p);
       return bare ? `${pron} ${bare}` : swapSubject(phrase || "", p);
 
     case "negativePresent":
@@ -100,8 +113,6 @@ export function englishForPerson(verb, tense, p) {
       return phrase || (bare ? `${bare}!` : "");
 
     case "jussive":
-      return bare ? `(that) ${pron} ${bare}` : "";
-
     case "subjunctive":
       return bare ? `(that) ${pron} ${bare}` : "";
 
@@ -115,9 +126,13 @@ export function englishForPerson(verb, tense, p) {
     case "negativePast":
       return bare ? `${pron} did not ${bare}` : swapSubject(phrase || "", p);
 
-    default:
+    default: {
       // past, passivePast, passivePresent: the data has the irregular English
-      if (phrase) return swapSubject(phrase, p);
-      return "";
+      const passive = tense === "passivePast" || tense === "passivePresent";
+      if (!phrase || /^(n\/a|not normally used)/i.test(phrase)) return passive ? "—" : "";
+      if (/^(he|she|it|they)\b/i.test(phrase)) return swapSubject(phrase, p);
+      // impersonal ("victory was achieved"): only the he-form has it
+      return p === "3ms" ? phrase : "—";
+    }
   }
 }
