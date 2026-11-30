@@ -4,6 +4,7 @@ import React from "react";
 import { useParams, Link } from "react-router-dom";
 import verbs from "../data/verbs";
 import conjugate, { PERSONS_14 } from "../utils/conjugate";
+import { englishForPerson } from "../utils/englishForms";
 
 // ⭐ Map route tense → verb file englishByType keys
 const ENGLISH_TENSE_KEY_MAP = {
@@ -90,7 +91,7 @@ export default function VerbConjugationPage() {
   };
 
   // ⭐ Extract bare verb
-  const bare = verb.english.simple.replace(/^to\s+/, "").trim();
+  const bare = verb.english.simple.split(/[;,]/)[0].replace(/^\s*to\s+/, "").trim();
 
   // ⭐ FULL IRREGULAR VERB DICTIONARY
   const irregular = {
@@ -189,20 +190,9 @@ export default function VerbConjugationPage() {
       } ${active}`,
   };
 
-  // ⭐ Use verb file meanings when available; fallback to engine
-  const englishMeaningForPerson = (personKey) => {
-    const englishKey = ENGLISH_TENSE_KEY_MAP[tense] || "past";
-
-    // 1) Try verb-specific meaning (Akala, etc.)
-    const fromVerb =
-      verb.englishByType?.[englishKey] || verb.englishByType?.past;
-
-    if (fromVerb) return fromVerb;
-
-    // 2) Fallback to generated sentence per person
-    const engineFn = englishTense[tense] || englishTense.past;
-    return engineFn(personKey);
-  };
+  // ⭐ English per person, adapted from the verb's own "he …" phrases
+  const englishMeaningForPerson = (personKey) =>
+    englishForPerson(verb, tense, personKey) || (englishTense[tense] || englishTense.past)(personKey);
 
   // ⭐ Grouping
   const GROUPS = [
