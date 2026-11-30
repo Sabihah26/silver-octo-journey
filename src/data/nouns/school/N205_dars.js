@@ -16,6 +16,7 @@ export default {
   pluralPattern: "فُعُول",
   definite: "الدَّرْس",
   definiteTr: "ad-dars",
+  masdarOf: { verb: "دَرَسَ", id: "", tr: "darasa", en: "to study" },
   category: "school",
   topics: [
     "education"

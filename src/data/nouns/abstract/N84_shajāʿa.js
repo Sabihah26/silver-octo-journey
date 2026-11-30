@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الشَّجَاعَة",
   definiteTr: "ash-shajāʿa",
+  masdarOf: { verb: "شَجُعَ", id: "", tr: "shajuʿa", en: "to be brave" },
   category: "abstract",
   topics: [
     "qualities"

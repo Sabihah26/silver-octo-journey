@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الاِمْتِحَان",
   definiteTr: "al-imtiḥān",
+  masdarOf: { verb: "اِمْتَحَنَ", id: "", tr: "imtaḥana", en: "to examine, test" },
   category: "school",
   topics: [
     "education"

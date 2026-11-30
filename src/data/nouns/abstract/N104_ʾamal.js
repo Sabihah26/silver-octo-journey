@@ -16,6 +16,7 @@ export default {
   pluralPattern: "أَفْعَال",
   definite: "الأَمَل",
   definiteTr: "al-ʾamal",
+  masdarOf: { verb: "أَمَلَ", id: "", tr: "ʾamala", en: "to hope" },
   category: "abstract",
   topics: [
     "emotions"

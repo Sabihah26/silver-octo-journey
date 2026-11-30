@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الكِتَابَة",
   definiteTr: "al-kitāba",
+  masdarOf: { verb: "كَتَبَ", id: "V3_kataba", tr: "kataba", en: "to write" },
   category: "school",
   topics: [
     "language",

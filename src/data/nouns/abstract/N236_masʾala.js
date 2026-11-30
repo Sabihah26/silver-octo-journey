@@ -16,6 +16,7 @@ export default {
   pluralPattern: "مَفَاعِل",
   definite: "المَسْأَلَة",
   definiteTr: "al-masʾala",
+  masdarOf: { verb: "سَأَلَ", id: "V65_saʾala", tr: "saʾala", en: "to ask" },
   category: "abstract",
   topics: [
     "problems"

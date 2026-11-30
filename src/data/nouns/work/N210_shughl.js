@@ -16,6 +16,7 @@ export default {
   pluralPattern: "أَفْعَال",
   definite: "الشُّغْل",
   definiteTr: "ash-shughl",
+  masdarOf: { verb: "شَغَلَ", id: "", tr: "shaghala", en: "to occupy, keep busy" },
   category: "work",
   topics: [
     "jobs"

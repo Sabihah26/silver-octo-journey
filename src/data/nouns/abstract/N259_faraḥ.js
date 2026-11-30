@@ -16,6 +16,7 @@ export default {
   pluralPattern: "أَفْعَال",
   definite: "الفَرَح",
   definiteTr: "al-faraḥ",
+  masdarOf: { verb: "فَرِحَ", id: "", tr: "fariḥa", en: "to be glad" },
   category: "abstract",
   topics: [
     "emotions"

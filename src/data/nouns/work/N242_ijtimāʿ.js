@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الاِجْتِمَاع",
   definiteTr: "al-ijtimāʿ",
+  masdarOf: { verb: "اِجْتَمَعَ", id: "V37_ijtamaʿa", tr: "ijtamaʿa", en: "to meet, gather" },
   category: "work",
   topics: [
     "work",

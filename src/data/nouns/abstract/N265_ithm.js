@@ -16,6 +16,7 @@ export default {
   pluralPattern: "أَفْعَال",
   definite: "الإِثْم",
   definiteTr: "al-ithm",
+  masdarOf: { verb: "أَثِمَ", id: "V154_ʾathima", tr: "ʾathima", en: "to sin" },
   category: "abstract",
   topics: [
     "religion"

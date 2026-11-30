@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الخِبْرَة",
   definiteTr: "al-khibra",
+  masdarOf: { verb: "خَبَرَ", id: "", tr: "khabara", en: "to know by experience" },
   category: "work",
   topics: [
     "skills",

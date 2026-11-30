@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الأَخْذ",
   definiteTr: "al-akhdh",
+  masdarOf: { verb: "أَخَذَ", id: "V17_akhadha", tr: "ʾakhadha", en: "to take" },
   category: "abstract",
   topics: [
     "daily-life"

@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الصَّبْر",
   definiteTr: "aṣ-ṣabr",
+  masdarOf: { verb: "صَبَرَ", id: "", tr: "ṣabara", en: "to be patient" },
   category: "abstract",
   topics: [
     "qualities"

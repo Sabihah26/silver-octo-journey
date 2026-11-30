@@ -16,6 +16,7 @@ export default {
   pluralPattern: "فُعُول",
   definite: "العِلْم",
   definiteTr: "al-ʿilm",
+  masdarOf: { verb: "عَلِمَ", id: "", tr: "ʿalima", en: "to know" },
   category: "abstract",
   topics: [
     "science"

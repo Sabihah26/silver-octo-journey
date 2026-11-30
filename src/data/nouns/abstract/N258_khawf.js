@@ -16,6 +16,7 @@ export default {
   pluralPattern: "مَفَاعِل",
   definite: "الخَوْف",
   definiteTr: "al-khawf",
+  masdarOf: { verb: "خَافَ", id: "WVA9_khāfa", tr: "khāfa", en: "to fear" },
   category: "abstract",
   topics: [
     "emotions"

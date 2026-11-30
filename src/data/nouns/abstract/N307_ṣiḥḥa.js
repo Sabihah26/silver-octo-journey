@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الصِّحَّة",
   definiteTr: "aṣ-ṣiḥḥa",
+  masdarOf: { verb: "صَحَّ", id: "", tr: "ṣaḥḥa", en: "to be healthy; to be correct" },
   category: "abstract",
   topics: [
     "society"

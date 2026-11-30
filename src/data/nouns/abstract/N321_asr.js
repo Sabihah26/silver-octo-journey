@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الأَسْر",
   definiteTr: "al-asr",
+  masdarOf: { verb: "أَسَرَ", id: "", tr: "ʾasara", en: "to capture, take prisoner" },
   category: "abstract",
   topics: [
     "society"

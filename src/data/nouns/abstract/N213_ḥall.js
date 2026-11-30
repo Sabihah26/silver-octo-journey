@@ -16,6 +16,7 @@ export default {
   pluralPattern: "فُعُول",
   definite: "الحَلّ",
   definiteTr: "al-ḥall",
+  masdarOf: { verb: "حَلَّ", id: "", tr: "ḥalla", en: "to solve; to untie" },
   category: "abstract",
   topics: [
     "problems"

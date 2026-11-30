@@ -16,6 +16,7 @@ export default {
   pluralPattern: "أَفْعِلَة",
   definite: "السُّؤَال",
   definiteTr: "as-suʾāl",
+  masdarOf: { verb: "سَأَلَ", id: "V65_saʾala", tr: "saʾala", en: "to ask" },
   category: "school",
   topics: [
     "education",

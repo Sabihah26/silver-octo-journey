@@ -3,6 +3,7 @@ import React from "react";
 import { useParams, Link } from "react-router-dom";
 
 import verbs from "../data/verbs";
+import nouns from "../data/nouns";
 import conjugate from "../utils/conjugate";
 import ExampleSentenceBox from "../components/ExampleSentenceBox";
 
@@ -248,7 +249,14 @@ export default function VerbSummary() {
               <td style={styles.value}>
                 {verb.masdarNotes.map((m, i) => (
                   <div key={i} style={{ marginBottom: "6px" }}>
-                    <span style={{ fontSize: "1.15em" }}>{m.ar}</span>
+                    {(() => {
+                      const n = nouns.find((x) => x.masdarOf?.id === verb.id && x.arabic === m.ar);
+                      return n ? (
+                        <Link to={`/noun/${n.id}`} style={{ fontSize: "1.15em", color: "inherit" }}>{m.ar}</Link>
+                      ) : (
+                        <span style={{ fontSize: "1.15em" }}>{m.ar}</span>
+                      );
+                    })()}
                     {m.tr && <em style={{ marginLeft: "8px" }}>{m.tr}</em>}
                     {m.en && <span> — {m.en}</span>}
                   </div>

@@ -16,6 +16,7 @@ export default {
   pluralPattern: "تَفَاعِل",
   definite: "التَّجْرِبَة",
   definiteTr: "at-tajriba",
+  masdarOf: { verb: "جَرَّبَ", id: "V107_jarraba", tr: "jarraba", en: "to try, test" },
   category: "abstract",
   topics: [
     "experience",

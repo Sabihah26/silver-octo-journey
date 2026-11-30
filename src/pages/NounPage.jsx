@@ -155,6 +155,20 @@ export default function NounPage() {
                 <span style={styles.rootArabic} lang="ar">{noun.root}</span>
               </p>
             )}
+            {noun.masdarOf?.verb && (
+              <p style={styles.info}>
+                <span style={styles.infoLabel}>Masdar of</span>{" "}
+                {noun.masdarOf.id ? (
+                  <Link to={`/verb/${noun.masdarOf.id}`} lang="ar" style={{ color: "inherit" }}>
+                    {noun.masdarOf.verb}
+                  </Link>
+                ) : (
+                  <span lang="ar">{noun.masdarOf.verb}</span>
+                )}{" "}
+                <em>{noun.masdarOf.tr}</em>
+                {noun.masdarOf.en && <span> ({noun.masdarOf.en})</span>}
+              </p>
+            )}
             {noun.gender && (
               <p style={styles.info}>
                 <span style={styles.infoLabel}>Gender</span>{" "}

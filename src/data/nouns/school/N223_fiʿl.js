@@ -16,6 +16,7 @@ export default {
   pluralPattern: "أَفْعَال",
   definite: "الفِعْل",
   definiteTr: "al-fiʿl",
+  masdarOf: { verb: "فَعَلَ", id: "V15_faala", tr: "faʿala", en: "to do" },
   category: "school",
   topics: [
     "language",

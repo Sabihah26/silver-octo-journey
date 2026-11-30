@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الحَيَاة",
   definiteTr: "al-ḥayāh",
+  masdarOf: { verb: "حَيِيَ", id: "", tr: "ḥayiya", en: "to live" },
   category: "abstract",
   topics: [
     "society"

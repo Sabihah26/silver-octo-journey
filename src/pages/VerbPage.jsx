@@ -4,6 +4,7 @@ import React from "react";
 import { wordColour } from "../styles/wordTypeColours";
 import { useParams, Link } from "react-router-dom";
 import verbs from "../data/verbs";
+import nouns from "../data/nouns";
 
 import conjugate from "../utils/conjugate";
 
@@ -178,6 +179,30 @@ export default function VerbPage() {
                   {verb.formFamily?.name || "—"}
                 </span>
               </p>
+
+              {Array.isArray(verb.masdarNotes) && verb.masdarNotes.length > 0 && (
+                <div style={{ marginBottom: 8 }}>
+                  <strong style={{ color: "#1061e4" }}>
+                    {verb.masdarNotes.length > 1 ? "Masdars:" : "Masdar:"}
+                  </strong>
+                  {verb.masdarNotes.map((m, i) => {
+                    const n = nouns.find((x) => x.masdarOf?.id === verb.id && x.arabic === m.ar);
+                    return (
+                      <div key={i} style={{ marginLeft: 8, marginTop: 4, color: "black" }}>
+                        {n ? (
+                          <Link to={`/noun/${n.id}`} lang="ar" style={{ fontSize: 24, color: "inherit" }}>
+                            {m.ar}
+                          </Link>
+                        ) : (
+                          <span lang="ar" style={{ fontSize: 24 }}>{m.ar}</span>
+                        )}
+                        {m.tr && <em style={{ marginLeft: 8 }}>{m.tr}</em>}
+                        {m.en && <span> — {m.en}</span>}
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
             </div>
           </div>
 

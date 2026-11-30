@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "القِرَاءَة",
   definiteTr: "al-qirāʾa",
+  masdarOf: { verb: "قَرَأَ", id: "V10_qaraa", tr: "qaraʾa", en: "to read; to recite" },
   category: "school",
   topics: [
     "language",

@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "المُحَاضَرَة",
   definiteTr: "al-muḥāḍara",
+  masdarOf: { verb: "حَاضَرَ", id: "", tr: "ḥāḍara", en: "to lecture" },
   category: "school",
   topics: [
     "education"

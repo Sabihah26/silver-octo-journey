@@ -16,6 +16,7 @@ export default {
   pluralPattern: "فَوَاعِيل",
   definite: "التَّارِيخ",
   definiteTr: "at-tārīkh",
+  masdarOf: { verb: "أَرَّخَ", id: "V202_ʾarrakha", tr: "ʾarrakha", en: "to date; to record (history)" },
   category: "abstract",
   topics: [
     "time"

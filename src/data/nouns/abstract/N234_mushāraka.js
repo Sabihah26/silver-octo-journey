@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "المُشَارَكَة",
   definiteTr: "al-mushāraka",
+  masdarOf: { verb: "شَارَكَ", id: "V113_shāraka", tr: "shāraka", en: "to take part, share" },
   category: "abstract",
   topics: [
     "society",

@@ -16,6 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الحُبّ",
   definiteTr: "al-ḥubb",
+  masdarOf: { verb: "أَحَبَّ", id: "V120_ʾaḥabba", tr: "ʾaḥabba", en: "to love" },
   category: "abstract",
   topics: [
     "emotions"
