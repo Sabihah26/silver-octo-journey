@@ -56,7 +56,7 @@ function unpackDoubled(body, form) {
   const m = body.match(/^(.*?)([^ً-ْ])([َُِْ]?)([^ً-ْ])ّ$/u);
   if (!m) return body.slice(0, -1) + SUKUN;
   const [, before, prev, prevVowel, c] = m;
-  if (form === "IX" || prevVowel === FATHA && form !== "I") {
+  if (form === "IX" || (prevVowel === FATHA && (form === "VII" || form === "VIII"))) {
     // اِحْمَرَّ: يَحْمَرِرْنَ — keep the fatha, the doubled letter takes kasra
     return before + prev + prevVowel + c + KASRA + c;
   }

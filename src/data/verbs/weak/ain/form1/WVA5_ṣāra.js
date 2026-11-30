@@ -10,8 +10,8 @@ export default {
     past: "ṣāra",
     present: "yaṣīru",
 
-    "passive-past": "ṣīra",
-    "passive-present": "yuṣāru",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "ṣayrūra",
     masdar2: "maṣīr",
@@ -40,8 +40,8 @@ export default {
     present: "he becomes; it becomes",
     imperative: "become!",
 
-    "passive-past": "N/A (copular/intransitive; impersonal passive is rare)",
-    "passive-present": "N/A (copular/intransitive; impersonal passive is rare)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not become",
     "negative-present": "he does not become",
@@ -106,8 +106,8 @@ export default {
   overrides: {
     past: "صَارَ",
     present: "يَصِيرُ",
-    passivePast: "صِيرَ",
-    passivePresent: "يُصَارُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "صَيْرُورَة",

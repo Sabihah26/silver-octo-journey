@@ -10,8 +10,8 @@ export default {
     past: "sāfara",
     present: "yusāfiru",
 
-    "passive-past": "sūfira",
-    "passive-present": "yusāfaru",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "safar",
     masdar2: "musāfara",
@@ -40,8 +40,8 @@ export default {
     present: "he travels",
     imperative: "travel!",
 
-    "passive-past": "it was traveled",
-    "passive-present": "it is traveled",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not travel",
     "negative-present": "he does not travel",
@@ -99,13 +99,13 @@ export default {
   ],
 
   activeParticiple: "مُسَافِر",
-  passiveParticiple: "مُسَافَر",
+  passiveParticiple: "",
 
   overrides: {
     past: "سَافَرَ",
     present: "يُسَافِرُ",
-    passivePast: "سُوفِرَ",
-    passivePresent: "يُسَافَرُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "سَفَر",

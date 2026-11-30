@@ -10,8 +10,8 @@ export default {
     past: "kharaja",
     present: "yakhruju",
 
-    "passive-past": "khurija",
-    "passive-present": "yukhraju",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "khurūj",
     masdar2: "makhraj",
@@ -40,8 +40,8 @@ export default {
     present: "he goes out",
     imperative: "go out!; get out!",
 
-    "passive-past": "it was gone out of (impersonal)",
-    "passive-present": "it is gone out of (impersonal)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not go out",
     "negative-present": "he does not go out",
@@ -104,8 +104,8 @@ export default {
   overrides: {
     past: "خَرَجَ",
     present: "يَخْرُجُ",
-    passivePast: "خُرِجَ",
-    passivePresent: "يُخْرَجُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "خُرُوج",

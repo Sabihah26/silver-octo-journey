@@ -10,8 +10,8 @@ export default {
     past: "qāma",
     present: "yaqūmu",
 
-    "passive-past": "qīma",
-    "passive-present": "yuqāmu",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "qiyām",
     masdar2: "qawma",
@@ -40,8 +40,8 @@ export default {
     present: "he stands; he gets up",
     imperative: "stand up!; get up!",
 
-    "passive-past": "it was carried out (rare)",
-    "passive-present": "it is carried out (rare)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not stand",
     "negative-present": "he does not stand",
@@ -104,8 +104,8 @@ export default {
   overrides: {
     past: "قَامَ",
     present: "يَقُومُ",
-    passivePast: "قِيمَ",
-    passivePresent: "يُقَامُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "قِيَام",

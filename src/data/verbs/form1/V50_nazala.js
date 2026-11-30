@@ -10,8 +10,8 @@ export default {
     past: "nazala",
     present: "yanzilu",
 
-    "passive-past": "nuzila",
-    "passive-present": "yunzalu",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "nuzūl",
     masdar2: "",
@@ -40,8 +40,8 @@ export default {
     present: "he goes down; he gets off",
     imperative: "come down!; get off!",
 
-    "passive-past": "it was stayed at (impersonal)",
-    "passive-present": "it is stayed at (impersonal)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not go down",
     "negative-present": "he does not go down",
@@ -102,8 +102,8 @@ export default {
   overrides: {
     past: "نَزَلَ",
     present: "يَنْزِلُ",
-    passivePast: "نُزِلَ",
-    passivePresent: "يُنْزَلُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "نُزُول"

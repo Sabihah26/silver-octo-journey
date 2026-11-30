@@ -10,8 +10,8 @@ export default {
     past: "jalasa",
     present: "yajlisu",
 
-    "passive-past": "julisa",
-    "passive-present": "yujlasu",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "julūs",
     masdar2: "jalsa",
@@ -40,8 +40,8 @@ export default {
     present: "he sits down",
     imperative: "sit down!",
 
-    "passive-past": "it was sat on (impersonal)",
-    "passive-present": "it is sat on (impersonal)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not sit down",
     "negative-present": "he does not sit down",
@@ -104,8 +104,8 @@ export default {
   overrides: {
     past: "جَلَسَ",
     present: "يَجْلِسُ",
-    passivePast: "جُلِسَ",
-    passivePresent: "يُجْلَسُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "جُلُوس",

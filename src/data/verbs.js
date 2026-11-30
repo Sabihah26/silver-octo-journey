@@ -12,6 +12,14 @@ const modules = importAll(
 const verbs = modules
   .map((m) => m.default)
   .filter((v) => v && v.type === "verb")
+  // ⭐ Hand the verb's own participles and imperative to the conjugation engine
+  // (via overrides), so every page uses the curated spelling: بَانٍ، مَبْنِيّ، آكِل…
+  .map((v) => {
+    const extra = {};
+    if (v.activeParticiple && !v.overrides?.activeParticiple) extra.activeParticiple = v.activeParticiple;
+    if (v.passiveParticiple && !v.overrides?.passiveParticiple) extra.passiveParticiple = v.passiveParticiple;
+    return Object.keys(extra).length ? { ...v, overrides: { ...(v.overrides || {}), ...extra } } : v;
+  })
   .sort((a, b) => {
     const aId = String(a.id);
     const bId = String(b.id);

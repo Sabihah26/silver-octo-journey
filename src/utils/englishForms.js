@@ -98,13 +98,19 @@ export function englishForPerson(verb, tense, p) {
   const pron = EN_PRONOUNS[p] || "";
   const phrase = byType[TYPE_KEY[tense]];
 
+  // "be able (to)" → I am able / she is able / they are able
+  const be = /^be\s+/i.test(bare) ? bare.replace(/^be\s+/i, "") : null;
+  const beForm = p === "1s" ? "am" : isThirdSingular(p) ? "is" : "are";
+
   switch (tense) {
     case "present":
+      if (be) return `${pron} ${beForm} ${be}`;
       // "he buys" from the data for he/she; everyone else takes the bare verb
       if (isThirdSingular(p) && phrase && /^(he|she|it)\b/i.test(phrase)) return swapSubject(phrase, p);
       return bare ? `${pron} ${bare}` : swapSubject(phrase || "", p);
 
     case "negativePresent":
+      if (be) return `${pron} ${beForm} not ${be}`;
       return bare
         ? `${pron} ${isThirdSingular(p) ? "does" : "do"} not ${bare}`
         : swapSubject(phrase || "", p);

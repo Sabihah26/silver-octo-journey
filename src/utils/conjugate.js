@@ -832,12 +832,16 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     future_sa: future_sa14,
     future_sawfa: future_sawfa14,
 
-    activeParticiple: quad
+    activeParticiple: overrides.activeParticiple
+      ? overrides.activeParticiple
+      : quad
       ? quad.activeParticiple
       : weakType === "hollow" && form === "I"
       ? applyPattern(root, ACTIVE_PARTICIPLE[form]).replace(/ا[وي](ِ)/, "ائ$1") // عَايِش → عَائِش
       : applyPattern(root, ACTIVE_PARTICIPLE[form]),
-    passiveParticiple: noPassive ? "" : quad ? quad.passiveParticiple : applyPattern(root, PASSIVE_PARTICIPLE[form]),
+    passiveParticiple: noPassive
+      ? ""
+      : overrides.passiveParticiple || (quad ? quad.passiveParticiple : applyPattern(root, PASSIVE_PARTICIPLE[form])),
     masdar,
   };
 

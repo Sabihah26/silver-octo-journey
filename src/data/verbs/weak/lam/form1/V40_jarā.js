@@ -10,8 +10,8 @@ export default {
     past: "jarā",
     present: "yajrī",
 
-    "passive-past": "juriya",
-    "passive-present": "yujrā",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "jary",
     masdar2: "jarayān",
@@ -40,8 +40,8 @@ export default {
     present: "he runs; it flows; it is taking place",
     imperative: "run!",
 
-    "passive-past": "it was carried out (impersonal)",
-    "passive-present": "it is carried out (impersonal)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not run; it did not happen",
     "negative-present": "he does not run; it is not happening",
@@ -104,8 +104,8 @@ export default {
   overrides: {
     past: "جَرَى",
     present: "يَجْرِي",
-    passivePast: "جُرِيَ",
-    passivePresent: "يُجْرَى",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "جَرْي",

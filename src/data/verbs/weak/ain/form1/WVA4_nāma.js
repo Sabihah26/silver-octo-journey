@@ -10,8 +10,8 @@ export default {
     past: "nāma",
     present: "yanāmu",
 
-    "passive-past": "nīma",
-    "passive-present": "yunāmu",
+    "passive-past": "",
+    "passive-present": "",
 
     masdar1: "nawm",
     masdar2: "manām",
@@ -40,8 +40,8 @@ export default {
     present: "he sleeps",
     imperative: "sleep!",
 
-    "passive-past": "someone slept (impersonal, rare)",
-    "passive-present": "someone sleeps (impersonal, rare)",
+    "passive-past": "",
+    "passive-present": "",
 
     "negative-past": "he did not sleep",
     "negative-present": "he does not sleep",
@@ -104,8 +104,8 @@ export default {
   overrides: {
     past: "نَامَ",
     present: "يَنَامُ",
-    passivePast: "نِيمَ",
-    passivePresent: "يُنَامُ",
+    passivePast: "",
+    passivePresent: "",
 
     masdar: [
       "نَوْم",
