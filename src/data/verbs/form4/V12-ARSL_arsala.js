@@ -74,7 +74,7 @@ export default {
     cefr: "A1",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "Common in everyday communication.",
+    usage: "Common in everyday communication. Transitive, with إِلَى or لِـ for the person: أَرْسَلَ رِسَالَةً إِلَى صَدِيقِهِ “he sent a message to his friend”. Useful phrases: أَرْسَلَ فَاتُورَةً “to send an invoice / a bill”, أَرْسَلَ بَرِيدًا إِلِكْتُرُونِيًّا “to send an email”, أَرْسَلَ طَرْدًا “to send a parcel”, أَرْسَلَ فِي طَلَبِهِ “to send for him”. رَسَائِلُ مَلْغُومَةٌ “letter bombs”. Related: رِسَالَة “message, letter”, رَسُول “messenger”, مُرْسِل “sender”, إِرْسَال “sending; broadcast”.",
     learnerNotes: "Often used for sending a message, letter, or item to someone.",
     corpusRank: 100
   },

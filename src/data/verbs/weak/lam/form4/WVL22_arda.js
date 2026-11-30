@@ -74,7 +74,7 @@ export default {
     cefr: "A2",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "Common for expressing that someone is pleased or satisfied.",
+    usage: "Common for expressing that someone is pleased or satisfied. Transitive: أَرْضَى الزَّبُونَ “he satisfied the customer”, أَرْضَاهُ بِهَدِيَّةٍ “he won him over with a gift”, مِنَ الصَّعْبِ إِرْضَاءُ الجَمِيعِ “it's hard to please everyone”. The participle مُرْضٍ “satisfactory”: نَتَائِجُ مُرْضِيَةٌ “satisfactory results”.",
     learnerNotes: "This is a weak-final Form IV verb. Its imperative is أَرْضِ (arḍi).",
     corpusRank: 200
   },

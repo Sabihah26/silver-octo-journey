@@ -74,7 +74,7 @@ export default {
     cefr: "B2",
     english: "Upper intermediate",
     arabicLevel: "intermediate",
-    usage: "Transitive: أَرَّخَ الرِّسَالَةَ “he dated the letter”, رِسَالَةٌ مُؤَرَّخَةٌ فِي ١٠ مَايُو “a letter dated 10 May”, أَرَّخَ لِلْحَرْبِ “he chronicled the war” (with لِـ for the subject). The noun مُؤَرِّخ “historian” is the most common word from the verb. Its masdar تَأْرِيخ is the source of تَارِيخ “history; date” (N312).",
+    usage: "Transitive: أَرَّخَ الرِّسَالَةَ “he dated the letter”, رِسَالَةٌ مُؤَرَّخَةٌ فِي ١٠ مَايُو “a letter dated 10 May”, أَرَّخَ لِلْحَرْبِ “he chronicled the war” (with لِـ for the subject). أَرَّخَ بِتَارِيخٍ سَابِقٍ “to backdate”, أَرَّخَ بِتَارِيخٍ لَاحِقٍ “to postdate” (a cheque, a contract). The noun مُؤَرِّخ “historian” is the most common word from the verb. Its masdar تَأْرِيخ is the source of تَارِيخ “history; date” (N312).",
     learnerNotes: "Form II of أ-ر-خ, hamzated: أَرَّخَ – يُؤَرِّخُ (hamza on و in the present). تَأْرِيخ and تَارِيخ are two spellings of the same masdar; تَارِيخ is now the usual noun. A mistake in a date is خَطَأٌ فِي التَّأْرِيخِ.",
     corpusRank: 4000
   },
