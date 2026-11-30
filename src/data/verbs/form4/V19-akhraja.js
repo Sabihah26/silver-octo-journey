@@ -74,7 +74,7 @@ export default {
     cefr: "A2",
     english: "Easy",
     arabicLevel: "beginner",
-    usage: "Common in everyday speech and written Arabic.",
+    usage: "Common in everyday speech and written Arabic. Transitive, with مِنْ for “out of”: أَخْرَجَ الكِتَابَ مِنَ الحَقِيبَةِ “he took the book out of the bag”, أَخْرَجَهُ مِنَ الصُّنْدُوقِ “he took it out of the box”. Useful phrases: أَخْرَجَ بِالقُوَّةِ “to force out, evict”, أَخْرَجَ مِنَ الخِدْمَةِ “to take out of service”, أَخْرَجَهُ مِنْ عُزْلَتِهِ “to draw him out of his isolation”, أَخْرَجَ الهَوَاءَ “to let the air out”. It also means “to direct (a film or play)”: أَخْرَجَ فِيلْمًا / مَسْرَحِيَّةً, with إِخْرَاج “directing” and مُخْرِج “director”.",
     learnerNotes: "أَخْرَجَ is causative: خَرَجَ means “he went out,” while أَخْرَجَ means “he took something out.”",
     corpusRank: 100
   },
