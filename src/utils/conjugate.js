@@ -7,6 +7,12 @@ import { buildMoods, buildPast, isVowelled } from "./moods";
 
 // ⭐ Normalize UI/data labels ("Form I", "Form1", "1") → engine keys ("I")
 const FORM_KEY_MAP = {
+  // Quadriliteral (four-letter root, فَعْلَلَ)
+  "Form Iq (quadriliteral)": "Iq",
+  "Form Iq": "Iq",
+  "Iq (quadriliteral)": "Iq",
+  "Iq": "Iq",
+
   // Roman‑numeral labels
   "Form I": "I",
   "Form II": "II",
@@ -638,16 +644,38 @@ export function expandTo14(tenseMap) {
 // ------------------------------------------------------
 // MAIN ENGINE
 // ------------------------------------------------------
+// ------------------------------------------------------
+// Quadriliteral Form I (فَعْلَلَ) from four radicals, e.g. و-س-و-س
+// ------------------------------------------------------
+function quadForms([a, b, c, d]) {
+  const seat = (w) => w.replace(/^(.ُ)أ/, "$1ؤ"); // مُأَوْرِب → مُؤَوْرِب
+  return {
+    past: a + "َ" + b + "ْ" + c + "َ" + d + "َ",
+    present: seat("يُ" + a + "َ" + b + "ْ" + c + "ِ" + d + "ُ"),
+    passivePast: a + "ُ" + b + "ْ" + c + "ِ" + d + "َ",
+    passivePresent: seat("يُ" + a + "َ" + b + "ْ" + c + "َ" + d + "ُ"),
+    activeParticiple: seat("مُ" + a + "َ" + b + "ْ" + c + "ِ" + d),
+    passiveParticiple: seat("مُ" + a + "َ" + b + "ْ" + c + "َ" + d),
+    masdar: a + "َ" + b + "ْ" + c + "َ" + d + "َة",
+  };
+}
+
 export default function conjugate(rootInput, formInput, overrides = {}) {
   const root = normalizeRoot(rootInput);
-  const weakType = detectWeakType(root);
 
   // ⭐ Normalize "Form I", "Form1", "form1", "1" → "I" etc.
   const form = FORM_KEY_MAP[formInput] || formInput;
 
-  const formPatterns = FORM_PATTERNS[form];
-  const passivePatterns = PASSIVE_FORM_PATTERNS[form];
-  const masdarTemplate = MASDAR_PATTERNS[form];
+  // ⭐ Quadriliteral (فَعْلَلَ): four radicals, built from fixed vowel patterns
+  const quad = form === "Iq" && root.length === 4 ? quadForms(root) : null;
+  const weakType = quad ? "sound" : detectWeakType(root);
+
+  const formPatterns = quad ? {} : FORM_PATTERNS[form];
+  const passivePatterns = quad ? {} : PASSIVE_FORM_PATTERNS[form];
+  const masdarTemplate = quad ? quad.masdar : MASDAR_PATTERNS[form];
+
+  // ⭐ Intransitive verbs mark "no passive" with passivePast: "" in their overrides
+  const noPassive = overrides.passivePast === "";
 
   if (!formPatterns || !passivePatterns || !masdarTemplate) {
     console.error("❌ Invalid form passed to conjugate():", form);
@@ -676,11 +704,11 @@ export default function conjugate(rootInput, formInput, overrides = {}) {
 
 // --- ACTIVE LEMMAS ---
 const lemmaPast =
-  overrides.past || applyPattern(root, formPatterns.past);
+  overrides.past || (quad ? quad.past : applyPattern(root, formPatterns.past));
 
 // Build present lemma (3ms)
 let lemmaPresent =
-  overrides.present || applyPattern(root, formPatterns.present);
+  overrides.present || (quad ? quad.present : applyPattern(root, formPatterns.present));
 
 // ⭐ Apply Form I vowel‑class override BEFORE building the 14 forms
 if (form === "I" && overrides && overrides.form1VowelClass) {
@@ -699,11 +727,13 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
 }
 
   // --- PASSIVE LEMMAS ---
-  const lemmaPassivePast =
-    overrides.passivePast || applyPattern(root, passivePatterns.past);
+  const lemmaPassivePast = noPassive
+    ? ""
+    : overrides.passivePast || (quad ? quad.passivePast : applyPattern(root, passivePatterns.past));
 
-  const lemmaPassivePresent =
-    overrides.passivePresent || applyPattern(root, passivePatterns.present);
+  const lemmaPassivePresent = noPassive
+    ? ""
+    : overrides.passivePresent || (quad ? quad.passivePresent : applyPattern(root, passivePatterns.present));
 
   // --- FULL TABLES (14-person keys) ---
   const presentHint = isVowelled(overrides.present) ? overrides.present : "";
@@ -718,12 +748,14 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     lemmaPast,
     overrides
   );
-  const passivePast14 =
-    (lemmaPassivePast && buildPast(lemmaPassivePast, { weakType, form, passive: true })) ||
-    buildPassivePastFromLemma(lemmaPassivePast);
-  const passivePresent14 =
-    (lemmaPassivePresent && buildMoods(lemmaPassivePresent, weakType, form)?.present) ||
-    buildPassivePresentFromLemma(lemmaPassivePresent);
+  const passivePast14 = noPassive
+    ? {}
+    : (lemmaPassivePast && buildPast(lemmaPassivePast, { weakType, form, passive: true })) ||
+      buildPassivePastFromLemma(lemmaPassivePast);
+  const passivePresent14 = noPassive
+    ? {}
+    : (lemmaPassivePresent && buildMoods(lemmaPassivePresent, weakType, form)?.present) ||
+      buildPassivePresentFromLemma(lemmaPassivePresent);
 
   let jussive14 = buildJussive(present14, root, weakType, form);
   let subjunctive14 = buildSubjunctive(present14, root, weakType, form);
@@ -749,7 +781,7 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
   const future_sa14 = buildFuture(present14, "س");
   const future_sawfa14 = buildFuture(present14, "سوف ");
 
-  const masdar = overrides.masdar || applyPattern(root, masdarTemplate);
+  const masdar = overrides.masdar || (quad ? quad.masdar : applyPattern(root, masdarTemplate));
 
   const tables = {
     past: past14,
@@ -775,8 +807,12 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     future_sa: future_sa14,
     future_sawfa: future_sawfa14,
 
-    activeParticiple: applyPattern(root, ACTIVE_PARTICIPLE[form]),
-    passiveParticiple: applyPattern(root, PASSIVE_PARTICIPLE[form]),
+    activeParticiple: quad
+      ? quad.activeParticiple
+      : weakType === "hollow" && form === "I"
+      ? applyPattern(root, ACTIVE_PARTICIPLE[form]).replace(/ا[وي](ِ)/, "ائ$1") // عَايِش → عَائِش
+      : applyPattern(root, ACTIVE_PARTICIPLE[form]),
+    passiveParticiple: noPassive ? "" : quad ? quad.passiveParticiple : applyPattern(root, PASSIVE_PARTICIPLE[form]),
     masdar,
   };
 

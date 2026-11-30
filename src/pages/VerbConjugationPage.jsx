@@ -57,6 +57,18 @@ export default function VerbConjugationPage() {
   const tableKey = tense;
   const table14 = c.tables[tableKey];
 
+  if (table14 && Object.keys(table14).length === 0 && /^passive/.test(tense)) {
+    return (
+      <div style={{ padding: 20, textAlign: "center", color: "white" }}>
+        <h1>{verb.past} — {englishMeaning[tense] || tense}</h1>
+        <p style={{ fontSize: 22 }}>
+          {verb.past} is intransitive (it doesn't take an object), so it has no passive.
+        </p>
+        <Link to={`/verb/${verb.id}`} style={{ color: "white" }}>← Back to Verb Page</Link>
+      </div>
+    );
+  }
+
   if (!table14) {
     return (
       <div style={{ padding: 20 }}>
