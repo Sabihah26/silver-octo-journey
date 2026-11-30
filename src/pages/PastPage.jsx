@@ -13,7 +13,7 @@ export default function PastPage() {
     return <div style={{ padding: 20 }}>No verb data provided.</div>;
   }
 
-  const result = conjugate(root, form);
+  const result = conjugate(root, form, (location.state || {}).overrides || {});
   const past = result?.past || result?.tables?.past || {};
 
   const rows = Object.entries(past).map(([pronoun, form]) => ({

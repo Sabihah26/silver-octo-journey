@@ -38,7 +38,7 @@ export default function VerbSummary() {
   const formKey = verb.form.replace("Form", "").trim();
 
   // Run unified engine
-  const table = conjugate(verb.root, formKey);
+  const table = conjugate(verb.root, formKey, verb.overrides || {});
 
   // Map engine → human label
   const weakTypeMap = {
@@ -140,23 +140,23 @@ export default function VerbSummary() {
           Full Conjugation Table
         </Link>
 
-        <Link to="/flashcards/present" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
+        <Link to="/flashcards/present" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id, overrides: verb.overrides }} style={styles.navItem}>
           Present Flashcards
         </Link>
 
-        <Link to="/flashcards/passive-past" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
+        <Link to="/flashcards/passive-past" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id, overrides: verb.overrides }} style={styles.navItem}>
           Passive Past Flashcards
         </Link>
 
-        <Link to="/flashcards/passive-present" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
+        <Link to="/flashcards/passive-present" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id, overrides: verb.overrides }} style={styles.navItem}>
           Passive Present Flashcards
         </Link>
 
-        <Link to="/flashcards/imperative" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
+        <Link to="/flashcards/imperative" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id, overrides: verb.overrides }} style={styles.navItem}>
           Imperative Flashcards
         </Link>
 
-        <Link to="/flashcards/moods" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
+        <Link to="/flashcards/moods" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id, overrides: verb.overrides }} style={styles.navItem}>
           Present Moods
         </Link>
 
@@ -179,6 +179,7 @@ export default function VerbSummary() {
               id: verb.id,
               wazan: verb.wazan,
               masdar: verb.masdar,
+              overrides: verb.overrides,
               imperative: verb.imperative,
               negImperative: negativeImperative(
                 verb.present ? verb.present.replace(/^ي/, "ت") : table.jussive?.["أنتَ"],

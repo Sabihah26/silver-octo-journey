@@ -15,7 +15,7 @@ function MasdarPage() {
     );
   }
 
-  const result = conjugate(root, form);
+  const result = conjugate(root, form, (location.state || {}).overrides || {});
   const tables = result?.tables || {};
   const own = location.state?.masdar;
   const masdar = (Array.isArray(own) && own.length ? own.join("، ") : null) ?? (Array.isArray(result?.masdar) ? result.masdar.join("، ") : result?.masdar) ?? tables.masdar ?? "—";

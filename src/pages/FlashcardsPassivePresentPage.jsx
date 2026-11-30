@@ -4,7 +4,8 @@ import conjugate from "../utils/conjugate";
 import AudioPlayer from "../components/AudioPlayer";
 
 export default function FlashcardsPassivePresentPage() {
-  const { state } = useLocation();
+  const location = useLocation();
+  const { state } = location;
   const { verb, root, form } = state || {};
 
   const [showAnswer, setShowAnswer] = useState(false);
@@ -19,7 +20,7 @@ export default function FlashcardsPassivePresentPage() {
     );
   }
 
-  const result = conjugate(root, form);
+  const result = conjugate(root, form, (location.state || {}).overrides || {});
   const passivePresent = result?.passivePresent || result?.tables?.passivePresent || {};
   const entries = Object.entries(passivePresent);
 

@@ -1,4 +1,5 @@
 // ------------------------------------------------------
+import { buildMoods, isVowelled } from "./moods";
 // Unified Arabic Conjugation Engine — lemma‑based
 // Full Sarf engine: weak verbs, Form I patterns, imperatives,
 // jussive/subjunctive, passive, participles, masdar.
@@ -706,7 +707,7 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
 
   // --- FULL TABLES (14-person keys) ---
   const past14 = buildPastFromLemma(lemmaPast, root, weakType, form);
-  const present14 = buildPresentFromLemma(
+  let present14 = buildPresentFromLemma(
     lemmaPresent,
     root,
     weakType,
@@ -717,8 +718,25 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
   const passivePast14 = buildPassivePastFromLemma(lemmaPassivePast);
   const passivePresent14 = buildPassivePresentFromLemma(lemmaPassivePresent);
 
-  const jussive14 = buildJussive(present14, root, weakType, form);
-  const subjunctive14 = buildSubjunctive(present14, root, weakType, form);
+  let jussive14 = buildJussive(present14, root, weakType, form);
+  let subjunctive14 = buildSubjunctive(present14, root, weakType, form);
+  let imperative14 = buildImperativeFromPresent(lemmaPresent, root, weakType, form);
+
+  // ⭐ When the 3ms present is fully vowelled (e.g. from the verb's own data),
+  // rebuild present / subjunctive / jussive / imperative with proper endings
+  // and weak-verb rules (see utils/moods.js).
+  const moods = buildMoods(
+    isVowelled(overrides.present) ? overrides.present : present14["3ms"],
+    weakType,
+    form,
+    root
+  );
+  if (moods) {
+    present14 = moods.present;
+    subjunctive14 = moods.subjunctive;
+    jussive14 = moods.jussive;
+    imperative14 = moods.imperative;
+  }
   const negativePast14 = buildNegativePast(past14);
   const negativePresent14 = buildNegativePresent(present14);
   const future_sa14 = buildFuture(present14, "س");
@@ -729,7 +747,7 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
   const tables = {
     past: past14,
     present: present14,
-    imperative: buildImperativeFromPresent(lemmaPresent, root, weakType, form),
+    imperative: imperative14,
 
     passivePast: passivePast14,
     passivePresent: passivePresent14,

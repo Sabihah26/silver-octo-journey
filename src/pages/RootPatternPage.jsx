@@ -17,7 +17,7 @@ export default function RootPatternPage() {
   }
 
   // Run conjugation engine
-  const result = conjugate(root, form);
+  const result = conjugate(root, form, (location.state || {}).overrides || {});
 
   // Pattern may exist in different places depending on your engine
   const pattern =

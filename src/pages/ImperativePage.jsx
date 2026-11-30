@@ -18,7 +18,7 @@ function ImperativePage() {
     );
   }
 
-  const result = conjugate(root, form) || {};
+  const result = conjugate(root, form, (location.state || {}).overrides || {}) || {};
   const tables = result.tables || {};
   const imperative = state.imperative || "—";
 

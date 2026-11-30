@@ -15,7 +15,7 @@ function ActiveParticiplePage() {
     );
   }
 
-  const result = conjugate(root, form);
+  const result = conjugate(root, form, (location.state || {}).overrides || {});
   const tables = result?.tables || {};
   const activeParticiple = result?.activeParticiple ?? tables.activeParticiple ?? "—";
 

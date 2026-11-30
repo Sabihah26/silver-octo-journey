@@ -15,7 +15,7 @@ function AdverbTimePlacePage() {
     );
   }
 
-  const result = conjugate(root, form);
+  const result = conjugate(root, form, (location.state || {}).overrides || {});
   const tables = result?.tables || {};
   const adverb = tables.adverbOfTimePlace ?? (form !== "I" && result?.passiveParticiple ? result.passiveParticiple : "Form I varies: مَفْعَل or مَفْعِل (e.g. مَكْتَب، مَجْلِس)");
 
