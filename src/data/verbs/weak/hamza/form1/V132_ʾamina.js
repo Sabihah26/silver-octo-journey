@@ -104,6 +104,7 @@ export default {
   passiveParticiple: "مَأْمُون",
 
   overrides: {
+    imperative: "اِيمَنْ",
     past: "أَمِنَ",
     present: "يَأْمَنُ",
     passivePast: "أُمِنَ",

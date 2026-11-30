@@ -647,6 +647,24 @@ export function expandTo14(tenseMap) {
 // ------------------------------------------------------
 // Quadriliteral Form I (فَعْلَلَ) from four radicals, e.g. و-س-و-س
 // ------------------------------------------------------
+function applyImperativeSpelling(imp, wanted) {
+  const have = imp["2ms"];
+  if (have === wanted) return imp;
+  // longest common ending of the engine's and the data's "you (m.)" form
+  let n = 0;
+  while (n < have.length && n < wanted.length && have[have.length - 1 - n] === wanted[wanted.length - 1 - n]) n++;
+  const out = { ...imp, "2ms": wanted };
+  // only carry the change over when the forms share a real stem (≥ 2 letters + marks)
+  if (n >= 3) {
+    const from = have.slice(0, have.length - n);
+    const to = wanted.slice(0, wanted.length - n);
+    for (const k of Object.keys(imp)) {
+      if (k !== "2ms" && imp[k].startsWith(from)) out[k] = to + imp[k].slice(from.length);
+    }
+  }
+  return out;
+}
+
 function quadForms([a, b, c, d]) {
   const seat = (w) => w.replace(/^(.ُ)أ/, "$1ؤ"); // مُأَوْرِب → مُؤَوْرِب
   return {
@@ -775,6 +793,13 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
     subjunctive14 = moods.subjunctive;
     jussive14 = moods.jussive;
     imperative14 = moods.imperative;
+  }
+
+  // ⭐ A verb's own imperative spelling (overrides.imperative) wins:
+  // swap the engine's start for the data's start in every 2nd-person form,
+  // e.g. ائْلَفْ → اِيلَفْ carries through to اِيلَفِي، اِيلَفُوا.
+  if (isVowelled(overrides.imperative) && imperative14 && imperative14["2ms"]) {
+    imperative14 = applyImperativeSpelling(imperative14, overrides.imperative);
   }
   const negativePast14 = buildNegativePast(past14);
   const negativePresent14 = buildNegativePresent(present14);

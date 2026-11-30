@@ -102,6 +102,7 @@ export default {
   passiveParticiple: "مَأْوِيّ",
 
   overrides: {
+    imperative: "اِئْوِ",
     past: "أَوَى",
     present: "يَأْوِي",
     passivePast: "أُوِيَ",

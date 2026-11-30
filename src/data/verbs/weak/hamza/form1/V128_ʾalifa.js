@@ -102,6 +102,7 @@ export default {
   passiveParticiple: "مَأْلُوف",
 
   overrides: {
+    imperative: "اِيلَفْ",
     past: "أَلِفَ",
     present: "يَأْلَفُ",
     passivePast: "أُلِفَ",
