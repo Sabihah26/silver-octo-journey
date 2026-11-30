@@ -3,7 +3,7 @@ export default {
   type: "noun",
   arabic: "مِفْرَش",
   transliteration: "mifrash",
-  english: "blanket",
+  english: "bedspread; tablecloth",
   root: "ف-ر-ش",
   gender: "m",
   singular: "مِفْرَش",
@@ -21,7 +21,7 @@ export default {
     "daily-life",
     "home"
   ],
-  notes: "From فَرَشَ “to spread out”: a cover spread on a bed or table. Plural مَفَارِش. مِفْرَشُ الطَّاوِلَةِ “tablecloth”. For a warm blanket, بَطَّانِيَّة is also used.",
+  notes: "From فَرَشَ “to spread out”: a cover spread on a bed or table. Plural مَفَارِش. مِفْرَشُ الطَّاوِلَةِ “tablecloth”. A warm blanket is بَطَّانِيَّة (or غِطَاء).",
   examples: {
     beginner: [
       {

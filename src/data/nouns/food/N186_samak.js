@@ -8,19 +8,19 @@ export default {
   gender: "m",
   singular: "سَمَكَة",
   dual: "سَمَكَتَانِ",
-  plural: "سَمَك",
+  plural: "أَسْمَاك",
   singularTr: "samaka",
   dualTr: "samakatāni",
-  pluralTr: "samak",
-  pluralType: "collective",
-  pluralPattern: "",
+  pluralTr: "ʾasmāk",
+  pluralType: "broken",
+  pluralPattern: "أَفْعَال",
   definite: "السَّمَك",
   definiteTr: "as-samak",
   category: "food",
   topics: [
     "fish"
   ],
-  notes: "A collective noun: سَمَك is “fish” in general, one fish is سَمَكَة, and أَسْمَاك means “kinds of fish”. A fisherman is صَيَّاد, and صَيْدُ السَّمَكِ is “fishing”. The Qur’an uses حُوت for a (large) fish, as in the story of Yunus, so there is no Quran example for سَمَك.",
+  notes: "A collective noun: سَمَك is “fish” in general, one fish is سَمَكَة, and the plural أَسْمَاك means “fish” (several, or kinds of fish): سُوقُ الأَسْمَاكِ “the fish market”. A fisherman is صَيَّاد, and صَيْدُ السَّمَكِ is “fishing”. The Qur’an uses حُوت for a (large) fish, as in the story of Yunus, so there is no Quran example for سَمَك.",
   examples: {
     beginner: [
       {

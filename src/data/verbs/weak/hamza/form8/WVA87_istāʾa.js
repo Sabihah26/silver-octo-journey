@@ -59,13 +59,13 @@ export default {
   root: "س-و-ء",
   rootFamily: "سَاءَ، يَسُوءُ، اِسْتَاءَ، اِسْتِيَاء",
 
-  form: "Form X",
-  wazan: "اِسْتَفْعَلَ",
+  form: "Form VIII",
+  wazan: "اِفْتَعَلَ",
 
   formFamily: {
-    name: "istafʿala",
-    past: "اِسْتَفْعَلَ",
-    present: "يَسْتَفْعِلُ"
+    name: "iftaʿala",
+    past: "اِفْتَعَلَ",
+    present: "يَفْتَعِلُ"
   },
 
   verbType: "hollow",
@@ -139,7 +139,7 @@ export default {
     ],
 
     formFamily: [
-      "istafʿala"
+      "iftaʿala"
     ]
   },
 
@@ -181,7 +181,7 @@ export default {
   },
 
   audio: "",
-  notes: "Intransitive verb; commonly followed by مِنْ. No passive forms are normally used.",
+  notes: "Form VIII (اِفْتَعَلَ) of س-و-أ: اِسْتَاءَ comes from اِسْتَوَأَ, so the س is part of the root, not the اِسْتَـ of Form X. Masdar اِسْتِيَاء. Intransitive verb; commonly followed by مِنْ. No passive forms are normally used.",
 
   quranExamples: [
     {

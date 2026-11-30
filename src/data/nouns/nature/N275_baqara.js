@@ -8,19 +8,19 @@ export default {
   gender: "f",
   singular: "بَقَرَة",
   dual: "بَقَرَتَانِ",
-  plural: "بَقَرَات",
+  plural: "أَبْقَار",
   singularTr: "baqara",
   dualTr: "baqaratāni",
-  pluralTr: "baqarāt",
-  pluralType: "sound feminine",
-  pluralPattern: "",
+  pluralTr: "ʾabqār",
+  pluralType: "broken",
+  pluralPattern: "أَفْعَال",
   definite: "البَقَرَة",
   definiteTr: "al-baqara",
   category: "nature",
   topics: [
     "animals"
   ],
-  notes: "One cow; the collective بَقَر means “cattle”. A bull is ثَوْر. لَحْمُ البَقَرِ “beef”. سُورَةُ البَقَرَةِ “The Cow” is the second and longest sura of the Qur’an.",
+  notes: "One cow; the plural is أَبْقَار (also بَقَرَات), and the collective بَقَر means “cattle”. A bull is ثَوْر. لَحْمُ البَقَرِ “beef”. سُورَةُ البَقَرَةِ “The Cow” is the second and longest sura of the Qur’an.",
   examples: {
     beginner: [
       {

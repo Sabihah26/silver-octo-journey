@@ -13,7 +13,7 @@ export default {
     "passive-past": "",
     "passive-present": "",
 
-    masdar1: "sawāʾ",
+    masdar1: "siwan",
     masdar2: "",
 
     "active-participle": "sawiyy",
@@ -89,11 +89,11 @@ export default {
   future_sawfa: "سَوْفَ يَسْوَى",
 
   masdar: [
-    "سَوَاء"
+    "سِوًى"
   ],
 
   masdarNotes: [
-    { ar: "سَوَاء", tr: "sawāʾ", en: "equality, sameness" }
+    { ar: "سِوًى", tr: "siwan", en: "evenness, being equal or level" }
   ],
 
   activeParticiple: "سَوِيّ",
@@ -106,7 +106,7 @@ export default {
     passivePresent: "",
 
     masdar: [
-      "سَوَاء"
+      "سِوًى"
     ],
 
     form1VowelClass: "a"
@@ -144,7 +144,7 @@ export default {
 
   relatedNouns: [
     "سَوِيّ",
-    "سَوَاء"
+    "سِوًى"
   ],
 
   synonyms: [

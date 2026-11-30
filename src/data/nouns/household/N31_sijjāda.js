@@ -8,19 +8,19 @@ export default {
   gender: "f",
   singular: "سِجَّادَة",
   dual: "سِجَّادَتَانِ",
-  plural: "سَجَّاد",
+  plural: "سَجَاجِيد",
   singularTr: "sijjāda",
   dualTr: "sijjādatāni",
-  pluralTr: "sajjād",
-  pluralType: "collective",
-  pluralPattern: "",
+  pluralTr: "sajājīd",
+  pluralType: "broken",
+  pluralPattern: "فَعَالِيل",
   definite: "السِّجَّادَة",
   definiteTr: "as-sijjāda",
   category: "household",
   topics: [
     "object"
   ],
-  notes: "From سَجَدَ “to prostrate”: originally the prayer mat (سِجَّادَةُ الصَّلَاةِ), now any rug or carpet. سَجَّاد is the collective “carpets”; also سِجَّادَات.",
+  notes: "From سَجَدَ “to prostrate”: originally the prayer mat (سِجَّادَةُ الصَّلَاةِ), now any rug or carpet. The plural is سَجَاجِيد (also سِجَّادَات); سَجَّاد is the collective “carpeting, carpets”.",
   examples: {
     beginner: [
       {
