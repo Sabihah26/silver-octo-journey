@@ -36,25 +36,25 @@ export default {
   },
 
   englishByType: {
-  past: "he turned red",
-  present: "he turns red",
-  imperative: "turn red!",
+    past: "he turned red",
+    present: "he turns red",
+    imperative: "turn red!",
 
-  "passive-past": "it was turned red; he was made to blush",
-  "passive-present": "it is turned red; he is made to blush",
+    "passive-past": "",
+    "passive-present": "",
 
-  "negative-past": "he did not turn red",
-  "negative-present": "he does not turn red",
-  "negative-future": "he will not turn red",
+    "negative-past": "he did not turn red",
+    "negative-present": "he does not turn red",
+    "negative-future": "he will not turn red",
 
-  "future-sa": "he will turn red",
-  "future-sawfa": "he will turn red",
+    "future-sa": "he will turn red",
+    "future-sawfa": "he will turn red",
 
-  "active-participle": "red; having turned red",
-  "passive-participle": "turned red; reddened",
+    "active-participle": "reddened, flushed (مُحْمَرّ)",
+    "passive-participle": "",
 
-  masdar: "turning red; redness"
-},
+    masdar: "turning red; redness"
+  },
 
   root: "ح-م-ر",
   rootFamily: "حَمَرَ، أَحْمَر، حُمْرَة",
