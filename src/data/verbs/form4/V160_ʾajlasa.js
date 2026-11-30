@@ -183,7 +183,7 @@ export default {
       lemma: "أَجْلَسَ",
       use: "related word",
       morphology: "Noun from the same root ج-ل-س",
-      translation: "… O you who believe! O you who believe! When it is said to you \"Make room,\" in the assemblies then make room, Allah will make room Allah will make room for you. And when it is said \"Rise up,\" …",
+      translation: "… O you who believe! When you are told, \"Make room in the assemblies,\" then make room; Allah will make room for you. And when you are told, \"Rise up,\" …",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=58&verse=11"
     }

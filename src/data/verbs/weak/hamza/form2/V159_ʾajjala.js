@@ -187,7 +187,7 @@ export default {
       lemma: "أَجَّلَ",
       use: "verb",
       morphology: "Form II perfect, second-person masculine singular",
-      translation: "… \"Our Lord profited some of us by others, and we have reached our term which You appointed for us.\" He will say, \"The Fire (is) your abode, will abide forever in it, except …",
+      translation: "… \"Our Lord, some of us profited from others, and we have reached the term which You appointed for us.\" He will say, \"The Fire is your abode, to abide in it forever, except …",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=6&verse=128"
     }

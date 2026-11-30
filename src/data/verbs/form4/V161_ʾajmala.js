@@ -184,7 +184,7 @@ export default {
       lemma: "أَجْمَلَ",
       use: "related word",
       morphology: "Adjective from the same root ج-م-ل",
-      translation: "So be patient, a patience good.",
+      translation: "So be patient with a beautiful patience.",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=70&verse=5"
     }

@@ -186,7 +186,7 @@ export default {
       lemma: "أَجْهَدَ",
       use: "related word",
       morphology: "Form III perfect, third-person masculine singular, a related verb from the same root ج-ه-د",
-      translation: "And whoever strives then only he strives for himself. Indeed, Allah (is) Free from need of the worlds.",
+      translation: "And whoever strives only strives for himself. Indeed, Allah is free of need of the worlds.",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=29&verse=6"
     }
