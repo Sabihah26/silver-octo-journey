@@ -83,7 +83,7 @@ export default {
 
   past: "أَوَى",
   present: "يَأْوِي",
-  imperative: "اِئْوِ",
+  imperative: "ائْوِ",
 
   future_sa: "سَيَأْوِي",
   future_sawfa: "سَوْفَ يَأْوِي",
@@ -102,7 +102,6 @@ export default {
   passiveParticiple: "مَأْوِيّ",
 
   overrides: {
-    imperative: "اِئْوِ",
     past: "أَوَى",
     present: "يَأْوِي",
     passivePast: "أُوِيَ",

@@ -83,7 +83,7 @@ export default {
 
   past: "أَمِنَ",
   present: "يَأْمَنُ",
-  imperative: "اِيمَنْ",
+  imperative: "ائْمَنْ",
 
   future_sa: "سَيَأْمَنُ",
   future_sawfa: "سَوْفَ يَأْمَنُ",
@@ -104,7 +104,6 @@ export default {
   passiveParticiple: "مَأْمُون",
 
   overrides: {
-    imperative: "اِيمَنْ",
     past: "أَمِنَ",
     present: "يَأْمَنُ",
     passivePast: "أُمِنَ",

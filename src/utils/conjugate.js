@@ -797,7 +797,7 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
 
   // ⭐ A verb's own imperative spelling (overrides.imperative) wins:
   // swap the engine's start for the data's start in every 2nd-person form,
-  // e.g. ائْلَفْ → اِيلَفْ carries through to اِيلَفِي، اِيلَفُوا.
+  // e.g. هُبَّ → اهْبُبْ (only "you (m.)" changes when no stem is shared).
   if (isVowelled(overrides.imperative) && imperative14 && imperative14["2ms"]) {
     imperative14 = applyImperativeSpelling(imperative14, overrides.imperative);
   }

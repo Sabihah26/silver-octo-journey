@@ -75,7 +75,7 @@ export default {
     english: "Upper intermediate",
     arabicLevel: "intermediate",
     usage: "Mostly religious and formal. The noun إِثْم “sin” (plural آثَام) is far more common than the verb: لَا إِثْمَ عَلَيْكَ “there is no sin on you, you are not to blame”, الإِثْمُ وَالعُدْوَانُ “sin and aggression”. The participle آثِم “sinful, guilty” (A79) and أَثِيم “great sinner” also appear in the Qur'an.",
-    learnerNotes: "Form I of أ-ث-م, hamzated, pattern فَعِلَ – يَفْعَلُ: أَثِمَ – يَأْثَمُ. It is intransitive, so it has no passive, and the imperative اِيثَمْ is hardly ever used. The hamza changes seat: أَثِمَ, يَأْثَمُ, آثِم (the two hamzas of أَأْثِم merge into آ). Compare ذَنْب “sin, offence” and خَطِيئَة “sin, mistake”.",
+    learnerNotes: "Form I of أ-ث-م, hamzated, pattern فَعِلَ – يَفْعَلُ: أَثِمَ – يَأْثَمُ. It is intransitive, so it has no passive, and the imperative ائْثَمْ is hardly ever used. The hamza changes seat: أَثِمَ, يَأْثَمُ, آثِم (the two hamzas of أَأْثِم merge into آ). Compare ذَنْب “sin, offence” and خَطِيئَة “sin, mistake”.",
     corpusRank: 4500
   },
 
@@ -83,7 +83,7 @@ export default {
 
   past: "أَثِمَ",
   present: "يَأْثَمُ",
-  imperative: "اِيثَمْ",
+  imperative: "ائْثَمْ",
 
   future_sa: "سَيَأْثَمُ",
   future_sawfa: "سَوْفَ يَأْثَمُ",
@@ -102,7 +102,6 @@ export default {
   passiveParticiple: "",
 
   overrides: {
-    imperative: "اِيثَمْ",
     past: "أَثِمَ",
     present: "يَأْثَمُ",
     passivePast: "",

@@ -83,7 +83,7 @@ export default {
 
   past: "أَلِفَ",
   present: "يَأْلَفُ",
-  imperative: "اِيلَفْ",
+  imperative: "ائْلَفْ",
 
   future_sa: "سَيَأْلَفُ",
   future_sawfa: "سَوْفَ يَأْلَفُ",
@@ -102,7 +102,6 @@ export default {
   passiveParticiple: "مَأْلُوف",
 
   overrides: {
-    imperative: "اِيلَفْ",
     past: "أَلِفَ",
     present: "يَأْلَفُ",
     passivePast: "أُلِفَ",
