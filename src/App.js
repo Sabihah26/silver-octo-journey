@@ -20,6 +20,7 @@ import StudyPage from "./pages/StudyPage";
 import RecommendedStudyPage from "./pages/RecommendedStudyPage";
 import StudyAllVerbsPage from "./pages/StudyAllVerbsPage";
 import VerbPage from "./pages/VerbPage";
+import VerbSummary from "./pages/VerbSummary";
 import QuranExamplesPage from "./pages/QuranExamplesPage";
 import VerbConjugationPage from "./pages/VerbConjugationPage";
 
@@ -130,6 +131,7 @@ export default function App() {
               <Route path="/verb/:id/quran-examples" element={<QuranExamplesPage />} />
               <Route path="/verb/:id/grid" element={<VerbGridPage />} />
               <Route path="/verb/:id/:tense" element={<VerbConjugationPage />} />
+              <Route path="/verb-summary/:id" element={<VerbSummary />} />
             </Route>
 
             {/* ⭐ VERB CATEGORY SYSTEM (NEW) */}
