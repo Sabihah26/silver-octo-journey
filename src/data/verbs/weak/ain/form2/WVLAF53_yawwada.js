@@ -68,7 +68,7 @@ export default {
     present: "يُفَعِّلُ"
   },
 
-  verbType: "weak (lafīf maqrūn)",
+  verbType: "hollow",
 
   difficulty: {
     cefr: "C1",

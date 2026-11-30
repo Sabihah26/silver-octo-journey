@@ -68,7 +68,7 @@ export default {
     present: "يُفْعِلُ"
   },
 
-  verbType: "defective (final-weak)",
+  verbType: "defective",
 
   difficulty: {
     cefr: "B1",
@@ -173,5 +173,19 @@ export default {
   },
 
   audio: "",
-  notes: ""
+  notes: "",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 19:22",
+      arabic: "فَحَمَلَتْهُ فَٱنتَبَذَتْ بِهِۦ مَكَانًا قَصِيًّا",
+      focusWord: "قَصِيًّا",
+      lemma: "أَقْصَى",
+      use: "related word",
+      morphology: "Adjective from the same root ق-ص-و",
+      translation: "So she conceived him, and she withdrew with him (to) a place remote.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=19&verse=22"
+    }
+  ]
 };

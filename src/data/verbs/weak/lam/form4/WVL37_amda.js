@@ -68,7 +68,7 @@ export default {
     present: "يُفْعِلُ"
   },
 
-  verbType: "defective (final-weak)",
+  verbType: "defective",
 
   difficulty: {
     cefr: "B1",
@@ -177,5 +177,19 @@ export default {
   },
 
   audio: "",
-  notes: ""
+  notes: "",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 43:8",
+      arabic: "فَأَهْلَكْنَآ أَشَدَّ مِنْهُم بَطْشًا وَمَضَىٰ مَثَلُ ٱلْأَوَّلِينَ",
+      focusWord: "وَمَضَىٰ",
+      lemma: "أَمْضَى",
+      use: "related word",
+      morphology: "Form I perfect, third-person masculine singular, a related verb from the same root م-ض-ي",
+      translation: "Then We destroyed stronger than them (in) power and has passed (the) example (of) the former (people).",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=43&verse=8"
+    }
+  ]
 };

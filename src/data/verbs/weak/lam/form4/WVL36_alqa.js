@@ -68,7 +68,7 @@ export default {
     present: "يُفْعِلُ"
   },
 
-  verbType: "defective (final-weak)",
+  verbType: "defective",
 
   difficulty: {
     cefr: "A2",
@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: ""
+  notes: "",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 75:15",
+      arabic: "وَلَوْ أَلْقَىٰ مَعَاذِيرَهُۥ",
+      focusWord: "أَلْقَىٰ",
+      lemma: "أَلْقَى",
+      use: "verb",
+      morphology: "Form IV perfect, third-person masculine singular",
+      translation: "Even if he presents his excuses.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=75&verse=15"
+    }
+  ]
 };

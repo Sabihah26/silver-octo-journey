@@ -68,7 +68,7 @@ export default {
     present: "يُفْعِلُ"
   },
 
-  verbType: "defective (final-weak)",
+  verbType: "defective",
 
   difficulty: {
     cefr: "A2",
@@ -173,5 +173,19 @@ export default {
   },
 
   audio: "",
-  notes: ""
+  notes: "",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 88:11",
+      arabic: "لَّا تَسْمَعُ فِيهَا لَٰغِيَةً",
+      focusWord: "لَٰغِيَةً",
+      lemma: "أَلْغَى",
+      use: "related word",
+      morphology: "Active participle from the same root ل-غ-و",
+      translation: "Not they will hear therein vain talk.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=88&verse=11"
+    }
+  ]
 };
