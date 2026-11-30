@@ -12,6 +12,10 @@ These fill in `quranExamples` on the word files in `src/data/verbs/`, `nouns/`, 
 
 Run them from the project folder. Review the changes in git before committing.
 
+## Words left without an example on purpose
+
+`word-skip.json` lists nouns, adjectives and adverbs whose only Quran match has a different meaning (for example جَدّ, which means “majesty” in 72:3, not “grandfather”). `npm run quran:word-examples` never adds an example for them. Add an ID there, with the reason, whenever you remove a wrong-meaning example by hand.
+
 ## One-time setup: data files
 
 Put these in `scripts/quran/data/` (that folder is not committed):

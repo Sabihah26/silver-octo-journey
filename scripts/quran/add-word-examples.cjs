@@ -19,6 +19,9 @@ const APPLY = process.argv.includes("--apply");
 // Optional: node add-word-examples.cjs --skip N25,A4  (leave these without an example)
 const skipArg = process.argv.find((a) => a.startsWith("--skip="));
 const SKIP = new Set(skipArg ? skipArg.slice(7).split(",") : []);
+// Words whose only Quran match has a different meaning (see word-skip.json).
+const skipFile = path.join(__dirname, "word-skip.json");
+if (fs.existsSync(skipFile)) for (const id of Object.keys(JSON.parse(fs.readFileSync(skipFile, "utf8")))) SKIP.add(id);
 // Optional: --pick=N3:2:22,A1:2:219  (use this verse instead of the automatic choice)
 // Optional: --alias=N52:nahar,D10:waHod  (match this Corpus lemma, in Buckwalter, instead)
 const aliasArg = process.argv.find((a) => a.startsWith("--alias="));
