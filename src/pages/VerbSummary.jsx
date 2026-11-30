@@ -121,23 +121,23 @@ export default function VerbSummary() {
           Full Conjugation Table
         </Link>
 
-        <Link to="/flashcards/present" style={styles.navItem}>
+        <Link to="/flashcards/present" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
           Present Flashcards
         </Link>
 
-        <Link to="/flashcards/passive-past" style={styles.navItem}>
+        <Link to="/flashcards/passive-past" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
           Passive Past Flashcards
         </Link>
 
-        <Link to="/flashcards/passive-present" style={styles.navItem}>
+        <Link to="/flashcards/passive-present" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
           Passive Present Flashcards
         </Link>
 
-        <Link to="/flashcards/imperative" style={styles.navItem}>
+        <Link to="/flashcards/imperative" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
           Imperative Flashcards
         </Link>
 
-        <Link to="/flashcards/moods" style={styles.navItem}>
+        <Link to="/flashcards/moods" state={{ verb: verb.past, root: verb.root, form: formKey, id: verb.id }} style={styles.navItem}>
           Present Moods
         </Link>
       </div>
@@ -180,7 +180,7 @@ export default function VerbSummary() {
           <tr>
             <td style={styles.label}>Imperative (أنتَ)</td>
             <td style={styles.value}>
-              {table.imperative["أنتَ"]}
+              {table.imperative?.["أنتَ"] || verb.imperative || "—"}
               <button
                 onClick={() =>
                   play(`/audio/verbs/forms/${verb.id}-imperative.mp3`)
@@ -229,7 +229,9 @@ export default function VerbSummary() {
           <tr>
             <td style={styles.label}>Masdar</td>
             <td style={styles.value}>
-              {Array.isArray(table.masdar)
+              {Array.isArray(verb.masdar) && verb.masdar.length
+                ? verb.masdar.join("، ")
+                : Array.isArray(table.masdar)
                 ? table.masdar.join("، ")
                 : table.masdar}
               <button

@@ -85,6 +85,11 @@ import ConjugationInspector from "./pages/ConjugationInspector";
 
 // FLASHCARDS
 import FlashcardsPage from "./pages/FlashcardsPage";
+import FlashcardsPresentPage from "./pages/FlashcardsPresentPage";
+import FlashcardsPassivePastPage from "./pages/FlashcardsPassivePastPage";
+import FlashcardsPassivePresentPage from "./pages/FlashcardsPassivePresentPage";
+import FlashcardsImperativePage from "./pages/FlashcardsImperativePage";
+import FlashcardsMoodsPage from "./pages/FlashcardsMoodsPage";
 
 // TOPICS SYSTEM
 import TopicPage from "./pages/TopicPage";
@@ -222,6 +227,11 @@ export default function App() {
 
             {/* FLASHCARDS */}
             <Route path="/flashcards" element={<FlashcardsPage />} />
+            <Route path="/flashcards/present" element={<FlashcardsPresentPage />} />
+            <Route path="/flashcards/passive-past" element={<FlashcardsPassivePastPage />} />
+            <Route path="/flashcards/passive-present" element={<FlashcardsPassivePresentPage />} />
+            <Route path="/flashcards/imperative" element={<FlashcardsImperativePage />} />
+            <Route path="/flashcards/moods" element={<FlashcardsMoodsPage />} />
 
             {/* TOPICS SYSTEM */}
             <Route path="/topics" element={<TopicPage />} />

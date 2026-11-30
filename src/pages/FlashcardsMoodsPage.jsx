@@ -20,7 +20,7 @@ export default function FlashcardsMoodsPage() {
   }
 
   const result = conjugate(root, form);
-  const moods = result?.tables?.moods || {};
+  const moods = result?.tables?.moods || { "Subjunctive (المنصوب)": result?.subjunctive, "Jussive (المجزوم)": result?.jussive };
   const moodEntries = [];
 
   Object.entries(moods).forEach(([moodName, table]) => {
@@ -37,7 +37,7 @@ export default function FlashcardsMoodsPage() {
     return (
       <div style={{ padding: 20 }}>
         <h2>No mood forms available for flashcards.</h2>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           Back to Summary
         </Link>
       </div>
@@ -115,7 +115,7 @@ export default function FlashcardsMoodsPage() {
       </div>
 
       <div style={{ marginTop: 30 }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           ← Back to Summary
         </Link>
       </div>

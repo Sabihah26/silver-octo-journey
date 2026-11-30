@@ -20,14 +20,14 @@ export default function FlashcardsPresentPage() {
   }
 
   const result = conjugate(root, form);
-  const present = result?.tables?.present || {};
+  const present = result?.present || result?.tables?.present || {};
   const entries = Object.entries(present);
 
   if (entries.length === 0) {
     return (
       <div style={{ padding: 20 }}>
         <h2>No present forms available for flashcards.</h2>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           Back to Summary
         </Link>
       </div>
@@ -105,7 +105,7 @@ export default function FlashcardsPresentPage() {
       </div>
 
       <div style={{ marginTop: 30 }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           ← Back to Summary
         </Link>
       </div>

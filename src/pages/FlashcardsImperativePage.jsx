@@ -20,7 +20,7 @@ export default function FlashcardsImperativePage() {
   }
 
   const result = conjugate(root, form);
-  const tables = result?.tables || {};
+  const tables = { ...(result?.tables || {}), imperative: result?.imperative || result?.tables?.imperative };
   const imperativeTable =
     (tables.imperative && typeof tables.imperative === "object"
       ? tables.imperative
@@ -32,7 +32,7 @@ export default function FlashcardsImperativePage() {
     return (
       <div style={{ padding: 20 }}>
         <h2>No imperative forms available for flashcards.</h2>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           Back to Summary
         </Link>
       </div>
@@ -103,7 +103,7 @@ export default function FlashcardsImperativePage() {
       </div>
 
       <div style={{ marginTop: 30 }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           ← Back to Summary
         </Link>
       </div>

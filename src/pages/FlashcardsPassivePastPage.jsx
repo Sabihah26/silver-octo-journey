@@ -20,14 +20,14 @@ export default function FlashcardsPassivePastPage() {
   }
 
   const result = conjugate(root, form);
-  const passivePast = result?.tables?.passivePast || {};
+  const passivePast = result?.passivePast || result?.tables?.passivePast || {};
   const entries = Object.entries(passivePast);
 
   if (entries.length === 0) {
     return (
       <div style={{ padding: 20 }}>
         <h2>No passive past forms available for flashcards.</h2>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           Back to Summary
         </Link>
       </div>
@@ -98,7 +98,7 @@ export default function FlashcardsPassivePastPage() {
       </div>
 
       <div style={{ marginTop: 30 }}>
-        <Link to="/verb-summary" state={{ verb, root, form }}>
+        <Link to={`/verb-summary/${state?.id || ""}`}>
           ← Back to Summary
         </Link>
       </div>
