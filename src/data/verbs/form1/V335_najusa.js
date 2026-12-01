@@ -177,5 +177,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ن-ج-س (نَجُسَ – يَنْجُسُ). It means to become (ritually) impure. Related: نَجَاسَة “impurity”, نَجِس “impure”, تَنَجَّسَ. Opposite: طَهُرَ."
+  notes: "Form I of ن-ج-س (نَجُسَ – يَنْجُسُ). It means to become (ritually) impure. Related: نَجَاسَة “impurity”, نَجِس “impure”, تَنَجَّسَ. Opposite: طَهُرَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 9:28",
+      arabic: "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْمُشْرِكُونَ نَجَسٌ فَلَا يَقْرَبُوا۟ ٱلْمَسْجِدَ ٱلْحَرَامَ بَعْدَ عَامِهِمْ هَٰذَا …",
+      focusWord: "نَجَسٌ",
+      lemma: "نَجُسَ",
+      use: "related word",
+      morphology: "Noun from the same root ن-ج-س",
+      translation: "O you who believe! O you who believe! O you who believe! Indeed, the polytheists (are) unclean, so let them not come near so let them not come near Al-Masjid Al-Haraam Al-Masjid Al-Haraam after this, their (final) year. this, their (final) year. …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=9&verse=28"
+    }
+  ]
 };

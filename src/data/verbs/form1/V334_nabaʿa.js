@@ -184,5 +184,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ن-ب-ع (نَبَعَ – يَنْبُعُ). It means to spring or gush; figuratively, to stem from (مِنْ). Related: يَنْبُوع “spring”, مَنْبَع “source”."
+  notes: "Form I of ن-ب-ع (نَبَعَ – يَنْبُعُ). It means to spring or gush; figuratively, to stem from (مِنْ). Related: يَنْبُوع “spring”, مَنْبَع “source”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 17:90",
+      arabic: "وَقَالُوا۟ لَن نُّؤْمِنَ لَكَ حَتَّىٰ تَفْجُرَ لَنَا مِنَ ٱلْأَرْضِ يَنۢبُوعًا",
+      focusWord: "يَنۢبُوعًا",
+      lemma: "نَبَعَ",
+      use: "related word",
+      morphology: "Noun from the same root ن-ب-ع",
+      translation: "And they say, \"Never we will believe in you until you cause to gush forth for us from the earth a spring.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=17&verse=90"
+    }
+  ]
 };

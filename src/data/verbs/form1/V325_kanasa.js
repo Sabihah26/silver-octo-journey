@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ك-ن-س (كَنَسَ – يَكْنِسُ). It means to sweep. Related: مِكْنَسَة “broom”, مِكْنَسَةٌ كَهْرَبَائِيَّةٌ “vacuum cleaner”."
+  notes: "Form I of ك-ن-س (كَنَسَ – يَكْنِسُ). It means to sweep. Related: مِكْنَسَة “broom”, مِكْنَسَةٌ كَهْرَبَائِيَّةٌ “vacuum cleaner”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 81:16",
+      arabic: "ٱلْجَوَارِ ٱلْكُنَّسِ",
+      focusWord: "ٱلْكُنَّسِ",
+      lemma: "كَنَسَ",
+      use: "related word",
+      morphology: "Adjective from the same root ك-ن-س",
+      translation: "Those that run (and) disappear,",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=81&verse=16"
+    }
+  ]
 };
