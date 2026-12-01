@@ -235,8 +235,8 @@ export function buildMoods(present3ms, weakType, form, root = []) {
       rest = (wasl === "اُ" ? "اؤْ" : "ائْ") + rest.slice(2); // ائْتِ
     } else if (/^ئِ/.test(rest)) {
       rest = "إ" + rest.slice(1); // تَئِدْ → إِدْ
-    } else if (rest[1] === SUKUN) {
-      // starts with a consonant cluster: add hamzat al-wasl
+    } else if (rest[1] === SUKUN || rest[1] === SHADDA) {
+      // starts with a consonant cluster (اُكْتُبْ) or a doubled letter (اِتَّخِذْ): add hamzat al-wasl
       rest = wasl + rest;
     }
     imperative[k] = rest;
