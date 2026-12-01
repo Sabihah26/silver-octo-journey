@@ -205,7 +205,7 @@ export function buildMoods(present3ms, weakType, form, root = []) {
       if (FEM_PL.includes(k)) { ind = sub = jus = p + stem + FATHA + "يْنَ"; }
     }
 
-    const tidy = (x) => fixHamzaSeat(k === "1s" ? fix1s(x) : x).replace(/أَا/g, "آ").replace(/يَى$/, "يَا"); // يَقْرَآنِ ; يُحْيَا
+    const tidy = (x) => fixHamzaSeat(k === "1s" ? fix1s(x) : x).replace(/أَا/g, "آ").replace(/يَى$/, "يَا").replace(/نْنَ$/, "نَّ"); // يَقْرَآنِ ; يُحْيَا ; يَكُنْنَ → يَكُنَّ
     present[k] = tidy(ind);
     subjunctive[k] = tidy(sub);
     jussive[k] = tidy(jus);
@@ -242,6 +242,7 @@ export function buildMoods(present3ms, weakType, form, root = []) {
     }
     // اِأْتَمِرْ → اِئْتَمِرْ (forms already written ائْ / اؤْ are left as they are)
     imperative[k] = /^ا[ئؤ]/.test(rest) ? rest : fixHamzaSeat(rest);
+    imperative[k] = imperative[k].replace(/نْنَ$/, "نَّ"); // كُنْنَ → كُنَّ
   }
 
   return { present, subjunctive, jussive, imperative };
