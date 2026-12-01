@@ -239,7 +239,8 @@ export function buildMoods(present3ms, weakType, form, root = []) {
       // starts with a consonant cluster (اُكْتُبْ) or a doubled letter (اِتَّخِذْ): add hamzat al-wasl
       rest = wasl + rest;
     }
-    imperative[k] = rest;
+    // اِأْتَمِرْ → اِئْتَمِرْ (forms already written ائْ / اؤْ are left as they are)
+    imperative[k] = /^ا[ئؤ]/.test(rest) ? rest : fixHamzaSeat(rest);
   }
 
   return { present, subjunctive, jussive, imperative };

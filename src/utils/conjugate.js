@@ -98,7 +98,9 @@ function detectWeakType([f, a, l]) {
 function applyPattern([f, a, l], pattern) {
   return pattern
     .replace(/ف|ع|ل/g, (m) => (m === "ف" ? f : m === "ع" ? a : l))
-    .replace(/[أء]َا/g, "آ"); // hamza + ā is written آ: مُتَأَامِر → مُتَآمِر
+    .replace(/[أء]َا/g, "آ") // hamza + ā is written آ: مُتَأَامِر → مُتَآمِر
+    .replace(/ِ[أء]ْ/g, "ِئْ") // hamza with sukun after i sits on ي: اِأْتِمَار → اِئْتِمَار
+    .replace(/ُ[أء]ْ/g, "ُؤْ"); // …and after u on و: مُأْتَمِر → مُؤْتَمِر
 }
 
 // ------------------------------------------------------
