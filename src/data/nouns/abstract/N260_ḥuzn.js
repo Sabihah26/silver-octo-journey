@@ -16,7 +16,7 @@ export default {
   pluralPattern: "أَفْعَال",
   definite: "الحُزْن",
   definiteTr: "al-ḥuzn",
-  masdarOf: { verb: "حَزِنَ", id: "", tr: "ḥazina", en: "to be sad" },
+  masdarOf: { verb: "حَزِنَ", id: "V247_ḥazina", tr: "ḥazina", en: "to be sad" },
   category: "abstract",
   topics: [
     "emotions"
