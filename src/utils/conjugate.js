@@ -96,7 +96,9 @@ function detectWeakType([f, a, l]) {
 // Pattern Application (fallback for when no lemma is given)
 // ------------------------------------------------------
 function applyPattern([f, a, l], pattern) {
-  return pattern.replace(/ف|ع|ل/g, (m) => (m === "ف" ? f : m === "ع" ? a : l));
+  return pattern
+    .replace(/ف|ع|ل/g, (m) => (m === "ف" ? f : m === "ع" ? a : l))
+    .replace(/[أء]َا/g, "آ"); // hamza + ā is written آ: مُتَأَامِر → مُتَآمِر
 }
 
 // ------------------------------------------------------
