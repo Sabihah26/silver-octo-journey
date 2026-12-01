@@ -237,7 +237,8 @@ export function buildMoods(present3ms, weakType, form, root = []) {
       rest = "إ" + rest.slice(1); // تَئِدْ → إِدْ
     } else if (rest[1] === SUKUN || rest[1] === SHADDA) {
       // starts with a consonant cluster (اُكْتُبْ) or a doubled letter (اِتَّخِذْ): add hamzat al-wasl
-      rest = wasl + rest;
+      // When "you (m.)" has no cluster to judge by (doubled شُكَّ), use this form's own vowel: اُشْكُكْنَ
+      rest = (w[1] === SUKUN ? wasl : rest[3] === DAMMA ? "اُ" : "اِ") + rest;
     }
     // اِأْتَمِرْ → اِئْتَمِرْ (forms already written ائْ / اؤْ are left as they are)
     imperative[k] = /^ا[ئؤ]/.test(rest) ? rest : fixHamzaSeat(rest);
