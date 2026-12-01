@@ -74,7 +74,7 @@ export default {
     cefr: "A2",
     english: "Elementary",
     arabicLevel: "beginner",
-    usage: "Very common. “To perform”: أَدَّى الصَّلَاةَ “he performed the prayer”, أَدَّى وَاجِبَهُ “he did his duty”, أَدَّى وَظِيفَتَهُ “it did its job / he did his job”, أَدَّى دَوْرًا “to play a role”, أَدَّى اخْتِبَارًا “to sit a test”, أَدَّى أُغْنِيَةً / رَقْصَةً شَعْبِيَّةً “to perform a song / a folk dance”, أَدَّى اليَمِينَ “to take the oath”. “To lead to” with إِلَى: أَدَّى الحَادِثُ إِلَى إِغْلَاقِ الطَّرِيقِ “the accident led to the road being closed”, مِمَّا أَدَّى إِلَى … “which led to …”. أَدَاء “performance”: أَدَاءٌ رَائِعٌ “a great performance”.",
+    usage: "Very common. “To perform”: أَدَّى الصَّلَاةَ “he performed the prayer”, أَدَّى وَاجِبَهُ “he did his duty”, أَدَّى وَظِيفَتَهُ “it did its job / he did his job”, أَدَّى دَوْرًا “to play a role”, أَدَّى اخْتِبَارًا “to sit a test”, أَدَّى أُغْنِيَةً / رَقْصَةً شَعْبِيَّةً “to perform a song / a folk dance”, أَدَّى اليَمِينَ “to take the oath”. “To pay (what is owed)”: أَدَّى الدَّيْنَ “he paid the debt”, أَدَّى الضَّرِيبَةَ / الزَّكَاةَ “to pay the tax / zakat”. “To lead to” with إِلَى: أَدَّى الحَادِثُ إِلَى إِغْلَاقِ الطَّرِيقِ “the accident led to the road being closed”, مِمَّا أَدَّى إِلَى … “which led to …”. أَدَاء “performance”: أَدَاءٌ رَائِعٌ “a great performance”.",
     learnerNotes: "Form II of أ-د-ي, hamzated and defective: أَدَّى – يُؤَدِّي, imperative أَدِّ, jussive لَمْ يُؤَدِّ. The hamza sits on و in the present. Masdars: أَدَاء and تَأْدِيَة. Related: أَدَاة “tool” (plural أَدَوَات). In the Qur'an: إِنَّ اللّٰهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الأَمَانَاتِ إِلَى أَهْلِهَا “Allah commands you to render trusts to their owners” (4:58).",
     corpusRank: 600
   },
@@ -136,7 +136,9 @@ export default {
     semantic: [
       "قَامَ بِـ",
       "نَفَّذَ",
-      "سَبَّبَ"
+      "سَبَّبَ",
+      "أَنْجَزَ",
+      "دَفَعَ"
     ],
 
     formFamily: [
@@ -153,7 +155,8 @@ export default {
 
   synonyms: [
     "قَامَ بِـ",
-    "نَفَّذَ"
+    "نَفَّذَ",
+    "أَنْجَزَ"
   ],
 
   antonyms: [
