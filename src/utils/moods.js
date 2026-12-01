@@ -114,8 +114,9 @@ function fixHamzaSeat(word) {
 }
 
 function fix1s(word) {
-  // أَأْكُلُ → آكُلُ
-  return word.replace(/^أَأْ/, "آ");
+  // Two hamzas, the second with sukun, merge into a long vowel:
+  // أَأْكُلُ → آكُلُ ، أُؤْبَى → أُوبَى ، أُؤْمِنُ → أُومِنُ
+  return word.replace(/^أَأْ/, "آ").replace(/^أُ[أؤ]ْ(?!و)/, "أُو");
 }
 
 /**
