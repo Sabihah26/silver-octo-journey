@@ -16,7 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الصِّدْق",
   definiteTr: "aṣ-ṣidq",
-  masdarOf: { verb: "صَدَقَ", id: "", tr: "ṣadaqa", en: "to tell the truth" },
+  masdarOf: { verb: "صَدَقَ", id: "V263_ṣadaqa", tr: "ṣadaqa", en: "to tell the truth" },
   category: "abstract",
   topics: [
     "qualities"
