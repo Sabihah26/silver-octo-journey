@@ -184,5 +184,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ج-و-ز, hollow (جَازَ – يَجُوزُ). It means to be permissible or possible (لِـ for); لَا يَجُوزُ “it's not allowed”. Related: جَائِز “permissible”, جَوَازُ سَفَرٍ “passport”, أَجَازَ “to permit”."
+  notes: "Form I of ج-و-ز, hollow (جَازَ – يَجُوزُ). It means to be permissible or possible (لِـ for); لَا يَجُوزُ “it's not allowed”. Related: جَائِز “permissible”, جَوَازُ سَفَرٍ “passport”, أَجَازَ “to permit”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 18:62",
+      arabic: "فَلَمَّا جَاوَزَا قَالَ لِفَتَىٰهُ ءَاتِنَا غَدَآءَنَا لَقَدْ لَقِينَا مِن سَفَرِنَا هَٰذَا نَصَبًا",
+      focusWord: "جَاوَزَا",
+      lemma: "جَازَ",
+      use: "related word",
+      morphology: "Form III perfect, third-person masculine dual, a related verb from the same root ج-و-ز",
+      translation: "Then when they had passed beyond he said to his boy, \"Bring us our morning meal. Certainly we have suffered in our journey this, fatigue.\"",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=18&verse=62"
+    }
+  ]
 };

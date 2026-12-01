@@ -182,5 +182,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of ز-و-ج (تَزَوَّجَ – يَتَزَوَّجُ). It means to marry (someone, directly or مِنْ). Related: زَوَاج “marriage”, مُتَزَوِّج “married”, زَوْج / زَوْجَة “husband / wife”. Opposite: طَلَّقَ."
+  notes: "Form V of ز-و-ج (تَزَوَّجَ – يَتَزَوَّجُ). It means to marry (someone, directly or مِنْ). Related: زَوَاج “marriage”, مُتَزَوِّج “married”, زَوْج / زَوْجَة “husband / wife”. Opposite: طَلَّقَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 44:54",
+      arabic: "كَذَٰلِكَ وَزَوَّجْنَٰهُم بِحُورٍ عِينٍ",
+      focusWord: "وَزَوَّجْنَٰهُم",
+      lemma: "تَزَوَّجَ",
+      use: "related word",
+      morphology: "Form II perfect, first-person plural, a related verb from the same root ز-و-ج",
+      translation: "Thus. And We will marry them (to) companions with beautiful eyes. (to) companions with beautiful eyes.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=44&verse=54"
+    }
+  ]
 };

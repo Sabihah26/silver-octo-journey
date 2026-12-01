@@ -175,5 +175,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of ز-ي-ن (تَزَيَّنَ – يَتَزَيَّنُ). It means to adorn oneself or be decorated (بِـ with). Related: زِينَة “decoration”, زَيَّنَ “to decorate”."
+  notes: "Form V of ز-ي-ن (تَزَيَّنَ – يَتَزَيَّنُ). It means to adorn oneself or be decorated (بِـ with). Related: زِينَة “decoration”, زَيَّنَ “to decorate”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 10:24",
+      arabic: "… ٱلنَّاسُ وَٱلْأَنْعَٰمُ حَتَّىٰٓ إِذَآ أَخَذَتِ ٱلْأَرْضُ زُخْرُفَهَا وَٱزَّيَّنَتْ وَظَنَّ أَهْلُهَآ أَنَّهُمْ قَٰدِرُونَ عَلَيْهَآ أَتَىٰهَآ أَمْرُنَا …",
+      focusWord: "وَٱزَّيَّنَتْ",
+      lemma: "تَزَيَّنَ",
+      use: "verb",
+      morphology: "Form V perfect, third-person feminine singular",
+      translation: "… the men and the cattle, until when takes the earth its adornment and is beautified and think its people that they have the power over it, comes (to) it Our command …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=10&verse=24"
+    }
+  ]
 };

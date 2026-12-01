@@ -186,5 +186,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ح-ر-م (حَرُمَ – يَحْرُمُ). It means to be forbidden (عَلَى to). Related: حَرَام “forbidden”, حَرَّمَ “to forbid”, حُرْمَة “sanctity”. Not to be confused with حَرَمَ “to deprive”. Opposite: حَلَّ."
+  notes: "Form I of ح-ر-م (حَرُمَ – يَحْرُمُ). It means to be forbidden (عَلَى to). Related: حَرَام “forbidden”, حَرَّمَ “to forbid”, حُرْمَة “sanctity”. Not to be confused with حَرَمَ “to deprive”. Opposite: حَلَّ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 21:95",
+      arabic: "وَحَرَٰمٌ عَلَىٰ قَرْيَةٍ أَهْلَكْنَٰهَآ أَنَّهُمْ لَا يَرْجِعُونَ",
+      focusWord: "وَحَرَٰمٌ",
+      lemma: "حَرُمَ",
+      use: "related word",
+      morphology: "Noun from the same root ح-ر-م",
+      translation: "And (there is) prohibition upon a city which We have destroyed, that they not will return.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=21&verse=95"
+    }
+  ]
 };
