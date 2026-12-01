@@ -33,8 +33,9 @@ export function isVowelled(word) {
 
 /** Classify the 3ms present from its ending / shape. */
 function classify(body, weakType) {
-  if (/[وي]$/.test(body) || /ى$/.test(body) || /َى$/.test(body)) {
+  if (/[وي]$/.test(body) || /ى$/.test(body) || /يَا$/.test(body)) {
     if (/ى$/.test(body)) return "defective-a"; // يَنْسَى
+    if (/يَا$/.test(body)) return "defective-a"; // يُحْيَا (ى is written ا after ي)
     if (/ُو$/.test(body)) return "defective-u"; // يَدْعُو
     if (/ِي$/.test(body)) return "defective-i"; // يَرْمِي
   }
@@ -195,7 +196,7 @@ export function buildMoods(present3ms, weakType, form, root = []) {
 
     else if (type === "defective-a") {
       // يَنْسَى، يَتَوَلَّى
-      const stem = body.replace(/ى$/, "").replace(/َ$/, "").replace(/َّ$/, "ّ"); // يَنْس، يَتَوَلّ
+      const stem = body.replace(/[ىا]$/, "").replace(/َ$/, "").replace(/َّ$/, "ّ"); // يَنْس، يَتَوَلّ، يُحْي
       if (SINGLE.includes(k)) { ind = sub = p + stem + FATHA + "ى"; jus = p + stem + FATHA; }
       if (DUAL.includes(k)) { ind = p + stem + FATHA + "يَانِ"; sub = jus = p + stem + FATHA + "يَا"; }
       if (MASC_PL.includes(k)) { ind = p + stem + FATHA + "وْنَ"; sub = jus = p + stem + FATHA + "وْا"; }
@@ -203,7 +204,7 @@ export function buildMoods(present3ms, weakType, form, root = []) {
       if (FEM_PL.includes(k)) { ind = sub = jus = p + stem + FATHA + "يْنَ"; }
     }
 
-    const tidy = (x) => fixHamzaSeat(k === "1s" ? fix1s(x) : x).replace(/أَا/g, "آ"); // يَقْرَأَانِ → يَقْرَآنِ
+    const tidy = (x) => fixHamzaSeat(k === "1s" ? fix1s(x) : x).replace(/أَا/g, "آ").replace(/يَى$/, "يَا"); // يَقْرَآنِ ; يُحْيَا
     present[k] = tidy(ind);
     subjunctive[k] = tidy(sub);
     jussive[k] = tidy(jus);

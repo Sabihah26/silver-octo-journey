@@ -11,7 +11,7 @@ export default {
     present: "yaʾwī",
 
     "passive-past": "ʾuwiya",
-    "passive-present": "yūwā",
+    "passive-present": "yuʾwā",
 
     masdar1: "maʾwan",
     masdar2: "ʾuwiyy",

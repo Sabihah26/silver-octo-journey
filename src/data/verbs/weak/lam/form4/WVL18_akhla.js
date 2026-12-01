@@ -19,7 +19,7 @@ export default {
     "active-participle": "mukhlin",
     "passive-participle": "mukhlan",
 
-    subjunctive: "yukhlīya",
+    subjunctive: "yukhliya",
     jussive: "yukhli",
 
     "negative-past": "mā akhlā",

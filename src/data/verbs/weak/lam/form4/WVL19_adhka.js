@@ -11,7 +11,7 @@ export default {
     present: "yudhki",
 
     "passive-past": "udhkiya",
-    "passive-present": "yudh-kā",
+    "passive-present": "yudhkā",
 
     masdar1: "idhkāʾ",
     masdar2: "",

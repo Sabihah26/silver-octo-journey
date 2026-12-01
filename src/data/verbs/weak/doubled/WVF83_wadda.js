@@ -20,7 +20,7 @@ export default {
     "passive-participle": "mawdūd",
 
     subjunctive: "yawadda",
-    jussive: "yawad",
+    jussive: "yawadda",
 
     "negative-past": "mā wadda",
     "negative-present": "lā yawaddu",

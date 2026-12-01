@@ -19,7 +19,7 @@ export default {
     "active-participle": "murkhin",
     "passive-participle": "murkhan",
 
-    subjunctive: "yurkhīya",
+    subjunctive: "yurkhiya",
     jussive: "yurkhi",
 
     "negative-past": "mā arkhā",

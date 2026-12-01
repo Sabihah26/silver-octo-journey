@@ -20,7 +20,7 @@ export default {
     "passive-participle": "masūʾ",
 
     subjunctive: "yasūʾa",
-    jussive: "yasūʾ",
+    jussive: "yasuʾ",
 
     "negative-past": "mā sāʾa",
     "negative-present": "lā yasūʾu",

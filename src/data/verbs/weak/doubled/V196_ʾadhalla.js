@@ -20,7 +20,7 @@ export default {
     "passive-participle": "mudhall",
 
     subjunctive: "yudhilla",
-    jussive: "yudhill",
+    jussive: "yudhilla",
 
     "negative-past": "mā ʾadhalla",
     "negative-present": "lā yudhillu",

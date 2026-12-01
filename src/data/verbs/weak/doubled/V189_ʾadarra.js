@@ -20,7 +20,7 @@ export default {
     "passive-participle": "mudarr",
 
     subjunctive: "yudirra",
-    jussive: "yudirr",
+    jussive: "yudirra",
 
     "negative-past": "mā ʾadarra",
     "negative-present": "lā yudirru",

@@ -10,7 +10,7 @@ export default {
     past: "yawwada",
     present: "yuyawwidu",
 
-    "passive-past": "yūwwida",
+    "passive-past": "yuwwida",
     "passive-present": "yuyawwadu",
 
     masdar1: "taywīd",
