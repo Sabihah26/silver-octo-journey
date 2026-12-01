@@ -19,5 +19,9 @@
   "V257_sahula": "Quran match is سُهُول (plains), not easiness",
   "V267_ʿāmala": "Quran match is عَمِلَ (to do), not عَامَلَ (to treat)",
   "V285_kawwana": "Quran match is كَانَ (to be), not كَوَّنَ (to form)",
-  "V295_malla": "Quran match is المِلَّة (religion), not مَلَّ (to get bored)"
+  "V295_malla": "Quran match is المِلَّة (religion), not مَلَّ (to get bored)",
+  "V314": "match is Form III جَاوَزَ, not جَازَ",
+  "V303": "match is Form II زَوَّجَ",
+  "V304": "match is assimilated اِزَّيَّنَ",
+  "V316": "match is the adjective حَرَام"
 }
