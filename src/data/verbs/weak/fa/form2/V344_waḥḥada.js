@@ -183,5 +183,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of و-ح-د (وَحَّدَ – يُوَحِّدُ). It means to unite or unify. Related: تَوْحِيد “unification; oneness of God”, مُوَحَّد “unified”, اِتَّحَدَ “to unite”. Opposite: فَرَّقَ."
+  notes: "Form II of و-ح-د (وَحَّدَ – يُوَحِّدُ). It means to unite or unify. Related: تَوْحِيد “unification; oneness of God”, مُوَحَّد “unified”, اِتَّحَدَ “to unite”. Opposite: فَرَّقَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 37:4",
+      arabic: "إِنَّ إِلَٰهَكُمْ لَوَٰحِدٌ",
+      focusWord: "لَوَٰحِدٌ",
+      lemma: "وَحَّدَ",
+      use: "related word",
+      morphology: "Noun from the same root و-ح-د",
+      translation: "Indeed, your Lord (is) surely One,",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=37&verse=4"
+    }
+  ]
 };

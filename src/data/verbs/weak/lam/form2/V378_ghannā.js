@@ -183,5 +183,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of غ-ن-ي, defective (غَنَّى – يُغَنِّي). It means to sing. Related: أُغْنِيَة “song”, مُغَنٍّ “singer”, غِنَاء “singing”."
+  notes: "Form II of غ-ن-ي, defective (غَنَّى – يُغَنِّي). It means to sing. Related: أُغْنِيَة “song”, مُغَنٍّ “singer”, غِنَاء “singing”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 80:5",
+      arabic: "أَمَّا مَنِ ٱسْتَغْنَىٰ",
+      focusWord: "ٱسْتَغْنَىٰ",
+      lemma: "غَنَّى",
+      use: "related word",
+      morphology: "Form X perfect, third-person masculine singular, a related verb from the same root غ-ن-ي",
+      translation: "As for (him) who considers himself free from need,",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=80&verse=5"
+    }
+  ]
 };

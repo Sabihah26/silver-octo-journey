@@ -181,5 +181,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of ع-ي-ن (عَيَّنَ – يُعَيِّنُ). It means to appoint or specify. Related: تَعْيِين “appointment”, مُعَيَّن “specific”, عَيِّنَة “sample”. Opposite: عَزَلَ."
+  notes: "Form II of ع-ي-ن (عَيَّنَ – يُعَيِّنُ). It means to appoint or specify. Related: تَعْيِين “appointment”, مُعَيَّن “specific”, عَيِّنَة “sample”. Opposite: عَزَلَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 26:134",
+      arabic: "وَجَنَّٰتٍ وَعُيُونٍ",
+      focusWord: "وَعُيُونٍ",
+      lemma: "عَيَّنَ",
+      use: "related word",
+      morphology: "Noun from the same root ع-ي-ن",
+      translation: "And gardens and springs.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=26&verse=134"
+    }
+  ]
 };

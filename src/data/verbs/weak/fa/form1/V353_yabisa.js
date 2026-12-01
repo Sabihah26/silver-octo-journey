@@ -182,5 +182,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ي-ب-س (يَبِسَ – يَيْبَسُ). It means to dry up or wither. Related: يَابِس “dry”, اليَابِسَة “dry land”. Synonym: جَفَّ."
+  notes: "Form I of ي-ب-س (يَبِسَ – يَيْبَسُ). It means to dry up or wither. Related: يَابِس “dry”, اليَابِسَة “dry land”. Synonym: جَفَّ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 20:77",
+      arabic: "وَلَقَدْ أَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنْ أَسْرِ بِعِبَادِى فَٱضْرِبْ لَهُمْ طَرِيقًا فِى ٱلْبَحْرِ يَبَسًا لَّا تَخَٰفُ دَرَكًا وَلَا تَخْشَىٰ",
+      focusWord: "يَبَسًا",
+      lemma: "يَبِسَ",
+      use: "related word",
+      morphology: "Adjective from the same root ي-ب-س",
+      translation: "And verily, We inspired to Musa that, \"Travel by night with My slaves and strike for them a path in the sea dry; not fearing to be overtaken and not being afraid.\"",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=20&verse=77"
+    }
+  ]
 };

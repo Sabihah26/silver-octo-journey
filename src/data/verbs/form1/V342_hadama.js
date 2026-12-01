@@ -180,5 +180,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ه-د-م (هَدَمَ – يَهْدِمُ). It means to demolish or destroy. Related: هَدْم “demolition”, اِنْهَدَمَ “to collapse”. Opposite: بَنَى."
+  notes: "Form I of ه-د-م (هَدَمَ – يَهْدِمُ). It means to demolish or destroy. Related: هَدْم “demolition”, اِنْهَدَمَ “to collapse”. Opposite: بَنَى.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 22:40",
+      arabic: "… ٱللَّهُ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍ لَّهُدِّمَتْ صَوَٰمِعُ وَبِيَعٌ وَصَلَوَٰتٌ وَمَسَٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ …",
+      focusWord: "لَّهُدِّمَتْ",
+      lemma: "هَدَمَ",
+      use: "related word",
+      morphology: "Form II passive perfect, third-person feminine singular, a related verb from the same root ه-د-م",
+      translation: "… (is) Allah.\" And if not Allah checks Allah checks the people, some of them by others surely (would) have been demolished monasteries and churches and synagogues and masajid - is mentioned in it (the) name of Allah …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=22&verse=40"
+    }
+  ]
 };

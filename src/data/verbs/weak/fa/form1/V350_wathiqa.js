@@ -186,5 +186,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of و-ث-ق, assimilated (وَثِقَ – يَثِقُ). It means to trust (بِـ). Related: ثِقَة “trust”, وَاثِق “confident”, مَوْثُوق “reliable”, وَثِيقَة “document”. Opposite: شَكَّ."
+  notes: "Form I of و-ث-ق, assimilated (وَثِقَ – يَثِقُ). It means to trust (بِـ). Related: ثِقَة “trust”, وَاثِق “confident”, مَوْثُوق “reliable”, وَثِيقَة “document”. Opposite: شَكَّ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 89:26",
+      arabic: "وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٌ",
+      focusWord: "وَثَاقَهُۥٓ",
+      lemma: "وَثِقَ",
+      use: "related word",
+      morphology: "Noun from the same root و-ث-ق",
+      translation: "And not will bind (as) His binding anyone.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=89&verse=26"
+    }
+  ]
 };

@@ -183,5 +183,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of و-س-ع (وَسَّعَ – يُوَسِّعُ). It means to widen or expand. Related: وَاسِع “wide”, تَوْسِيع “expansion”, تَوَسَّعَ “to expand”. Opposite: ضَيَّقَ."
+  notes: "Form II of و-س-ع (وَسَّعَ – يُوَسِّعُ). It means to widen or expand. Related: وَاسِع “wide”, تَوْسِيع “expansion”, تَوَسَّعَ “to expand”. Opposite: ضَيَّقَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 20:98",
+      arabic: "إِنَّمَآ إِلَٰهُكُمُ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ وَسِعَ كُلَّ شَىْءٍ عِلْمًا",
+      focusWord: "وَسِعَ",
+      lemma: "وَسَّعَ",
+      use: "related word",
+      morphology: "Form I perfect, third-person masculine singular, a related verb from the same root و-س-ع",
+      translation: "Only your God (is) Allah the One, (there is) no god but He. He has encompassed all things (in) knowledge.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=20&verse=98"
+    }
+  ]
 };

@@ -184,5 +184,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form X of ع-ج-ل (اِسْتَعْجَلَ – يَسْتَعْجِلُ). It means to hurry or hasten. Related: مُسْتَعْجِل “in a hurry”, عَجَلَة “haste”, عَاجِل “urgent”. Opposite: تَمَهَّلَ."
+  notes: "Form X of ع-ج-ل (اِسْتَعْجَلَ – يَسْتَعْجِلُ). It means to hurry or hasten. Related: مُسْتَعْجِل “in a hurry”, عَجَلَة “haste”, عَاجِل “urgent”. Opposite: تَمَهَّلَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 46:24",
+      arabic: "فَلَمَّا رَأَوْهُ عَارِضًا مُّسْتَقْبِلَ أَوْدِيَتِهِمْ قَالُوا۟ هَٰذَا عَارِضٌ مُّمْطِرُنَا بَلْ هُوَ مَا ٱسْتَعْجَلْتُم بِهِۦ رِيحٌ فِيهَا عَذَابٌ أَلِيمٌ",
+      focusWord: "ٱسْتَعْجَلْتُم",
+      lemma: "اِسْتَعْجَلَ",
+      use: "verb",
+      morphology: "Form X perfect, second-person masculine plural",
+      translation: "Then when they saw it (as) a cloud approaching their valleys, they said, \"This (is) a cloud bringing us rain.\" Nay, it (is) what you were asking it to be hastened, you were asking it to be hastened, a wind in it (is) a punishment painful,",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=46&verse=24"
+    }
+  ]
 };

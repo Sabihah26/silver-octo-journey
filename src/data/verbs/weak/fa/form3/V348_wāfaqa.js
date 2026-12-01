@@ -184,5 +184,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form III of و-ف-ق (وَافَقَ – يُوَافِقُ). It means to agree (with someone, عَلَى on) or approve. Related: مُوَافَقَة “approval”, اِتَّفَقَ “to agree”. Opposite: رَفَضَ."
+  notes: "Form III of و-ف-ق (وَافَقَ – يُوَافِقُ). It means to agree (with someone, عَلَى on) or approve. Related: مُوَافَقَة “approval”, اِتَّفَقَ “to agree”. Opposite: رَفَضَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 78:26",
+      arabic: "جَزَآءً وِفَاقًا",
+      focusWord: "وِفَاقًا",
+      lemma: "وَافَقَ",
+      use: "related word",
+      morphology: "Verbal noun from the same root و-ف-ق",
+      translation: "A recompense appropriate.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=78&verse=26"
+    }
+  ]
 };

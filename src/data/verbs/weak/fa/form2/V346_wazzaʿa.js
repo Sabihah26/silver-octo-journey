@@ -178,5 +178,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of و-ز-ع (وَزَّعَ – يُوَزِّعُ). It means to distribute or hand out (عَلَى / بَيْنَ). Related: تَوْزِيع “distribution”, مُوَزِّع “distributor”. Opposite: جَمَعَ."
+  notes: "Form II of و-ز-ع (وَزَّعَ – يُوَزِّعُ). It means to distribute or hand out (عَلَى / بَيْنَ). Related: تَوْزِيع “distribution”, مُوَزِّع “distributor”. Opposite: جَمَعَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 46:15",
+      arabic: "… بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةً قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ …",
+      focusWord: "أَوْزِعْنِىٓ",
+      lemma: "وَزَّعَ",
+      use: "related word",
+      morphology: "Form IV imperative, second-person masculine singular, a related verb from the same root و-ز-ع",
+      translation: "… he reaches his maturity and reaches forty year(s), he says, \"My Lord, grant me (the) power that I may be grateful (for) Your favor which You have bestowed upon me and upon …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=46&verse=15"
+    }
+  ]
 };
