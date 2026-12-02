@@ -179,5 +179,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ق-ف-ل (أَقْفَلَ – يُقْفِلُ). It means to lock or close. Related: قُفْل “lock”, مُقْفَل “locked”. Synonym: أَغْلَقَ. Opposite: فَتَحَ."
+  notes: "Form IV of ق-ف-ل (أَقْفَلَ – يُقْفِلُ). It means to lock or close. Related: قُفْل “lock”, مُقْفَل “locked”. Synonym: أَغْلَقَ. Opposite: فَتَحَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 47:24",
+      arabic: "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ أَمْ عَلَىٰ قُلُوبٍ أَقْفَالُهَآ",
+      focusWord: "أَقْفَالُهَآ",
+      lemma: "أَقْفَلَ",
+      use: "related word",
+      morphology: "Noun from the same root ق-ف-ل",
+      translation: "Then do not they ponder (over) the Quran or upon (their) hearts (are) locks?",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=47&verse=24"
+    }
+  ]
 };

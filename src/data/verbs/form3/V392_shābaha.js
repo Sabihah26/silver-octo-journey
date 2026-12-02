@@ -185,5 +185,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form III of ش-ب-ه (شَابَهَ – يُشَابِهُ). It means to resemble. Related: مُشَابِه “similar”, شَبِيه “lookalike”, تَشَابَهَ “to be alike”, شَبَّهَ “to compare”."
+  notes: "Form III of ش-ب-ه (شَابَهَ – يُشَابِهُ). It means to resemble. Related: مُشَابِه “similar”, شَبِيه “lookalike”, تَشَابَهَ “to be alike”, شَبَّهَ “to compare”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 2:70",
+      arabic: "قَالُوا۟ ٱدْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِىَ إِنَّ ٱلْبَقَرَ تَشَٰبَهَ عَلَيْنَا وَإِنَّآ إِن شَآءَ ٱللَّهُ لَمُهْتَدُونَ",
+      focusWord: "تَشَٰبَهَ",
+      lemma: "شَابَهَ",
+      use: "related word",
+      morphology: "Form VI perfect, third-person masculine singular, a related verb from the same root ش-ب-ه",
+      translation: "They said, \"Pray for us (to) your Lord to make clear to us what it (is). Indeed, [the] cows look alike to us. And indeed we, if wills Allah, (will) surely be those who are guided.\"",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=2&verse=70"
+    }
+  ]
 };

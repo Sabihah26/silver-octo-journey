@@ -173,5 +173,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of د-خ-ن (دَخَّنَ – يُدَخِّنُ). It means to smoke. Related: تَدْخِين “smoking”, دُخَان “smoke”, مُدَخِّن “smoker”. Opposite: أَقْلَعَ عَنِ التَّدْخِينِ “to quit”."
+  notes: "Form II of د-خ-ن (دَخَّنَ – يُدَخِّنُ). It means to smoke. Related: تَدْخِين “smoking”, دُخَان “smoke”, مُدَخِّن “smoker”. Opposite: أَقْلَعَ عَنِ التَّدْخِينِ “to quit”.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 44:10",
+      arabic: "فَٱرْتَقِبْ يَوْمَ تَأْتِى ٱلسَّمَآءُ بِدُخَانٍ مُّبِينٍ",
+      focusWord: "بِدُخَانٍ",
+      lemma: "دَخَّنَ",
+      use: "related word",
+      morphology: "Noun from the same root د-خ-ن",
+      translation: "Then watch (for the) Day (when) will bring the sky smoke visible,",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=44&verse=10"
+    }
+  ]
 };

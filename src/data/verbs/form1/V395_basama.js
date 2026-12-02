@@ -179,5 +179,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ب-س-م (بَسَمَ – يَبْسِمُ). It means to smile (literary). Everyday: اِبْتَسَمَ. Related: بَسْمَة “smile”, بَاسِم “smiling”. Opposite: عَبَسَ."
+  notes: "Form I of ب-س-م (بَسَمَ – يَبْسِمُ). It means to smile (literary). Everyday: اِبْتَسَمَ. Related: بَسْمَة “smile”, بَاسِم “smiling”. Opposite: عَبَسَ.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 27:19",
+      arabic: "فَتَبَسَّمَ ضَاحِكًا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ …",
+      focusWord: "فَتَبَسَّمَ",
+      lemma: "بَسَمَ",
+      use: "related word",
+      morphology: "Form V perfect, third-person masculine singular, a related verb from the same root ب-س-م",
+      translation: "So he smiled - laughing at her speech and said, \"My Lord! Grant me (the) power that …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=27&verse=19"
+    }
+  ]
 };
