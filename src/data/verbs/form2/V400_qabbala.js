@@ -177,19 +177,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of ق-ب-ل (قَبَّلَ – يُقَبِّلُ). It means to kiss. Related: قُبْلَة “a kiss”. Compare قَبِلَ “to accept”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 37:27",
-      arabic: "وَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍ يَتَسَآءَلُونَ",
-      focusWord: "وَأَقْبَلَ",
-      lemma: "قَبَّلَ",
-      use: "related word",
-      morphology: "Form IV perfect, third-person masculine singular, a related verb from the same root ق-ب-ل",
-      translation: "And will approach some of them to others questioning one another.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=37&verse=27"
-    }
-  ]
+  notes: "Form II of ق-ب-ل (قَبَّلَ – يُقَبِّلُ). It means to kiss. Related: قُبْلَة “a kiss”. Compare قَبِلَ “to accept”."
 };

@@ -135,7 +135,7 @@ for (const file of files) {
   try { v = eval("(" + src.replace(/^[\s\S]*?export default/, "").replace(/;\s*$/, "") + ")"); }
   catch (e) { report.push({ file, status: "parse-error", error: e.message }); continue; }
   if (!v || v.type !== "verb") continue;
-  if (SKIP.has(v.id)) continue;
+  if (SKIP.has(v.id) || SKIP.has(v.id.split("_")[0])) continue;
   const rootBW = rootToBW(v.root);
   const formKey = (v.form || "").startsWith("Form Iq") ? "I" : ROMAN[v.form];
   if (!rootBW || !formKey) { report.push({ file, id: v.id, status: "no-root-or-form", root: v.root, form: v.form }); continue; }

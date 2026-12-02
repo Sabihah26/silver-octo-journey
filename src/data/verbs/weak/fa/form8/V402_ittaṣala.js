@@ -183,19 +183,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form VIII of و-ص-ل (اِتَّصَلَ – يَتَّصِلُ). It means to call or contact (بِـ). Related: اِتِّصَال “call”, اِتِّصَالَات “telecommunications”, تَوَاصَلَ “to keep in touch”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 28:51",
-      arabic: "وَلَقَدْ وَصَّلْنَا لَهُمُ ٱلْقَوْلَ لَعَلَّهُمْ يَتَذَكَّرُونَ",
-      focusWord: "وَصَّلْنَا",
-      lemma: "اِتَّصَلَ",
-      use: "related word",
-      morphology: "Form II perfect, first-person plural, a related verb from the same root و-ص-ل",
-      translation: "And indeed, We have conveyed to them the Word so that they may remember.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=28&verse=51"
-    }
-  ]
+  notes: "Form VIII of و-ص-ل (اِتَّصَلَ – يَتَّصِلُ). It means to call or contact (بِـ). Related: اِتِّصَال “call”, اِتِّصَالَات “telecommunications”, تَوَاصَلَ “to keep in touch”."
 };

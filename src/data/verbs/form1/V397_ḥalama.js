@@ -179,19 +179,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ح-ل-م (حَلَمَ – يَحْلُمُ). It means to dream (بِـ of). Related: حُلْم “dream”, أَحْلَام “dreams”, حَالِم “dreamer”. Compare حِلْم “forbearance”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 37:101",
-      arabic: "فَبَشَّرْنَٰهُ بِغُلَٰمٍ حَلِيمٍ",
-      focusWord: "حَلِيمٍ",
-      lemma: "حَلَمَ",
-      use: "related word",
-      morphology: "Adjective from the same root ح-ل-م",
-      translation: "So We gave him the glad tidings of a boy forbearing.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=37&verse=101"
-    }
-  ]
+  notes: "Form I of ح-ل-م (حَلَمَ – يَحْلُمُ). It means to dream (بِـ of). Related: حُلْم “dream”, أَحْلَام “dreams”, حَالِم “dreamer”. Compare حِلْم “forbearance”."
 };
