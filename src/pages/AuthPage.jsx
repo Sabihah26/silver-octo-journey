@@ -13,6 +13,8 @@ export default function AuthPage() {
   const [password, setPassword] = useState("");
   const [message, setMessage] = useState("");
   const [submitting, setSubmitting] = useState(false);
+  // Set when an account exists but its email was never confirmed (e.g. the original link was broken).
+  const [needsConfirmation, setNeedsConfirmation] = useState(false);
   const requestedRedirect = searchParams.get("redirect") || "/";
   let redirect = "/";
   try {
@@ -24,10 +26,41 @@ export default function AuthPage() {
     redirect = "/";
   }
 
+  const confirmRedirect = `${window.location.origin}/auth?redirect=${encodeURIComponent(redirect)}`;
+
+  const resendConfirmation = async () => {
+    if (!email) {
+      setMessage("Enter your email address first.");
+      return;
+    }
+    setSubmitting(true);
+    setMessage("");
+    try {
+      const { error } = await supabase.auth.resend({
+        type: "signup",
+        email,
+        options: { emailRedirectTo: confirmRedirect },
+      });
+      if (error) throw error;
+      setMessage("A new confirmation link is on its way. Check your inbox (and spam folder).");
+    } catch (error) {
+      setMessage(error.message);
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const changeMode = (next) => {
+    setMode(next);
+    setMessage("");
+    setNeedsConfirmation(false);
+  };
+
   const submit = async (event) => {
     event.preventDefault();
     setSubmitting(true);
     setMessage("");
+    setNeedsConfirmation(false);
 
     try {
       if (mode === "reset") {
@@ -58,10 +91,15 @@ export default function AuthPage() {
             email,
             password,
             options: {
-              emailRedirectTo: `${window.location.origin}/auth?redirect=${encodeURIComponent(redirect)}`,
+              emailRedirectTo: confirmRedirect,
             },
           })
           : await supabase.auth.signInWithPassword({ email, password });
+        if (error?.code === "email_not_confirmed") {
+          setNeedsConfirmation(true);
+          setMessage("This email is registered but hasn't been confirmed yet. Send yourself a new confirmation link below.");
+          return;
+        }
         if (error) throw error;
         if (mode === "signup") {
           // Supabase returns a user with no identities when the email is already registered.
@@ -70,6 +108,8 @@ export default function AuthPage() {
           } else if (data?.session) {
             navigate(redirect);
           } else {
+            // Also covers emails that signed up before but never confirmed: Supabase sends a fresh link.
+            setNeedsConfirmation(true);
             setMessage("Check your email to confirm your account.");
           }
         } else {
@@ -129,9 +169,9 @@ export default function AuthPage() {
         ) : (
           <form onSubmit={submit}>
             <div style={tabs}>
-              <button type="button" style={tab(mode === "password")} onClick={() => setMode("password")}>Sign in</button>
-              <button type="button" style={tab(mode === "signup")} onClick={() => setMode("signup")}>Sign up</button>
-              <button type="button" style={tab(mode === "magic")} onClick={() => setMode("magic")}>Email link</button>
+              <button type="button" style={tab(mode === "password")} onClick={() => changeMode("password")}>Sign in</button>
+              <button type="button" style={tab(mode === "signup")} onClick={() => changeMode("signup")}>Sign up</button>
+              <button type="button" style={tab(mode === "magic")} onClick={() => changeMode("magic")}>Email link</button>
             </div>
 
             <label style={label}>Email</label>
@@ -149,8 +189,14 @@ export default function AuthPage() {
             </button>
 
             {mode === "password" && (
-              <button type="button" style={linkBtn} onClick={() => { setMode("reset"); setMessage(""); }}>
+              <button type="button" style={linkBtn} onClick={() => changeMode("reset")}>
                 Forgot your password?
+              </button>
+            )}
+
+            {(mode === "signup" || needsConfirmation) && (
+              <button type="button" style={needsConfirmation ? secondary : linkBtn} onClick={resendConfirmation} disabled={submitting}>
+                {needsConfirmation ? "Resend confirmation email" : "Already signed up but never confirmed? Resend the link"}
               </button>
             )}
           </form>
