@@ -4,9 +4,9 @@ import { Link, useSearchParams } from "react-router-dom";
 import { usePremium } from "../context/PremiumContext";
 
 export default function BillingPage() {
-  const { isPremium, isAdmin, isComplimentary, hasFullAccess, user, loading, hasStripeCustomer, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
+  const { isPremium, isAdmin, isComplimentary, hasFullAccess, user, loading, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
   // Admin/complimentary access is granted in Supabase, not paid for.
-  const grantedAccess = !isPremium && !hasStripeCustomer && (isAdmin || isComplimentary);
+  const grantedAccess = !isPremium && (isAdmin || isComplimentary);
   const [searchParams] = useSearchParams();
   const [message, setMessage] = useState("");
   const [actionLoading, setActionLoading] = useState(false);
@@ -70,7 +70,7 @@ export default function BillingPage() {
           <p style={statusMessage}>
             Your account has full access ({isAdmin ? "admin" : "complimentary"}). No payment needed.
           </p>
-        ) : isPremium || hasStripeCustomer ? (
+        ) : isPremium ? (
           <button
             style={primaryBtn}
             disabled={loading || actionLoading}
