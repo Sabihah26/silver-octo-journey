@@ -15,13 +15,13 @@ async function functionErrorMessage(error, fallback) {
   return error?.message || fallback;
 }
 
-async function invokeBillingFunction(name, fallback) {
+async function invokeBillingFunction(name, fallback, body = {}) {
   const { data: { session } } = await supabase.auth.getSession();
   const { data, error } = await supabase.functions.invoke(name, {
     headers: session?.access_token
       ? { Authorization: `Bearer ${session.access_token}` }
       : {},
-    body: {},
+    body,
   });
 
   if (error) {
@@ -42,6 +42,9 @@ export function PremiumProvider({ children }) {
   // Stripe never changes these.
   const [isAdmin, setIsAdmin] = useState(false);
   const [isComplimentary, setIsComplimentary] = useState(false);
+  // From Stripe via the webhook: when the paid year ends and whether it renews.
+  const [periodEnd, setPeriodEnd] = useState(null);
+  const [autoRenew, setAutoRenew] = useState(null);
   const userRef = useRef(null);
   userRef.current = user;
 
@@ -51,6 +54,8 @@ export function PremiumProvider({ children }) {
       setHasStripeCustomer(false);
       setIsAdmin(false);
       setIsComplimentary(false);
+      setPeriodEnd(null);
+      setAutoRenew(null);
     };
 
     if (!isSupabaseConfigured || !sessionUser) {
@@ -60,7 +65,7 @@ export function PremiumProvider({ children }) {
 
     const { data, error } = await supabase
       .from("profiles")
-      .select("is_premium, is_admin, is_complimentary, stripe_customer_id")
+      .select("is_premium, is_admin, is_complimentary, stripe_customer_id, subscription_period_end, auto_renew")
       .eq("id", sessionUser.id)
       .maybeSingle();
 
@@ -75,6 +80,8 @@ export function PremiumProvider({ children }) {
     setHasStripeCustomer(Boolean(data?.stripe_customer_id));
     setIsAdmin(data?.is_admin === true);
     setIsComplimentary(data?.is_complimentary === true);
+    setPeriodEnd(data?.subscription_period_end || null);
+    setAutoRenew(typeof data?.auto_renew === "boolean" ? data.auto_renew : null);
     return premium;
   }, []);
 
@@ -114,7 +121,8 @@ export function PremiumProvider({ children }) {
     };
   }, [refreshPremium]);
 
-  const startCheckout = async () => {
+  // autoRenew false = pay for one year only, with no automatic renewal.
+  const startCheckout = async ({ autoRenew = true } = {}) => {
     if (!isSupabaseConfigured) {
       throw new Error("Premium checkout is unavailable because Supabase is not configured.");
     }
@@ -128,7 +136,8 @@ export function PremiumProvider({ children }) {
     try {
       const url = await invokeBillingFunction(
         "create-checkout-session",
-        "Could not start Stripe checkout."
+        "Could not start Stripe checkout.",
+        { autoRenew }
       );
       window.location.assign(url);
     } finally {
@@ -169,6 +178,8 @@ export function PremiumProvider({ children }) {
         user,
         loading,
         hasStripeCustomer,
+        periodEnd,
+        autoRenew,
         startCheckout,
         openCustomerPortal,
         refreshPremium,

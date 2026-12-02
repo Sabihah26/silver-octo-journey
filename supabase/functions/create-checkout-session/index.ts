@@ -30,6 +30,11 @@ serve(async (req) => {
     const authHeader = req.headers.get("Authorization");
     if (!authHeader) throw new Error("Authentication required.");
 
+    // autoRenew: false = pay for one year only. The webhook sets the new subscription
+    // to cancel at the end of its first year, so the card is never charged again.
+    const body = await req.json().catch(() => ({}));
+    const autoRenew = body?.autoRenew !== false;
+
     const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
     const supabaseAnonKey = Deno.env.get("SUPABASE_ANON_KEY")!;
     const stripeSecret = Deno.env.get("STRIPE_SECRET_KEY");
@@ -95,8 +100,10 @@ serve(async (req) => {
       success_url: new URL("/billing?status=success", origin).toString(),
       cancel_url: new URL("/billing?status=cancelled", origin).toString(),
       client_reference_id: user.id,
-      metadata: { supabase_user_id: user.id },
-      subscription_data: { metadata: { supabase_user_id: user.id } },
+      metadata: { supabase_user_id: user.id, auto_renew: String(autoRenew) },
+      subscription_data: {
+        metadata: { supabase_user_id: user.id, auto_renew: String(autoRenew) },
+      },
       allow_promotion_codes: true,
     });
 

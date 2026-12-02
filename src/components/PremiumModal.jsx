@@ -1,21 +1,11 @@
 // src/components/PremiumModal.jsx
 import React from "react";
-import { usePremium } from "../context/PremiumContext";
 
 export default function PremiumModal({ isOpen, onClose }) {
-  const { startCheckout, loading } = usePremium();
-  const [error, setError] = React.useState("");
-
   if (!isOpen) return null;
 
-  const upgrade = async () => {
-    setError("");
-    try {
-      await startCheckout();
-    } catch (err) {
-      setError(err.message);
-    }
-  };
+  // The billing page lets people choose between yearly auto-renew and paying for one year.
+  const upgrade = () => window.location.assign("/billing");
 
   return (
     <div style={overlay}>
@@ -37,11 +27,9 @@ export default function PremiumModal({ isOpen, onClose }) {
           <li>✔ Unlimited quizzes & flashcards</li>
         </ul>
 
-        <button style={upgradeBtn} onClick={upgrade} disabled={loading}>
+        <button style={upgradeBtn} onClick={upgrade}>
           Upgrade Now
         </button>
-
-        {error && <p style={{ marginBottom: 10, color: "#ffd2d2" }}>{error}</p>}
 
         <button style={closeBtn} onClick={onClose}>
           Close

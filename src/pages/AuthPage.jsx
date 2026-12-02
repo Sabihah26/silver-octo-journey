@@ -15,6 +15,7 @@ export default function AuthPage() {
   const [submitting, setSubmitting] = useState(false);
   // Set when an account exists but its email was never confirmed (e.g. the original link was broken).
   const [needsConfirmation, setNeedsConfirmation] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   const requestedRedirect = searchParams.get("redirect") || "/";
   let redirect = "/";
   try {
@@ -171,7 +172,10 @@ export default function AuthPage() {
           user ? (
             <form onSubmit={submit}>
               <label style={label}>New password</label>
-              <input style={input} type="password" value={password} onChange={(event) => setPassword(event.target.value)} minLength={6} required autoComplete="new-password" />
+              <input style={input} type={showPassword ? "text" : "password"} value={password} onChange={(event) => setPassword(event.target.value)} minLength={6} required autoComplete="new-password" />
+              <label style={showPasswordLabel}>
+                <input type="checkbox" checked={showPassword} onChange={(event) => setShowPassword(event.target.checked)} /> Show password
+              </label>
               <button style={primary} type="submit" disabled={submitting}>Update password</button>
             </form>
           ) : (
@@ -204,7 +208,10 @@ export default function AuthPage() {
             {mode !== "magic" && (
               <>
                 <label style={label}>Password</label>
-                <input style={input} type="password" value={password} onChange={(event) => setPassword(event.target.value)} minLength={6} required />
+                <input style={input} type={showPassword ? "text" : "password"} value={password} onChange={(event) => setPassword(event.target.value)} minLength={6} required autoComplete={mode === "signup" ? "new-password" : "current-password"} />
+                <label style={showPasswordLabel}>
+                  <input type="checkbox" checked={showPassword} onChange={(event) => setShowPassword(event.target.checked)} /> Show password
+                </label>
               </>
             )}
 
@@ -242,4 +249,5 @@ const input = { width: "100%", boxSizing: "border-box", padding: 10, borderRadiu
 const primary = { width: "100%", marginTop: 16, padding: 12, border: "none", borderRadius: 8, background: "#28a745", color: "white", fontSize: 16, cursor: "pointer" };
 const secondary = { width: "100%", marginTop: 8, padding: 12, border: "1px solid #bbb", borderRadius: 8, background: "white", color: "#333", fontSize: 16, cursor: "pointer" };
 const linkBtn = { display: "block", margin: "12px auto 0", background: "none", border: "none", color: "#1a6fd1", cursor: "pointer", fontSize: 14, textDecoration: "underline" };
+const showPasswordLabel = { display: "flex", alignItems: "center", gap: 6, marginTop: 8, fontSize: 14, color: "#444", cursor: "pointer" };
 const messageStyle ={ marginTop: 14, color: "#205c30" };
