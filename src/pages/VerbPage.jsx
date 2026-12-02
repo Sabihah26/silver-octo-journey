@@ -1,6 +1,7 @@
 // src/pages/VerbPage.jsx
 
 import React from "react";
+import { RegisterBadge } from "../utils/register";
 import { wordColour } from "../styles/wordTypeColours";
 import { useParams, Link } from "react-router-dom";
 import verbs from "../data/verbs";
@@ -141,6 +142,10 @@ export default function VerbPage() {
             <p style={{ fontSize: 28, fontWeight: 600, color: "#1061e4" }}>
               {verb.english?.simple || verb.english?.detailed || ""}
             </p>
+
+            <div style={{ marginTop: 4 }}>
+              <RegisterBadge verb={verb} size={16} />
+            </div>
 
             <div style={{ height: "0px", margin: "10px 0", width: "85%" }} />
 

@@ -1,5 +1,6 @@
 // src/pages/VerbList.jsx
 import React, { useState } from "react";
+import { RegisterBadge, REGISTERS, getRegister } from "../utils/register";
 import { wordColour } from "../styles/wordTypeColours";
 import { Link, useParams } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
@@ -44,6 +45,7 @@ function getWeakLabel(type) {
 export default function VerbList() {
   const { allVerbs: verbs } = useWordAccess();
   const [query, setQuery] = useState("");
+  const [register, setRegister] = useState("all");
 
   // ⭐ NEW — read category from URL
   const { category } = useParams();
@@ -55,6 +57,7 @@ export default function VerbList() {
 
   // ⭐ EXISTING — search filter (applied after category filter)
   const filtered = categoryFiltered.filter((v) => {
+    if (register !== "all" && getRegister(v) !== register) return false;
     const q = query.toLowerCase();
 
     return (
@@ -118,6 +121,26 @@ export default function VerbList() {
         style={styles.search}
       />
 
+      <div style={{ display: "flex", gap: 8, justifyContent: "center", flexWrap: "wrap", marginBottom: 20 }}>
+        {[["all", "All"], ...Object.entries(REGISTERS).map(([k, r]) => [k, r.label])].map(([k, label]) => (
+          <button
+            key={k}
+            onClick={() => setRegister(k)}
+            style={{
+              padding: "6px 14px",
+              borderRadius: 999,
+              border: "1px solid #ccc",
+              background: register === k ? "#0A1A3A" : "white",
+              color: register === k ? "white" : "#0A1A3A",
+              fontSize: 15,
+              cursor: "pointer",
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
       <div style={{ marginBottom: "25px", textAlign: "center" }}>
         <Link
           to="/forms"
@@ -159,6 +182,10 @@ export default function VerbList() {
               {/* Root */}
               <div style={{ fontSize: "28px", fontWeight: "700", marginBottom: "8px" }}>
                 {v.root}
+              </div>
+
+              <div style={{ marginBottom: "8px" }}>
+                <RegisterBadge verb={v} size={14} />
               </div>
 
               {/* Form */}
