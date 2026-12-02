@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useSearchParams, useNavigate } from "react-router-dom";
 import { isSupabaseConfigured, supabase } from "../supabase";
 import { usePremium } from "../context/PremiumContext";
@@ -26,7 +26,31 @@ export default function AuthPage() {
     redirect = "/";
   }
 
-  const confirmRedirect = `${window.location.origin}/auth?redirect=${encodeURIComponent(redirect)}`;
+  // Email links that are expired or already used come back with the error in the URL
+  // (e.g. #error_code=otp_expired). Show it instead of a blank sign-in form.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+    const query = new URLSearchParams(window.location.search);
+    const code = params.get("error_code") || query.get("error_code");
+    const description = params.get("error_description") || query.get("error_description");
+    if (!code && !description) return;
+    setNeedsConfirmation(true);
+    setMessage(
+      code === "otp_expired"
+        ? "That email link has expired or was already used. Enter your email and press \"Resend confirmation email\"."
+        : `${description || "That email link didn't work."} Enter your email and press "Resend confirmation email".`
+    );
+    window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+  }, []);
+
+  // Once signed in (e.g. straight after clicking the confirmation link), go on to the page
+  // that sent them here, such as /billing, instead of stopping on the account card.
+  const hasRedirect = searchParams.has("redirect");
+  useEffect(() => {
+    if (user && hasRedirect && mode !== "update") navigate(redirect, { replace: true });
+  }, [user, hasRedirect, mode, redirect, navigate]);
+
+  const confirmRedirect =`${window.location.origin}/auth?redirect=${encodeURIComponent(redirect)}`;
 
   const resendConfirmation = async () => {
     if (!email) {
