@@ -1,0 +1,45 @@
+export default {
+  id: "N334",
+  type: "noun",
+  arabic: "السَّاعَةُ السَّادِسَة",
+  transliteration: "as-sāʿa as-sādisa",
+  english: "six o'clock",
+  root: "س-د-س",
+  gender: "f",
+  singular: "السَّاعَةُ السَّادِسَة",
+  dual: "",
+  plural: "",
+  singularTr: "as-sāʿa as-sādisa",
+  dualTr: "",
+  pluralTr: "",
+  pluralType: "",
+  pluralPattern: "",
+  category: "abstract",
+  topics: [
+    "time"
+  ],
+  notes: "“Six o'clock”: السَّاعَة “the hour” + the ordinal السَّادِسَة (“the sixth”), literally “the sixth hour”. Telling the time: كَمِ السَّاعَةُ؟ “what time is it?”. السَّاعَة is feminine, so the hour is a feminine ordinal with ال (الثَّالِثَةُ “the third”), except one o'clock, السَّاعَةُ الوَاحِدَةُ. Minutes: وَالرُّبْعُ “quarter past”, وَالثُّلْثُ “twenty past”, وَالنِّصْفُ “half past”, إِلَّا رُبْعًا “quarter to”, إِلَّا ثُلْثًا “twenty to”, وَخَمْسُ دَقَائِقَ “five past”, إِلَّا خَمْسَ دَقَائِقَ “five to”. “At” is فِي: فِي السَّاعَةِ الثَّالِثَةِ. Morning/evening: صَبَاحًا، ظُهْرًا، عَصْرًا، مَسَاءً، لَيْلًا.",
+  examples: {
+    beginner: [
+      {
+        ar: "السَّاعَةُ الآنَ السَّادِسَةُ",
+        en: "It's six o'clock now",
+        tr: "as-sāʿatu al-āna as-sādisatu"
+      }
+    ],
+    medium: [
+      {
+        ar: "أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ صَبَاحًا",
+        en: "I wake up at six in the morning",
+        tr: "astayqiẓu fī as-sāʿati as-sādisati ṣabāḥan"
+      }
+    ],
+    advanced: [
+      {
+        ar: "تُذَاعُ نَشْرَةُ الأَخْبَارِ فِي السَّاعَةِ السَّادِسَةِ تَمَامًا، فَلَا تَتَأَخَّرْ",
+        en: "The news is broadcast at six o'clock sharp, so don't be late",
+        tr: "tudhāʿu nashratu al-akhbāri fī as-sāʿati as-sādisati tamāman, fa-lā tataʾakhkhar"
+      }
+    ]
+  }
+};
