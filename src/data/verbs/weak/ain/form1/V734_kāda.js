@@ -103,7 +103,9 @@ export default {
 
     masdar: [],
 
-    form1VowelClass: "a"
+    form1VowelClass: "a",
+
+    noImperative: true
   },
 
   superTopic: "Time & Change",

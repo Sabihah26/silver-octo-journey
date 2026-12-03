@@ -155,7 +155,7 @@ export default {
 ```
 - `form` must be a label the engine understands (`"Form I"` … `"Form X"`). Two files use `"Form Iq (quadriliteral)"`, which `conjugate()` **cannot** handle (it logs "Invalid form" and returns empty tables).
 - `verbType` values in use: sound, hollow, defective, assimilated, hamzated, doubled, plus a few non-standard ones (`weak-initial`, `weak-medial`, `reduplicated-quadriliteral`). Prefer the six standard values.
-- `overrides` is how the data corrects the engine. **Always pass `verb.overrides` to `conjugate()`.**
+- `overrides` is how the data corrects the engine. **Always pass `verb.overrides` to `conjugate()`.** Besides the lemma keys it takes `imperative` (the verb's own 2ms spelling, e.g. أَيْقِنْ), `pastOnly: true` (لَيْسَ) and `noImperative: true` (verbs with no imperative in use, such as كَادَ – يَكَادُ and مَا زَالَ: the imperative table comes back empty and the tense page says so).
 
 ### 4.2 Adjectives: one file per adjective, auto-loaded
 - Files live in `src/data/adjectives/<category>/A<n>_<translit>.js` (e.g. `size/A1_kabīr.js`). `data/adjectives.js` gathers them with `require.context` (like `verbs.js`), keeps entries with `type: "adjective"`, and sorts them by ID. There's no registry: add a file and it appears.
