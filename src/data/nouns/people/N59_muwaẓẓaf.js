@@ -21,7 +21,7 @@ export default {
     "work",
     "roles"
   ],
-  notes: "The passive participle of Form II وَظَّفَ “to employ”: “someone who is employed”. Sound plural مُوَظَّفُونَ. Related: وَظِيفَة “job”. مُوَظَّفٌ حُكُومِيٌّ “civil servant”.",
+  notes: "The passive participle of Form II وَظَّفَ “to employ”: “someone who is employed”. Sound plural مُوَظَّفُونَ. Feminine مُوَظَّفَة “(female) employee”, plural مُوَظَّفَات. Related: وَظِيفَة “job”. مُوَظَّفٌ حُكُومِيٌّ “civil servant”.",
   examples: {
     beginner: [
       {
