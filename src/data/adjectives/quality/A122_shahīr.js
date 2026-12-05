@@ -15,7 +15,7 @@ export default {
     feminine: "شَهِيرَة",
     masculinePlural: "",
     femininePlural: "شَهِيرَات",
-    comparative: "أَشْهَرُ"
+    comparative: "أَشْهَر"
   },
 
   opposite: "مَجْهُول",
