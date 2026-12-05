@@ -21,7 +21,7 @@ export default {
     "work",
     "roles"
   ],
-  notes: "From the four-letter root ه-ن-د-س (هَنْدَسَة “engineering, geometry”). Sound plural مُهَنْدِسُونَ. مُهَنْدِسٌ مِعْمَارِيٌّ “architect”.",
+  notes: "From the four-letter root ه-ن-د-س (هَنْدَسَة “engineering, geometry”). Sound plural مُهَنْدِسُونَ. مُهَنْدِسٌ مِعْمَارِيٌّ “architect”. Feminine مُهَنْدِسَة “female engineer” (plural مُهَنْدِسَات).",
   examples: {
     beginner: [
       {
