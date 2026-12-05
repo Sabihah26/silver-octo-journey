@@ -175,6 +175,7 @@ export default {
 - Object shape: `id, type: "noun", arabic, transliteration, english, root, gender, singular, dual, plural, singularTr, dualTr, pluralTr, pluralType, pluralPattern, definite, definiteTr, category, topics[], notes, examples.{beginner,medium,advanced}[]{ar,en,tr}`, optional `quranExamples`.
   - `pluralType` is `broken | sound feminine | sound masculine | collective` (or `""` when there's no plural). For `broken`, `pluralPattern` is the فعل pattern (`أَفْعَال`, `مَفَاعِل`…), or `"irregular"` (مَرَايَا). `collective` means `singular` is "one item" (تُفَّاحَة) and `plural` is the collective (تُفَّاح).
   - `definite` / `definiteTr` give the word with ال (`الشَّمْس` / `ash-shams`). They're only set for one-word nouns; phrases explain this in `notes`.
+  - Optional `properNoun: true` marks a proper name (places, countries, Islamic names: مَكَّة N644, الكَعْبَة N645, اليَابَان N653 …). These have empty `dual`, `plural`, `definite` and `definiteTr`, `pluralType: "none"`; `NounPage.jsx` then shows "A proper name (اِسْمُ عَلَمٍ)" instead of the no-dual/no-plural note and hides the "With “the”" box.
   - `root`: fill it in for every noun that has an Arabic root (loan words like طَمَاطِم, دُولَاب may stay `""`). The noun page uses it for "From the same root".
   - `dual`: leave it `""` only for mass/abstract nouns (مَاء, حَلِيب, صَبْر). The page then says "No dual in normal use".
   - `notes`: a real learner note (pattern, gender quirks, common phrases, Quran sense), not a definition.

@@ -21,7 +21,7 @@ export default {
     "roles",
     "work"
   ],
-  notes: "The active participle of عَلِمَ “to know”: “one who knows”, a scholar or scientist. Plural عُلَمَاء. Don't confuse it with عَالَم “world” (ʿālam).",
+  notes: "The active participle of عَلِمَ “to know”: “one who knows”, a scholar or scientist. Plural عُلَمَاء. Feminine عَالِمَة “female scholar or scientist”, plural عَالِمَات. Don't confuse it with عَالَم “world” (ʿālam).",
   examples: {
     beginner: [
       {

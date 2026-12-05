@@ -248,7 +248,9 @@ export default function NounPage() {
         </div>
         {(!hasDual || !noun.plural) && (
           <p style={styles.formsNote}>
-            {!hasDual && !noun.plural
+            {noun.properNoun
+              ? "A proper name (اِسْمُ عَلَمٍ): it is already definite, and has no dual or plural."
+              : !hasDual && !noun.plural
               ? "No dual or plural in normal use: this is a mass or abstract noun."
               : !hasDual
               ? "No dual in normal use."
