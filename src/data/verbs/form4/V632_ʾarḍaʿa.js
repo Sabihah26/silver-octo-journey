@@ -14,7 +14,7 @@ export default {
     "passive-present": "yurḍaʿu",
 
     masdar1: "ʾirḍāʿ",
-    masdar2: "",
+    masdar2: "raḍāʿa",
 
     "active-participle": "murḍiʿ",
     "passive-participle": "murḍaʿ",
@@ -31,8 +31,8 @@ export default {
   },
 
   english: {
-    simple: "to breastfeed, nurse",
-    detailed: "to breastfeed, suckle, nurse (a baby)"
+    simple: "to breastfeed, nurse, suckle (a baby)",
+    detailed: "to breastfeed, nurse, suckle (a baby); مُرْضِعَة “wet nurse, nursing mother”, رَضَاعَةٌ طَبِيعِيَّةٌ “breastfeeding”"
   },
 
   englishByType: {
@@ -43,21 +43,21 @@ export default {
     "passive-past": "he was breastfed",
     "passive-present": "he is breastfed",
 
-    "negative-past": "she did not breastfeed",
-    "negative-present": "she does not breastfeed",
-    "negative-future": "she will not breastfeed",
+    "negative-past": "he did not breastfeed",
+    "negative-present": "he does not breastfeed",
+    "negative-future": "he will not breastfeed",
 
-    "future-sa": "she will breastfeed",
-    "future-sawfa": "she will breastfeed",
+    "future-sa": "he will breastfeed",
+    "future-sawfa": "he will breastfeed",
 
-    "active-participle": "nursing mother; wet nurse (مُرْضِعَة)",
-    "passive-participle": "breastfed (مُرْضَع)",
+    "active-participle": "nursing mother (مُرْضِعَة)",
+    "passive-participle": "nursed (مُرْضَع)",
 
     masdar: "breastfeeding (إِرْضَاع)"
   },
 
   root: "ر-ض-ع",
-  rootFamily: "رَضِعَ، رَضَاعَة، رَضِيع، رُضَّع، أَرْضَعَ، إِرْضَاع، مُرْضِعَة، مَرَاضِع، رَضَّاعَة",
+  rootFamily: "رَضِعَ، رَضِيع، رُضَّع، رَضَاعَة، أَرْضَعَ، إِرْضَاع، مُرْضِعَة، مَرَاضِع، اِسْتَرْضَعَ، أَخٌ مِنَ الرَّضَاعَةِ",
 
   form: "Form IV",
   wazan: "أَفْعَلَ",
@@ -74,12 +74,12 @@ export default {
     cefr: "B1",
     english: "Intermediate",
     arabicLevel: "intermediate",
-    usage: "Register: MSA and Qur'anic. Transitive: تُرْضِعُ الأُمُّ طِفْلَهَا “the mother breastfeeds her baby”, الرَّضَاعَةُ الطَّبِيعِيَّةُ “breastfeeding”, مُرْضِعَة “nursing mother”. Qur'an: وَالوَالِدَاتُ يُرْضِعْنَ أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ “mothers shall nurse their children for two whole years” (2:233), وَأَوْحَيْنَا إِلَىٰ أُمِّ مُوسَىٰ أَنْ أَرْضِعِيهِ (28:7), وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ (4:23), تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّا أَرْضَعَتْ (22:2). Related: Form I رَضِعَ “to suckle (of the baby)”, رَضِيع “infant”, رَضَّاعَة “baby bottle”, أَخٌ فِي الرَّضَاعَةِ “foster brother (through nursing)”.",
-    learnerNotes: "Form IV of ر-ض-ع, sound: أَرْضَعَ – يُرْضِعُ, imperative أَرْضِعْ (usually feminine أَرْضِعِي), passive أُرْضِعَ.",
-    corpusRank: 3000
+    usage: "Register: MSA and Qur'anic. Qur'an, the mother of Mūsā: وَأَوْحَيْنَا إِلَى أُمِّ مُوسَى أَنْ أَرْضِعِيهِ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِي الْيَمِّ “and We inspired the mother of Mūsā: nurse him, and when you fear for him, cast him into the river” (28:7); the nursing period: وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلَادَهُنَّ حَوْلَيْنِ كَامِلَيْنِ “mothers shall nurse their children for two full years” (2:233). MSA: أَرْضَعَتِ الأُمُّ طِفْلَهَا “the mother breastfed her baby”, الرَّضَاعَةُ الطَّبِيعِيَّةُ “breastfeeding”, رَضِيع “infant”, أَخِي مِنَ الرَّضَاعَةِ “my milk brother”.",
+    learnerNotes: "Form IV of ر-ض-ع: أَرْضَعَ – يُرْضِعُ, causative of Form I رَضِعَ “to suckle (of the baby)”. The mother is the subject: أَرْضَعَتْ. Nouns: رَضِيع “infant”, رَضَاعَة “nursing”, مُرْضِعَة “nursing woman”.",
+    corpusRank: 2400
   },
 
-  frequency: "Low",
+  frequency: "Medium",
 
   past: "أَرْضَعَ",
   present: "يُرْضِعُ",
@@ -89,14 +89,16 @@ export default {
   future_sawfa: "سَوْفَ يُرْضِعُ",
 
   masdar: [
-    "إِرْضَاع"
+    "إِرْضَاع",
+    "رَضَاعَة"
   ],
 
   masdarNotes: [
-    { ar: "إِرْضَاع", tr: "ʾirḍāʿ", en: "breastfeeding, nursing" }
+    { ar: "إِرْضَاع", tr: "ʾirḍāʿ", en: "breastfeeding, nursing" },
+    { ar: "رَضَاعَة", tr: "raḍāʿa", en: "suckling; nursing (also the fiqh topic of milk kinship)" }
   ],
 
-  activeParticiple: "مُرْضِع / مُرْضِعَة",
+  activeParticiple: "مُرْضِع",
   passiveParticiple: "مُرْضَع",
 
   overrides: {
@@ -106,16 +108,17 @@ export default {
     passivePresent: "يُرْضَعُ",
 
     masdar: [
-      "إِرْضَاع"
+      "إِرْضَاع",
+      "رَضَاعَة"
     ]
   },
 
-  superTopic: "Family & Health",
+  superTopic: "Family & Relationships",
 
   topics: [
+    "babies",
     "family",
-    "health",
-    "babies"
+    "religion"
   ],
 
   semanticFamily: "feeding verbs",
@@ -128,13 +131,13 @@ export default {
   relatedVerbs: {
     root: [
       "رَضِعَ",
-      "اِرْتَضَعَ",
       "اِسْتَرْضَعَ"
     ],
 
     semantic: [
       "غَذَّى",
-      "أَطْعَمَ"
+      "أَطْعَمَ",
+      "فَطَمَ"
     ],
 
     formFamily: [
@@ -143,7 +146,6 @@ export default {
   },
 
   relatedNouns: [
-    "إِرْضَاع",
     "رَضَاعَة",
     "رَضِيع",
     "مُرْضِعَة"
@@ -159,41 +161,41 @@ export default {
 
   examples: {
     simple: {
-      ar: "تُرْضِعُ طِفْلَهَا كُلَّ ثَلَاثِ سَاعَاتٍ.",
-      en: "She breastfeeds her baby every three hours.",
-      tr: "turḍiʿu ṭiflahā kulla thalāthi sāʿātin",
+      ar: "أَرْضَعَتِ الأُمُّ طِفْلَهَا.",
+      en: "The mother breastfed her baby.",
+      tr: "ʾarḍaʿati al-ʾummu ṭiflahā",
       audio: ""
     },
 
     natural: {
-      ar: "أَرْضِعِيهِ.",
-      en: "Nurse him.",
-      tr: "ʾarḍiʿīhi",
+      ar: "أَرْضَعَتْ حَلِيمَةُ النَّبِيَّ ﷺ.",
+      en: "Ḥalīma nursed the Prophet ﷺ.",
+      tr: "ʾarḍaʿat ḥalīmatu an-nabiyya",
       audio: ""
     },
 
     rich: {
-      ar: "تَنْصَحُ الطَّبِيبَةُ الأُمَّهَاتِ بِأَنْ يُرْضِعْنَ أَطْفَالَهُنَّ رَضَاعَةً طَبِيعِيَّةً فِي الأَشْهُرِ الأُولَى.",
-      en: "The doctor advises mothers to breastfeed their babies in the first months.",
-      tr: "tanṣaḥu aṭ-ṭabībatu al-ʾummahāti bi-ʾan yurḍiʿna ʾaṭfālahunna raḍāʿatan ṭabīʿiyyatan fī al-ʾashhuri al-ʾūlā",
+      ar: "يَنْصَحُ الأَطِبَّاءُ الأُمَّهَاتِ أَنْ يُرْضِعْنَ أَطْفَالَهُنَّ، لِأَنَّ حَلِيبَ الأُمِّ أَنْفَعُ غِذَاءٍ لِلرَّضِيعِ.",
+      en: "Doctors advise mothers to breastfeed their babies, because mother's milk is the most beneficial food for an infant.",
+      tr: "yanṣaḥu al-ʾaṭibbāʾu al-ʾummahāti ʾan yurḍiʿna ʾaṭfālahunna, li-ʾanna ḥalība al-ʾummi ʾanfaʿu ghidhāʾin lir-raḍīʿi",
       audio: ""
     }
   },
 
   audio: "",
-  notes: "Form IV of ر-ض-ع (أَرْضَعَ – يُرْضِعُ). It means to breastfeed. Related: رَضَاعَة, رَضِيع “infant”, مُرْضِعَة. Opposite: فَطَمَ “to wean”.",
+  notes: "Form IV of ر-ض-ع (أَرْضَعَ – يُرْضِعُ), “to breastfeed”. Qur'anic: أَنْ أَرْضِعِيهِ (28:7); وَالْوَالِدَاتُ يُرْضِعْنَ أَوْلَادَهُنَّ (2:233). Nouns: رَضَاعَة, رَضِيع, مُرْضِعَة.",
 
   quranExamples: [
     {
-      reference: "Qur'an 22:2",
-      arabic: "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ …",
-      focusWord: "أَرْضَعَتْ",
+      reference: "Qur'an 28:7",
+      arabic: "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ …",
+      focusWord: "أَرْضِعِيهِ",
       lemma: "أَرْضَعَ",
       use: "verb",
-      morphology: "Form IV perfect, third-person feminine singular",
-      translation: "(The) Day you will see it, will forget every nursing mother that which she was nursing, and will deliver every pregnant woman pregnant woman her load, and you will see [the] mankind …",
+      morphology: "Form IV imperative, second-person feminine singular",
+      translation: "And We inspired [to] (the) mother (of) Musa that, \"Suckle him, but when you fear for him, then cast him in(to) the river …",
       source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=22&verse=2"
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=28&verse=7"
     }
   ]
 };

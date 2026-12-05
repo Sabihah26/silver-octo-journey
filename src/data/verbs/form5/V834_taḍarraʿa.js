@@ -31,33 +31,33 @@ export default {
   },
 
   english: {
-    simple: "to implore humbly, beseech",
-    detailed: "to humble oneself, implore, beseech (إِلَى someone, especially Allah); to pray humbly"
+    simple: "to humble oneself and implore (إِلَى اللَّهِ Allah), beseech",
+    detailed: "to humble oneself (before Allah), implore, beseech (إِلَى اللَّهِ), pray with humility"
   },
 
   englishByType: {
-    past: "he implored",
-    present: "he implores",
-    imperative: "implore!",
+    past: "he beseeched",
+    present: "he beseeches",
+    imperative: "",
 
     "passive-past": "",
     "passive-present": "",
 
-    "negative-past": "he did not implore",
-    "negative-present": "he does not implore",
-    "negative-future": "he will not implore",
+    "negative-past": "he did not implore humbly",
+    "negative-present": "he does not implore humbly",
+    "negative-future": "he will not implore humbly",
 
-    "future-sa": "he will implore",
-    "future-sawfa": "he will implore",
+    "future-sa": "he will implore humbly",
+    "future-sawfa": "he will implore humbly",
 
-    "active-participle": "imploring (مُتَضَرِّع)",
+    "active-participle": "humble, imploring (مُتَضَرِّع)",
     "passive-participle": "",
 
     masdar: "humble supplication (تَضَرُّع)"
   },
 
   root: "ض-ر-ع",
-  rootFamily: "ضَرَعَ، ضَرَاعَة، تَضَرُّع، ضَرْع، مُضَارِع، ضَارَعَ",
+  rootFamily: "ضَرَعَ، تَضَرَّعَ، تَضَرُّع، ضَرْع، مُضَارِع، مُضَارَعَة",
 
   form: "Form V",
   wazan: "تَفَعَّلَ",
@@ -74,16 +74,16 @@ export default {
     cefr: "B2",
     english: "Advanced",
     arabicLevel: "advanced",
-    usage: "Register: Qur'anic, religious and literary MSA. Qur'an: فَأَخَذْنَاهُم بِالْبَأْسَاءِ وَالضَّرَّاءِ لَعَلَّهُمْ يَتَضَرَّعُونَ “so We seized them with hardship and suffering, that they might humble themselves” (6:42), فَلَوْلَا إِذْ جَاءَهُم بَأْسُنَا تَضَرَّعُوا (6:43), ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً “call on your Lord humbly and privately” (7:55). MSA: تَضَرَّعَ إِلَى اللَّهِ أَنْ يَشْفِيَ ابْنَهُ, دُعَاء بِتَضَرُّعٍ. Grammar: الفِعْلُ المُضَارِع “the present tense” comes from the same root (“resembling”).",
-    learnerNotes: "Form V of ض-ر-ع, sound: تَضَرَّعَ – يَتَضَرَّعُ. Used with إِلَى: تَضَرَّعَ إِلَى اللَّهِ. The masdar تَضَرُّعًا is often used as an adverb: “humbly”. No passive.",
-    corpusRank: 4800
+    usage: "Register: MSA and Qur'anic. Qur'an: وَلَقَدْ أَرْسَلْنَا إِلَى أُمَمٍ مِنْ قَبْلِكَ فَأَخَذْنَاهُمْ بِالْبَأْسَاءِ وَالضَّرَّاءِ لَعَلَّهُمْ يَتَضَرَّعُونَ “We sent (messengers) to nations before you and seized them with poverty and hardship, that they might humble themselves” (6:42); the masdar: ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً “call upon your Lord humbly and privately” (7:55). MSA: تَضَرَّعَ إِلَى اللَّهِ أَنْ يَشْفِيَ أُمَّهُ “he implored Allah to heal his mother”.",
+    learnerNotes: "Form V of ض-ر-ع: تَضَرَّعَ – يَتَضَرَّعُ, with إِلَى. Near-synonym of اِبْتَهَلَ. Grammar learners know the root from المُضَارِع “the imperfect (resembling) tense” – a different sense of the root.",
+    corpusRank: 3000
   },
 
   frequency: "Low",
 
   past: "تَضَرَّعَ",
   present: "يَتَضَرَّعُ",
-  imperative: "تَضَرَّعْ",
+  imperative: "",
 
   future_sa: "سَيَتَضَرَّعُ",
   future_sawfa: "سَوْفَ يَتَضَرَّعُ",
@@ -93,7 +93,7 @@ export default {
   ],
 
   masdarNotes: [
-    { ar: "تَضَرُّع", tr: "taḍarruʿ", en: "humble supplication, imploring" }
+    { ar: "تَضَرُّع", tr: "taḍarruʿ", en: "humble supplication, humility" }
   ],
 
   activeParticiple: "مُتَضَرِّع",
@@ -107,33 +107,35 @@ export default {
 
     masdar: [
       "تَضَرُّع"
-    ]
+    ],
+
+    noImperative: true
   },
 
-  superTopic: "Religion & Beliefs",
+  superTopic: "Religion & Worship",
 
   topics: [
-    "religion",
-    "emotions"
+    "prayer",
+    "humility",
+    "religion"
   ],
 
   semanticFamily: "praying verbs",
 
   categories: [
-    "religious",
-    "literary"
+    "religious"
   ],
 
   relatedVerbs: {
     root: [
-      "ضَارَعَ"
+      "ضَرَعَ"
     ],
 
     semantic: [
-      "دَعَا",
       "اِبْتَهَلَ",
-      "تَوَسَّلَ",
-      "خَشَعَ"
+      "خَشَعَ",
+      "دَعَا",
+      "اِسْتَكْبَرَ"
     ],
 
     formFamily: [
@@ -142,13 +144,12 @@ export default {
   },
 
   relatedNouns: [
-    "تَضَرُّع",
-    "ضَرَاعَة"
+    "تَضَرُّع"
   ],
 
   synonyms: [
     "اِبْتَهَلَ",
-    "تَوَسَّلَ"
+    "خَشَعَ"
   ],
 
   antonyms: [
@@ -157,41 +158,41 @@ export default {
 
   examples: {
     simple: {
-      ar: "تَضَرَّعَتِ الأُمُّ إِلَى اللَّهِ.",
-      en: "The mother humbly prayed to Allah.",
-      tr: "taḍarraʿati al-ʾummu ʾilā allāhi",
+      ar: "تَضَرَّعَ إِلَى اللَّهِ فِي اللَّيْلِ.",
+      en: "He implored Allah humbly in the night.",
+      tr: "taḍarraʿa ʾilā allāhi fī al-layli",
       audio: ""
     },
 
     natural: {
-      ar: "رَفَعَ يَدَيْهِ وَتَضَرَّعَ إِلَى رَبِّهِ.",
-      en: "He raised his hands and implored his Lord.",
-      tr: "rafaʿa yadayhi wa-taḍarraʿa ʾilā rabbihi",
+      ar: "اُدْعُوا رَبَّكُمْ تَضَرُّعًا.",
+      en: "Call upon your Lord humbly.",
+      tr: "udʿū rabbakum taḍarruʿan",
       audio: ""
     },
 
     rich: {
-      ar: "فِي أَيَّامِ الجَفَافِ خَرَجَ النَّاسُ إِلَى الصَّحْرَاءِ يَتَضَرَّعُونَ وَيَسْأَلُونَ اللَّهَ المَطَرَ.",
-      en: "In the days of drought the people went out into the desert, imploring Allah and asking Him for rain.",
-      tr: "fī ʾayyāmi al-jafāfi kharaja an-nāsu ʾilā aṣ-ṣaḥrāʾi yataḍarraʿūna wa-yasʾalūna allāha al-maṭara",
+      ar: "لَمَّا تَأَخَّرَ المَطَرُ خَرَجَ النَّاسُ إِلَى المُصَلَّى يَتَضَرَّعُونَ إِلَى اللَّهِ، فَصَلَّوْا صَلَاةَ الاِسْتِسْقَاءِ.",
+      en: "When the rain was late, the people went out to the prayer ground imploring Allah, and prayed the prayer for rain.",
+      tr: "lammā taʾakhkhara al-maṭaru kharaja an-nāsu ʾilā al-muṣallā yataḍarraʿūna ʾilā allāhi, fa-ṣallaw ṣalāta al-istisqāʾi",
       audio: ""
     }
   },
 
   audio: "",
-  notes: "Form V of ض-ر-ع (تَضَرَّعَ – يَتَضَرَّعُ), “to implore humbly”. Qur'anic: ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً (7:55). Same root: الفِعْل المُضَارِع “the present tense”.",
+  notes: "Form V of ض-ر-ع (تَضَرَّعَ – يَتَضَرَّعُ), “to implore humbly”. Qur'anic: لَعَلَّهُمْ يَتَضَرَّعُونَ (6:42); تَضَرُّعًا وَخُفْيَةً (7:55).",
 
   quranExamples: [
     {
-      reference: "Qur'an 23:76",
-      arabic: "وَلَقَدْ أَخَذْنَٰهُم بِٱلْعَذَابِ فَمَا ٱسْتَكَانُوا۟ لِرَبِّهِمْ وَمَا يَتَضَرَّعُونَ",
+      reference: "Qur'an 6:42",
+      arabic: "وَلَقَدْ أَرْسَلْنَآ إِلَىٰٓ أُمَمٍ مِّن قَبْلِكَ فَأَخَذْنَٰهُم بِٱلْبَأْسَآءِ وَٱلضَّرَّآءِ لَعَلَّهُمْ يَتَضَرَّعُونَ",
       focusWord: "يَتَضَرَّعُونَ",
       lemma: "تَضَرَّعَ",
       use: "verb",
       morphology: "Form V imperfect, third-person masculine plural",
-      translation: "And verily We seized them with the punishment but not they submit to their Lord and not they supplicate humbly",
+      translation: "And certainly We sent (Messengers) to nations from before you, then We seized them with adversity and hardship so that they may humble themselves.",
       source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=23&verse=76"
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=6&verse=42"
     }
   ]
 };
