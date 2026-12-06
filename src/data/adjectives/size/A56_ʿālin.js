@@ -28,7 +28,7 @@ export default {
     }
   ],
 
-  notes: "A defective adjective (root ع-ل-و), like غَالٍ: عَالٍ without the article, العَالِي with it, feminine عَالِيَة. It also means “loud” (صَوْتٌ عَالٍ) and “higher” in education (التَّعْلِيمُ العَالِي). Comparative أَعْلَى. Opposite: مُنْخَفِض “low” (A57).",
+  notes: "A defective adjective (root ع-ل-و), like غَالٍ: عَالٍ without the article, العَالِي with it, feminine عَالِيَة. It also means “loud” (صَوْتٌ عَالٍ) and “higher” in education (التَّعْلِيمُ العَالِي). Comparative/superlative أَعْلَى “higher, highest” (feminine عُلْيَا: الدِّرَاسَاتُ العُلْيَا “postgraduate studies”); الأَعْلَى is a name of Allah: سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى (87:1); وَكَلِمَةُ اللَّهِ هِيَ الْعُلْيَا “and the word of Allah is the highest” (9:40). Opposite: مُنْخَفِض “low” (A57).",
 
   quranExamples: [
     {

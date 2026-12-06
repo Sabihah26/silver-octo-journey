@@ -28,7 +28,7 @@ export default {
     }
   ],
 
-  notes: "",
+  notes: "Comparative/superlative أَصْغَر “smaller, younger; smallest”, feminine صُغْرَى “the smallest; the youngest (female)”: البِنْتُ الصُّغْرَى “the youngest daughter”, الحَدُّ الأَصْغَرُ “the minimum”. Opposite كَبِير (A1), feminine elative كُبْرَى. صَغَائِر “minor sins” (opposite كَبَائِر). Qur'an: وَلَا أَصْغَرَ مِن ذَٰلِكَ وَلَا أَكْبَرَ إِلَّا فِي كِتَابٍ مُّبِينٍ “nor anything smaller than that or greater, but it is in a clear record” (10:61).",
 
   quranExamples: [
     {
