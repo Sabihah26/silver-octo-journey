@@ -20,7 +20,7 @@ export default {
   topics: [
     "technology"
   ],
-  notes: "From هَتَفَ “to call out”. Plural هَوَاتِف. هَاتِفٌ مَحْمُولٌ / جَوَّال “mobile phone”. رَقْمُ الهَاتِفِ “phone number”.",
+  notes: "From هَتَفَ “to call out”. Plural هَوَاتِف. هَاتِفٌ مَحْمُولٌ / جَوَّال “mobile phone”. رَقْمُ الهَاتِفِ “phone number”. The loanword تِلِفُون (plural تِلِفُونَات) means the same; هَاتِف is the MSA word.",
   examples: {
     beginner: [
       {
