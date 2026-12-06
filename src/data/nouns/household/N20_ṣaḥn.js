@@ -20,7 +20,7 @@ export default {
   topics: [
     "kitchen"
   ],
-  notes: "Plural صُحُون. It also means “dish (of food)” and “courtyard”: صَحْنُ المَسْجِدِ “the mosque courtyard”. صَحْنٌ لَاقِطٌ “satellite dish”.",
+  notes: "Plural صُحُون. It also means “dish (of food)” and “courtyard”: صَحْنُ المَسْجِدِ “the mosque courtyard”. صَحْنٌ لَاقِطٌ “satellite dish”. A saucer is صَحْنُ الفِنْجَانِ; a serving dish is also طَبَق (N888).",
   examples: {
     beginner: [
       {

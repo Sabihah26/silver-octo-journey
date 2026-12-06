@@ -22,7 +22,7 @@ export default {
     "weather",
     "religion"
   ],
-  notes: "Shade, shadow: جَلَسْنَا فِي الظِّلِّ “we sat in the shade”, ظِلُّ الشَّجَرَةِ “the tree's shade”. Plural ظِلَال (also أَظْلَال). Figurative: فِي ظِلِّ القَانُونِ “under (the protection of) the law”, خَفِيفُ الظِّلِّ “likeable, witty”. Related: ظَلَّ “to remain” (V87), ظُلَّة “canopy”, مِظَلَّة “umbrella”, ظَلِيل “shady”. Qur'an: أَلَمْ تَرَ إِلَىٰ رَبِّكَ كَيْفَ مَدَّ الظِّلَّ “have you not seen how your Lord extends the shadow?” (25:45); وَظِلٍّ مَّمْدُودٍ (56:30). Hadith: سَبْعَةٌ يُظِلُّهُمُ اللّٰهُ فِي ظِلِّهِ.",
+  notes: "Shade, shadow: جَلَسْنَا فِي الظِّلِّ “we sat in the shade”, ظِلُّ الشَّجَرَةِ “the tree's shade”. Plural ظِلَال (also أَظْلَال). Figurative: فِي ظِلِّ القَانُونِ “under (the protection of) the law”, خَفِيفُ الظِّلِّ “likeable, witty”, ظِلَالُ العُيُونِ “eyeshadow”. Related: ظَلَّ “to remain” (V87), ظُلَّة “canopy”, مِظَلَّة “umbrella”, ظَلِيل “shady”. Qur'an: أَلَمْ تَرَ إِلَىٰ رَبِّكَ كَيْفَ مَدَّ الظِّلَّ “have you not seen how your Lord extends the shadow?” (25:45); وَظِلٍّ مَّمْدُودٍ (56:30). Hadith: سَبْعَةٌ يُظِلُّهُمُ اللّٰهُ فِي ظِلِّهِ.",
   examples: {
     beginner: [
       {
