@@ -175,5 +175,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of ع-ط-ل, “to break down”. Not in the Qur'an."
+  notes: "Form V of ع-ط-ل, “to break down”. Not in the Qur'an.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 81:4",
+      arabic: "وَإِذَا ٱلْعِشَارُ عُطِّلَتْ",
+      focusWord: "عُطِّلَتْ",
+      lemma: "تَعَطَّلَ",
+      use: "related word",
+      morphology: "Form II passive perfect, third-person feminine singular, a related verb from the same root ع-ط-ل",
+      translation: "And when the full-term she-camels (are) left untended;",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=81&verse=4"
+    }
+  ]
 };

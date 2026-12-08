@@ -175,5 +175,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form III of ر-ق-ب, “to monitor, watch”. Form I رَقَبَ is V853. Not in the Qur'an in Form III."
+  notes: "Form III of ر-ق-ب, “to monitor, watch”. Form I رَقَبَ is V853. Not in the Qur'an in Form III.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 28:21",
+      arabic: "فَخَرَجَ مِنْهَا خَآئِفًا يَتَرَقَّبُ قَالَ رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
+      focusWord: "يَتَرَقَّبُ",
+      lemma: "رَاقَبَ",
+      use: "related word",
+      morphology: "Form V imperfect, third-person masculine singular, a related verb from the same root ر-ق-ب",
+      translation: "So he left from it fearing, (and) vigilant. He said, \"My Lord! Save me from the people - the wrongdoers.\"",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=28&verse=21"
+    }
+  ]
 };

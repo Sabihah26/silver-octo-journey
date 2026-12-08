@@ -176,5 +176,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ح-و-ي, “to contain”. Qur'an: only the noun الْحَوَايَا (6:146)."
+  notes: "Form I of ح-و-ي, “to contain”. Qur'an: only the noun الْحَوَايَا (6:146).",
+
+  quranExamples: []
 };

@@ -169,5 +169,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of س-و-ق, “to go shopping”. Not in the Qur'an."
+  notes: "Form V of س-و-ق, “to go shopping”. Not in the Qur'an.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 25:7",
+      arabic: "وَقَالُوا۟ مَالِ هَٰذَا ٱلرَّسُولِ يَأْكُلُ ٱلطَّعَامَ وَيَمْشِى فِى ٱلْأَسْوَاقِ لَوْلَآ أُنزِلَ إِلَيْهِ مَلَكٌ فَيَكُونَ مَعَهُۥ نَذِيرًا",
+      focusWord: "ٱلْأَسْوَاقِ",
+      lemma: "تَسَوَّقَ",
+      use: "related word",
+      morphology: "Noun from the same root س-و-ق",
+      translation: "And they say, \"Why does this Messenger eat [the] food and walk in the markets? Why not is sent down to him an Angel then he be with him a warner?",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=25&verse=7"
+    }
+  ]
 };

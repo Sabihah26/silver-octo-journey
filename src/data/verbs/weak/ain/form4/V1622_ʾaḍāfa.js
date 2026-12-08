@@ -177,5 +177,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ض-ي-ف, “to add; to host”. Masdar إِضَافَة also names the grammatical construct (annexation). Not in the Qur'an in Form IV."
+  notes: "Form IV of ض-ي-ف, “to add; to host”. Masdar إِضَافَة also names the grammatical construct (annexation). Not in the Qur'an in Form IV.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 18:77",
+      arabic: "… أَتَيَآ أَهْلَ قَرْيَةٍ ٱسْتَطْعَمَآ أَهْلَهَا فَأَبَوْا۟ أَن يُضَيِّفُوهُمَا فَوَجَدَا فِيهَا جِدَارًا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥ …",
+      focusWord: "يُضَيِّفُوهُمَا",
+      lemma: "أَضَافَ",
+      use: "related word",
+      morphology: "Form II imperfect subjunctive, third-person masculine plural, a related verb from the same root ض-ي-ف",
+      translation: "… they came (to the) people (of) a town, they asked for food (from) its people, but they refused to offer them hospitality. Then they found in it a wall (that) want(ed) to collapse, so he set it straight. …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=18&verse=77"
+    }
+  ]
 };

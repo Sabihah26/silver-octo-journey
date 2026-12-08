@@ -183,5 +183,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ه-و-ن, “to be easy; to be lowly”. The Qur'an has هَيِّن (19:9, 19:21, 24:15), هَوْن (25:63), هُون (6:93, 46:20) and أَهْوَن (30:27)."
+  notes: "Form I of ه-و-ن, “to be easy; to be lowly”. The Qur'an has هَيِّن (19:9, 19:21, 24:15), هَوْن (25:63), هُون (6:93, 46:20) and أَهْوَن (30:27).",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 19:9",
+      arabic: "قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَىَّ هَيِّنٌ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْـًٔا",
+      focusWord: "هَيِّنٌ",
+      lemma: "هَانَ",
+      use: "related word",
+      morphology: "Noun from the same root ه-و-ن",
+      translation: "He said, \"Thus, said your Lord, 'It (is) easy for Me, and certainly I (have) created you before, while not you were anything.'\"",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=19&verse=9"
+    }
+  ]
 };

@@ -172,5 +172,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ن-ص-ف, “to treat fairly”. Not in the Qur'an."
+  notes: "Form IV of ن-ص-ف, “to treat fairly”. Not in the Qur'an.",
+
+  quranExamples: []
 };

@@ -170,5 +170,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ض-ر-ب, “to go on strike”. The ḥadīth in the last example: أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ (Ibn Mājah). Not in the Qur'an."
+  notes: "Form IV of ض-ر-ب, “to go on strike”. The ḥadīth in the last example: أَعْطُوا الأَجِيرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ (Ibn Mājah). Not in the Qur'an.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 43:5",
+      arabic: "أَفَنَضْرِبُ عَنكُمُ ٱلذِّكْرَ صَفْحًا أَن كُنتُمْ قَوْمًا مُّسْرِفِينَ",
+      focusWord: "أَفَنَضْرِبُ",
+      lemma: "أَضْرَبَ",
+      use: "related word",
+      morphology: "Form I imperfect, first-person plural, a related verb from the same root ض-ر-ب",
+      translation: "Then should We take away from you the Reminder, disregarding (you), because you are a people transgressing?",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=43&verse=5"
+    }
+  ]
 };

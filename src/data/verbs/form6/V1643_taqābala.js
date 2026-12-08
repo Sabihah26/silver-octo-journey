@@ -176,5 +176,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form VI of ق-ب-ل, “to meet each other, face each other”. Qur'an: four times as مُتَقَابِلِينَ (15:47, 37:44, 44:53, 56:16)."
+  notes: "Form VI of ق-ب-ل, “to meet each other, face each other”. Qur'an: four times as مُتَقَابِلِينَ (15:47, 37:44, 44:53, 56:16).",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 37:44",
+      arabic: "عَلَىٰ سُرُرٍ مُّتَقَٰبِلِينَ",
+      focusWord: "مُّتَقَٰبِلِينَ",
+      lemma: "تَقَابَلَ",
+      use: "related word",
+      morphology: "Active participle from the same root ق-ب-ل",
+      translation: "On thrones facing each other.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=37&verse=44"
+    }
+  ]
 };

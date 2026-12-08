@@ -177,5 +177,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of غ-د-ر, “to betray”. The vocabulary book's غَادِرٌ (glossed “he left”, which is غَادَرَ V367; غَادِر with this vowelling means “treacherous”). Not in the Qur'an."
+  notes: "Form I of غ-د-ر, “to betray”. The vocabulary book's غَادِرٌ (glossed “he left”, which is غَادَرَ V367; غَادِر with this vowelling means “treacherous”). Not in the Qur'an.",
+
+  quranExamples: []
 };

@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of ح-ر-ر, “to free; to edit”. Qur'an: masdar تَحْرِير (4:92, 5:89, 58:3) and مُحَرَّر (3:35)."
+  notes: "Form II of ح-ر-ر, “to free; to edit”. Qur'an: masdar تَحْرِير (4:92, 5:89, 58:3) and مُحَرَّر (3:35).",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 58:3",
+      arabic: "… يُظَٰهِرُونَ مِن نِّسَآئِهِمْ ثُمَّ يَعُودُونَ لِمَا قَالُوا۟ فَتَحْرِيرُ رَقَبَةٍ مِّن قَبْلِ أَن يَتَمَآسَّا ذَٰلِكُمْ تُوعَظُونَ …",
+      focusWord: "فَتَحْرِيرُ",
+      lemma: "حَرَّرَ",
+      use: "related word",
+      morphology: "Verbal noun from the same root ح-ر-ر",
+      translation: "… pronounce zihar [from] (to) their wives then go back on what they said, then freeing (of) a slave before [that] they touch each other. That you are admonished …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=58&verse=3"
+    }
+  ]
 };

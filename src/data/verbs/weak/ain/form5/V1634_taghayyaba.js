@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of غ-ي-ب, “to be absent”. Not in the Qur'an."
+  notes: "Form V of غ-ي-ب, “to be absent”. Not in the Qur'an.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 27:20",
+      arabic: "وَتَفَقَّدَ ٱلطَّيْرَ فَقَالَ مَا لِىَ لَآ أَرَى ٱلْهُدْهُدَ أَمْ كَانَ مِنَ ٱلْغَآئِبِينَ",
+      focusWord: "ٱلْغَآئِبِينَ",
+      lemma: "تَغَيَّبَ",
+      use: "related word",
+      morphology: "Active participle from the same root غ-ي-ب",
+      translation: "And he inspected the birds and said, \"Why not I see the hoopoe or is he from the absent?",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=27&verse=20"
+    }
+  ]
 };

@@ -177,5 +177,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ب-ل-ي, “to wear out”. Covers بَالِيَة “torn-out, worn” from the vocabulary list. Qur'an: once, لَا يَبْلَىٰ (20:120)."
+  notes: "Form I of ب-ل-ي, “to wear out”. Covers بَالِيَة “torn-out, worn” from the vocabulary list. Qur'an: once, لَا يَبْلَىٰ (20:120).",
+
+  quranExamples: []
 };

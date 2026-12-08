@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form X of ع-د-د, “to get ready”. Not in the Qur'an in Form X."
+  notes: "Form X of ع-د-د, “to get ready”. Not in the Qur'an in Form X.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 8:60",
+      arabic: "وَأَعِدُّوا۟ لَهُم مَّا ٱسْتَطَعْتُم مِّن قُوَّةٍ وَمِن رِّبَاطِ …",
+      focusWord: "وَأَعِدُّوا۟",
+      lemma: "اِسْتَعَدَّ",
+      use: "related word",
+      morphology: "Form IV imperative, second-person masculine plural, a related verb from the same root ع-د-د",
+      translation: "And prepare for them whatever you able (to) of force and of tethered …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=8&verse=60"
+    }
+  ]
 };

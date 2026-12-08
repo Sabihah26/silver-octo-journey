@@ -174,5 +174,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ع-ل-م, “to inform”. The ḥadīth in the last example is in Abū Dāwūd and Tirmidhī. Not in the Qur'an in Form IV."
+  notes: "Form IV of ع-ل-م, “to inform”. The ḥadīth in the last example is in Abū Dāwūd and Tirmidhī. Not in the Qur'an in Form IV.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 55:2",
+      arabic: "عَلَّمَ ٱلْقُرْءَانَ",
+      focusWord: "عَلَّمَ",
+      lemma: "أَعْلَمَ",
+      use: "related word",
+      morphology: "Form II perfect, third-person masculine singular, a related verb from the same root ع-ل-م",
+      translation: "He taught the Quran.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=55&verse=2"
+    }
+  ]
 };

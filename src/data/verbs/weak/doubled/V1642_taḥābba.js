@@ -178,5 +178,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form VI of ح-ب-ب, “to love one another”. Covers تَحَابُّوا from the vocabulary list. Not in the Qur'an."
+  notes: "Form VI of ح-ب-ب, “to love one another”. Covers تَحَابُّوا from the vocabulary list. Not in the Qur'an.",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 5:54",
+      arabic: "… مِنكُمْ عَن دِينِهِۦ فَسَوْفَ يَأْتِى ٱللَّهُ بِقَوْمٍ يُحِبُّهُمْ وَيُحِبُّونَهُۥٓ أَذِلَّةٍ عَلَى ٱلْمُؤْمِنِينَ أَعِزَّةٍ عَلَى ٱلْكَٰفِرِينَ …",
+      focusWord: "يُحِبُّهُمْ",
+      lemma: "تَحَابَّ",
+      use: "related word",
+      morphology: "Form IV imperfect, third-person masculine singular, a related verb from the same root ح-ب-ب",
+      translation: "… among you from his religion, then soon (will be) brought (by) Allah a people whom He loves and they love Him, humble towards the believers (and) stern towards the disbelievers; …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=5&verse=54"
+    }
+  ]
 };

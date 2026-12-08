@@ -181,5 +181,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of غ-ز-و, “to invade, raid”. Covers غَازٍ “conqueror” from the vocabulary list. Qur'an: once, as the plural غُزًّى (3:156)."
+  notes: "Form I of غ-ز-و, “to invade, raid”. Covers غَازٍ “conqueror” from the vocabulary list. Qur'an: once, as the plural غُزًّى (3:156).",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 3:156",
+      arabic: "… لِإِخْوَٰنِهِمْ إِذَا ضَرَبُوا۟ فِى ٱلْأَرْضِ أَوْ كَانُوا۟ غُزًّى لَّوْ كَانُوا۟ عِندَنَا مَا مَاتُوا۟ وَمَا قُتِلُوا۟ …",
+      focusWord: "غُزًّى",
+      lemma: "غَزَا",
+      use: "related word",
+      morphology: "Noun from the same root غ-ز-و",
+      translation: "… about their brothers when they traveled in the earth or they were fighting, \"If they had been with us, not they (would have) died and not they (would have) been killed.\" …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=156"
+    }
+  ]
 };

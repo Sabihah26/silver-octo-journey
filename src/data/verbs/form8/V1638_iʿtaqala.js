@@ -175,5 +175,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form VIII of ع-ق-ل, “to arrest”. Not in the Qur'an."
+  notes: "Form VIII of ع-ق-ل, “to arrest”. Not in the Qur'an.",
+
+  quranExamples: []
 };

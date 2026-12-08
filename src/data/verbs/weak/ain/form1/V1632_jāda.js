@@ -182,5 +182,19 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ج-و-د, “to be generous; to be good”. Covers أَجْوَدُ مِنْ “better than” from the vocabulary list (elative of جَيِّد A25). The Qur'an has only الْجِيَاد (38:31) and الْجُودِيّ (the mountain, 11:44)."
+  notes: "Form I of ج-و-د, “to be generous; to be good”. Covers أَجْوَدُ مِنْ “better than” from the vocabulary list (elative of جَيِّد A25). The Qur'an has only الْجِيَاد (38:31) and الْجُودِيّ (the mountain, 11:44).",
+
+  quranExamples: [
+    {
+      reference: "Qur'an 38:31",
+      arabic: "إِذْ عُرِضَ عَلَيْهِ بِٱلْعَشِىِّ ٱلصَّٰفِنَٰتُ ٱلْجِيَادُ",
+      focusWord: "ٱلْجِيَادُ",
+      lemma: "جَادَ",
+      use: "related word",
+      morphology: "Adjective from the same root ج-و-د",
+      translation: "When were displayed to him in the afternoon excellent bred steeds.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=38&verse=31"
+    }
+  ]
 };
