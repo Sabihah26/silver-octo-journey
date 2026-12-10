@@ -179,5 +179,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form VI of ب-ي-ن, “to differ from one another”. Form II بَيَّنَ “to make clear” is V448."
+  notes: "Form VI of ب-ي-ن, “to differ from one another”. Form II بَيَّنَ “to make clear” is V448.",
+
+  quranExamples: []
 };

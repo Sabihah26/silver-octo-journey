@@ -176,5 +176,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of ن-د-ب, “to lament; to delegate”. The grammar term النُّدْبَة “lamentation” comes from the first meaning."
+  notes: "Form I of ن-د-ب, “to lament; to delegate”. The grammar term النُّدْبَة “lamentation” comes from the first meaning.",
+
+  quranExamples: []
 };

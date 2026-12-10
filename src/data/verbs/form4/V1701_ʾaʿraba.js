@@ -176,5 +176,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ع-ر-ب, “to express” (with عَنْ) and “to parse”. Form II عَرَّبَ means “to translate into Arabic, Arabise”."
+  notes: "Form IV of ع-ر-ب, “to express” (with عَنْ) and “to parse”. Form II عَرَّبَ means “to translate into Arabic, Arabise”.",
+
+  quranExamples: []
 };

@@ -175,5 +175,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of ه-ل-ل, “to beam with joy”, from the image of the shining new moon (هِلَال)."
+  notes: "Form V of ه-ل-ل, “to beam with joy”, from the image of the shining new moon (هِلَال).",
+
+  quranExamples: []
 };

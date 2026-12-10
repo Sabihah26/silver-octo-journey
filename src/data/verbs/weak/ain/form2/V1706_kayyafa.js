@@ -174,5 +174,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form II verb made from كَيْفَ “how?”, “to adapt; to air-condition”. The machine is مُكَيِّف."
+  notes: "Form II verb made from كَيْفَ “how?”, “to adapt; to air-condition”. The machine is مُكَيِّف.",
+
+  quranExamples: []
 };

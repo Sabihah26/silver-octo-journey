@@ -177,5 +177,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of ب-ل-ل, “to make wet”. Form I بَلَّ means the same."
+  notes: "Form II of ب-ل-ل, “to make wet”. Form I بَلَّ means the same.",
+
+  quranExamples: []
 };

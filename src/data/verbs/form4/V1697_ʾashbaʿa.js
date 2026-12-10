@@ -177,5 +177,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ش-ب-ع, causative of شَبِعَ “to be full” (V258)."
+  notes: "Form IV of ش-ب-ع, causative of شَبِعَ “to be full” (V258).",
+
+  quranExamples: []
 };

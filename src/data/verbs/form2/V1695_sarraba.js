@@ -177,5 +177,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of س-ر-ب, “to leak, let out” (transitive). Form V تَسَرَّبَ “to leak out” is V1603."
+  notes: "Form II of س-ر-ب, “to leak, let out” (transitive). Form V تَسَرَّبَ “to leak out” is V1603.",
+
+  quranExamples: []
 };

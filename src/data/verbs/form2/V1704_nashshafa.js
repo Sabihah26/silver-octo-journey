@@ -176,5 +176,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of ن-ش-ف, “to dry something”. The towel is مِنْشَفَة (N877)."
+  notes: "Form II of ن-ش-ف, “to dry something”. The towel is مِنْشَفَة (N877).",
+
+  quranExamples: []
 };

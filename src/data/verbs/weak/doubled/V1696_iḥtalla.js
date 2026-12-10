@@ -178,5 +178,7 @@ export default {
   },
 
   audio: "",
-  notes: "Form VIII of ح-ل-ل, “to occupy”. Its two participles are both مُحْتَلّ; the context shows which is meant."
+  notes: "Form VIII of ح-ل-ل, “to occupy”. Its two participles are both مُحْتَلّ; the context shows which is meant.",
+
+  quranExamples: []
 };
