@@ -3,6 +3,10 @@ import { isSupabaseConfigured, supabase } from "../supabase";
 
 const PremiumContext = createContext();
 
+// True only under `npm start`. Create React App sets NODE_ENV to
+// "production" for every `npm run build`, so this is never true on the live site.
+const OWNER_LOCAL_PREVIEW = process.env.NODE_ENV === "development";
+
 // supabase-js v2 hides the function's JSON body behind a generic
 // "non-2xx status code" error; pull out the real { error } message.
 async function functionErrorMessage(error, fallback) {
@@ -174,7 +178,10 @@ export function PremiumProvider({ children }) {
         isAdmin,
         isComplimentary,
         // Paying, admin or complimentary: unlocks every word.
-        hasFullAccess: isPremium || isAdmin || isComplimentary,
+        // On the owner's own computer (npm start, development mode) every word
+        // is unlocked too. npm run build is always production mode, so the
+        // live site still locks words for visitors.
+        hasFullAccess: OWNER_LOCAL_PREVIEW || isPremium || isAdmin || isComplimentary,
         user,
         loading,
         hasStripeCustomer,

@@ -275,7 +275,7 @@ Rules:
 - Client gating is cosmetic, because all data ships in the JS bundle.
 
 ### Free tier (word gating)
-- **Who:** full access = paying, admin or complimentary. Free = signed out, or signed in without any of those. Signed-out visitors get the same free words.
+- **Who:** full access = paying, admin or complimentary. On the owner's computer under `npm start` (NODE_ENV development) every word is unlocked without signing in (`OWNER_LOCAL_PREVIEW` in `PremiumContext.jsx`); `npm run build` is always production, so the live site is unaffected. Free = signed out, or signed in without any of those. Signed-out visitors get the same free words.
 - **What's free:** the fixed ID list in `data/freeWords.js` (25 verbs spread across forms, 25 nouns, 25 adjectives and 25 adverbs across categories; the last 6 adjectives and 5 adverbs were added on 2026-11-29). The free-words banner (`FreeTierBanner`) is on the verb, noun, adjective and adverb list pages. It is fixed on purpose: adding words never changes what free users already have. Edit it by hand. `data/access.js` exposes `isFreeItem`, `freeListOf`, `FREE_LIMIT`.
 - **`useWordAccess()`** (`hooks/useWordAccess.js`): `allVerbs/allNouns/allAdjectives/allAdverbs` for **browse lists** (locked words still show, dimmed, with 🔒 via `components/WordLink.jsx`); `verbs/nouns/adjectives/adverbs` (the accessible subset) for **study, flashcard, quiz and word-of-the-day pools**; `isLocked(type, id)`.
 - **Detail routes** (`/verb/:id/*`, `/noun/:id`, `/adjectives/:id`, `/adverbs/:id`) are wrapped in `components/PremiumGate.jsx`, which shows an upgrade card for locked words. `components/FreeTierBanner.jsx` ("25 of N are free") sits on the main list pages.

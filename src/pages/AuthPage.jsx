@@ -125,6 +125,11 @@ export default function AuthPage() {
           setMessage("This email is registered but hasn't been confirmed yet. Send yourself a new confirmation link below.");
           return;
         }
+        if (error?.code === "invalid_credentials") {
+          // Accounts made with an email link have no password yet.
+          setMessage("Wrong email or password. If you've only ever signed in with an email link, you have no password yet: use the email link, or \"Forgot your password?\" to set one.");
+          return;
+        }
         if (error) throw error;
         if (mode === "signup") {
           // Supabase returns a user with no identities when the email is already registered.
