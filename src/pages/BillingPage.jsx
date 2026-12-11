@@ -1,15 +1,18 @@
 // src/pages/BillingPage.jsx
 import React, { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { usePremium } from "../context/PremiumContext";
 
 export default function BillingPage() {
-  const { isPremium, isAdmin, isComplimentary, hasFullAccess, user, loading, hasStripeCustomer, periodEnd, autoRenew, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
+  const { isPremium, isAdmin, isComplimentary, user, loading, hasStripeCustomer, periodEnd, autoRenew, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
   const periodEndText = periodEnd
     ? new Date(periodEnd).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
     : null;
   // Admin/complimentary access is granted in Supabase, not paid for.
   const grantedAccess = !isPremium && (isAdmin || isComplimentary);
+  // Not hasFullAccess: that is always true under npm start, even with no subscription.
+  const hasAccountAccess = isPremium || grantedAccess;
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [message, setMessage] = useState("");
   const [actionLoading, setActionLoading] = useState(false);
@@ -49,7 +52,7 @@ export default function BillingPage() {
 
   return (
     <div style={pageContainer}>
-      <h1 style={title}>{hasFullAccess ? "Premium Active" : "Go Premium"}</h1>
+      <h1 style={title}>{hasAccountAccess ? "Premium Active" : "Go Premium"}</h1>
       <p style={subtitle}>
         Unlock all verbs, nouns, adverbs, examples, grammar lessons, quizzes,
         flashcards, and saved words.
@@ -92,13 +95,17 @@ export default function BillingPage() {
           </button>
           </>
         ) : !user ? (
-          <button
-            style={primaryBtn}
-            disabled={loading || actionLoading}
-            onClick={() => runAction(startCheckout)}
-          >
-            Create account or sign in to upgrade
-          </button>
+          <>
+            <p style={optionNote}>
+              You need an account first, so we know whose words to unlock. After that you'll come back here to pay.
+            </p>
+            <button style={primaryBtn} disabled={loading} onClick={() => navigate("/auth?mode=signup&redirect=/billing")}>
+              Create account to upgrade
+            </button>
+            <button style={secondaryBtn} disabled={loading} onClick={() => navigate("/auth?redirect=/billing")}>
+              I already have an account
+            </button>
+          </>
         ) : (
           <>
             <button

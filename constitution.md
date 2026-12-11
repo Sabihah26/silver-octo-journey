@@ -265,7 +265,7 @@ Flow:
 1. `/auth` (`AuthPage.jsx`): Supabase email auth. Two tabs: "New here? Create account" and "Already have an account? Sign in" (default; `?mode=signup` opens Create account). The email link is a text link under Sign in; it returns to `/auth?mode=magic&redirect=…` so an expired link can be explained. Live site: https://www.arabicdictionary.online (Supabase Site URL; `localhost:3000` is an allowed redirect, `localhost:3001` is not).
 2. On sign-up, a DB trigger `handle_new_user` inserts a row in `public.profiles`.
 3. `PremiumContext` listens to `onAuthStateChange` and reads `profiles.is_premium, is_admin, is_complimentary, stripe_customer_id` (RLS: a user can select only their own row). It exposes `isPremium` (paying), `isAdmin`, `isComplimentary` and `hasFullAccess` (any of the three).
-4. `startCheckout()` → Edge Function `create-checkout-session` (JWT required) → Stripe Checkout URL → redirect.
+4. Signed-out visitors to `/billing` get "Create account to upgrade" (`/auth?mode=signup&redirect=/billing`) or "I already have an account". Then `startCheckout()` → Edge Function `create-checkout-session` (JWT required) → Stripe Checkout URL → redirect.
 5. `stripe-webhook` (signature-verified, service-role) updates `is_premium`, `subscription_status`, `subscription_period_end`, etc. Premium = status `active`, `trialing` or `past_due` (`past_due` keeps access while Stripe retries a failed renewal).
 6. `openCustomerPortal()` → `create-customer-portal` → Stripe billing portal.
 
