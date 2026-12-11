@@ -240,7 +240,7 @@ Noun categories: household, people, food, nature, school, places, abstract, tool
 | Misc | `/about`, `/contact`, `/report-error`, `/admin` (GA4 placeholders), `/dev/tests`, `/dev/inspector` (the last three are admin-only via `AdminRoute`) |
 | 404 | inline `*` route |
 
-Navbar links: Home, Verbs (`/verbs/categories`), Nouns (`/nouns/categories`), Adjectives (`/adjectives/category`), Adverbs, About, Contact, Report Error, Premium (`/billing`), Sign in/Account (`/auth`).
+Navbar links: Home, Verbs (`/verbs/categories`), Nouns (`/nouns/categories`), Adjectives (`/adjectives/category`), Adverbs, About, Contact, Report Error, Premium (`/billing`), Sign in / Create account (shows "Account" when signed in; `/auth`).
 
 **Unrouted / dead pages** (only referenced by the unused `AppRoutes.jsx` or nothing at all): AchievementsPage, ActiveParticiplePage, AdverbCategoryList, AdverbTimePlacePage, CompareVerbs, Dashboard, DictionaryPage, ExamplesPage, Flashcards{Imperative,Moods,PassivePast,PassivePresent,Present}Page, FormCharts, GrammarPage, Imperative(Negative)Page, Masdar(Patterns)Page, MasteryDashboard, MixedFlashcardsPage, MultiTopic{AITrainer,Flashcards,Quiz,Select,Study}, Passive{Participle,Past,Present}Page, PastPage, PresentPage, PresentMoodsPage, ProgressDashboardPage, QuizPage, RecommendedPage, RootAnalysisPage, RootFinder, RootPage, RootPattern(Explorer)Page, SRSQueue, SavedWordsPage, SearchResultsList/Page, StudyAllPage, StudyMode, StudyWeakPage, StudyDuePage, VerbDetailPage, VerbSummary, WeakVerbSummaryPage, WordPage.
 → Before building a "new" feature, check whether one of these already half-implements it (e.g. roots explorer, grammar pages, per-tense flashcards). Before deleting any, confirm with the user.
@@ -262,7 +262,7 @@ Navbar links: Home, Verbs (`/verbs/categories`), Nouns (`/nouns/categories`), Ad
 ## 8. Auth, Premium & billing
 
 Flow:
-1. `/auth` (`AuthPage.jsx`): Supabase email auth.
+1. `/auth` (`AuthPage.jsx`): Supabase email auth. Two tabs: "New here? Create account" and "Already have an account? Sign in" (default; `?mode=signup` opens Create account). The email link is a text link under Sign in; it returns to `/auth?mode=magic&redirect=…` so an expired link can be explained. Live site: https://www.arabicdictionary.online (Supabase Site URL; `localhost:3000` is an allowed redirect, `localhost:3001` is not).
 2. On sign-up, a DB trigger `handle_new_user` inserts a row in `public.profiles`.
 3. `PremiumContext` listens to `onAuthStateChange` and reads `profiles.is_premium, is_admin, is_complimentary, stripe_customer_id` (RLS: a user can select only their own row). It exposes `isPremium` (paying), `isAdmin`, `isComplimentary` and `hasFullAccess` (any of the three).
 4. `startCheckout()` → Edge Function `create-checkout-session` (JWT required) → Stripe Checkout URL → redirect.

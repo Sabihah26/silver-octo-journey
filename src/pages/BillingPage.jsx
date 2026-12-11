@@ -97,7 +97,7 @@ export default function BillingPage() {
             disabled={loading || actionLoading}
             onClick={() => runAction(startCheckout)}
           >
-            Sign in to Upgrade
+            Create account or sign in to upgrade
           </button>
         ) : (
           <>
