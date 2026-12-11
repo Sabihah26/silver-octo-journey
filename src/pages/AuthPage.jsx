@@ -12,10 +12,15 @@ export default function AuthPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [message, setMessage] = useState("");
+  const [messageType, setMessageType] = useState("info");
   const [submitting, setSubmitting] = useState(false);
   // Set when an account exists but its email was never confirmed (e.g. the original link was broken).
   const [needsConfirmation, setNeedsConfirmation] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
+  const showMessage = (text, type = "info") => {
+    setMessage(text);
+    setMessageType(type);
+  };
   const requestedRedirect = searchParams.get("redirect") || "/";
   let redirect = "/";
   try {
@@ -36,10 +41,11 @@ export default function AuthPage() {
     const description = params.get("error_description") || query.get("error_description");
     if (!code && !description) return;
     setNeedsConfirmation(true);
-    setMessage(
+    showMessage(
       code === "otp_expired"
         ? "That email link has expired or was already used. Enter your email and press \"Resend confirmation email\"."
-        : `${description || "That email link didn't work."} Enter your email and press "Resend confirmation email".`
+        : `${description || "That email link didn't work."} Enter your email and press "Resend confirmation email".`,
+      "error"
     );
     window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
   }, []);
@@ -55,11 +61,11 @@ export default function AuthPage() {
 
   const resendConfirmation = async () => {
     if (!email) {
-      setMessage("Enter your email address first.");
+      showMessage("Enter your email address first.", "error");
       return;
     }
     setSubmitting(true);
-    setMessage("");
+    showMessage("");
     try {
       const { error } = await supabase.auth.resend({
         type: "signup",
@@ -67,9 +73,9 @@ export default function AuthPage() {
         options: { emailRedirectTo: confirmRedirect },
       });
       if (error) throw error;
-      setMessage("A new confirmation link is on its way. Check your inbox (and spam folder).");
+      showMessage("A new confirmation link is on its way. Check your inbox (and spam folder).", "success");
     } catch (error) {
-      setMessage(error.message);
+      showMessage(error.message, "error");
     } finally {
       setSubmitting(false);
     }
@@ -77,14 +83,14 @@ export default function AuthPage() {
 
   const changeMode = (next) => {
     setMode(next);
-    setMessage("");
+    showMessage("");
     setNeedsConfirmation(false);
   };
 
   const submit = async (event) => {
     event.preventDefault();
     setSubmitting(true);
-    setMessage("");
+    showMessage("");
     setNeedsConfirmation(false);
 
     try {
@@ -93,13 +99,13 @@ export default function AuthPage() {
           redirectTo: `${window.location.origin}/auth?mode=update&redirect=${encodeURIComponent(redirect)}`,
         });
         if (error) throw error;
-        setMessage("If an account exists for that email, a password reset link is on its way.");
+        showMessage("If an account exists for that email, a password reset link is on its way.", "success");
       } else if (mode === "update") {
         const { error } = await supabase.auth.updateUser({ password });
         if (error) throw error;
         setPassword("");
         setMode("password");
-        setMessage("Your password has been updated.");
+        showMessage("Your password has been updated.", "success");
         navigate(redirect);
       } else if (mode === "magic") {
         const { error } = await supabase.auth.signInWithOtp({
@@ -109,7 +115,7 @@ export default function AuthPage() {
           },
         });
         if (error) throw error;
-        setMessage("Check your email for the sign-in link.");
+        showMessage("Check your email for the sign-in link.", "success");
       } else {
         const { data, error } = mode === "signup"
           ? await supabase.auth.signUp({
@@ -122,32 +128,32 @@ export default function AuthPage() {
           : await supabase.auth.signInWithPassword({ email, password });
         if (error?.code === "email_not_confirmed") {
           setNeedsConfirmation(true);
-          setMessage("This email is registered but hasn't been confirmed yet. Send yourself a new confirmation link below.");
+          showMessage("This email is registered but hasn't been confirmed yet. Send yourself a new confirmation link below.", "error");
           return;
         }
         if (error?.code === "invalid_credentials") {
           // Accounts made with an email link have no password yet.
-          setMessage("Wrong email or password. If you've only ever signed in with an email link, you have no password yet: use the email link, or \"Forgot your password?\" to set one.");
+          showMessage("Wrong email or password. If you've only ever signed in with an email link, you have no password yet: use the email link, or \"Forgot your password?\" to set one.", "error");
           return;
         }
         if (error) throw error;
         if (mode === "signup") {
           // Supabase returns a user with no identities when the email is already registered.
           if (data?.user && data.user.identities?.length === 0) {
-            setMessage("An account with this email already exists. Sign in or reset your password instead.");
+            showMessage("An account with this email already exists. Sign in or reset your password instead.", "error");
           } else if (data?.session) {
             navigate(redirect);
           } else {
             // Also covers emails that signed up before but never confirmed: Supabase sends a fresh link.
             setNeedsConfirmation(true);
-            setMessage("Check your email to confirm your account.");
+            showMessage("Account created. Check your email (including spam) to confirm it, then sign in with this email and password.", "success");
           }
         } else {
           navigate(redirect);
         }
       }
     } catch (error) {
-      setMessage(error.message);
+      showMessage(error.message, "error");
     } finally {
       setSubmitting(false);
     }
@@ -156,17 +162,27 @@ export default function AuthPage() {
   const signOut = async () => {
     const { error } = await supabase.auth.signOut();
     if (error) {
-      setMessage(error.message);
+      showMessage(error.message, "error");
       return;
     }
-    setMessage("Signed out.");
+    showMessage("Signed out.", "success");
   };
 
   return (
     <div style={page}>
       <div style={card}>
         <h1 style={title}>
-          {mode === "update" ? "Set a new password" : user ? "Account" : mode === "reset" ? "Reset password" : "Sign in"}
+          {mode === "update"
+            ? "Set a new password"
+            : user
+              ? "Account"
+              : mode === "reset"
+                ? "Reset password"
+                : mode === "signup"
+                  ? "Create account"
+                  : mode === "magic"
+                    ? "Sign in with email link"
+                    : "Sign in"}
         </h1>
 
         {!isSupabaseConfigured ? (
@@ -190,7 +206,7 @@ export default function AuthPage() {
           <form onSubmit={submit}>
             <label style={label}>Email</label>
             <input style={input} type="email" value={email} onChange={(event) => setEmail(event.target.value)} required autoComplete="email" />
-            <button style={primary} type="submit" disabled={submitting}>Send reset link</button>
+            <button style={primary} type="submit" disabled={submitting}>{submitting ? "Sending..." : "Send reset link"}</button>
             <button type="button" style={secondary} onClick={() => setMode("password")}>Back to sign in</button>
           </form>
         ) : user ? (
@@ -220,8 +236,18 @@ export default function AuthPage() {
               </>
             )}
 
-            <button style={primary} type="submit" disabled={!isSupabaseConfigured || submitting || loading}>
-              {mode === "magic" ? "Send sign-in link" : mode === "signup" ? "Create account" : "Sign in"}
+            <button style={primary} type="submit" disabled={!isSupabaseConfigured || submitting}>
+              {submitting
+                ? mode === "signup"
+                  ? "Creating account..."
+                  : mode === "magic"
+                    ? "Sending link..."
+                    : "Signing in..."
+                : mode === "magic"
+                  ? "Send sign-in link"
+                  : mode === "signup"
+                    ? "Create account"
+                    : "Sign in"}
             </button>
 
             {mode === "password" && (
@@ -238,7 +264,22 @@ export default function AuthPage() {
           </form>
         )}
 
-        {message && <p style={messageStyle}>{message}</p>}
+        {message && (
+          <p
+            role={messageType === "error" ? "alert" : "status"}
+            aria-live="polite"
+            style={{
+              ...messageStyle,
+              color: messageType === "error" ? "#b42318" : "#205c30",
+              background: messageType === "error" ? "#fef3f2" : "#ecfdf3",
+              border: `1px solid ${messageType === "error" ? "#fecdca" : "#abefc6"}`,
+              borderRadius: 6,
+              padding: 10,
+            }}
+          >
+            {message}
+          </p>
+        )}
       </div>
     </div>
   );
