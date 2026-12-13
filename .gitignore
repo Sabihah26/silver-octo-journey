@@ -39,3 +39,6 @@ Thumbs.db
 
 # Quran source data (downloaded locally, see scripts/quran/README.md)
 scripts/quran/data/
+
+# Built automatically before every build (scripts/seo/build-sitemap.cjs)
+public/sitemap.xml
