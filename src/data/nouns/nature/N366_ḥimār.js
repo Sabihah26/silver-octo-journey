@@ -66,6 +66,17 @@ export default {
       translation: "… (of) those who were entrusted (with) the Taurat then not they bore it, (is) like the donkey who carries books. Wretched is (the) example (of) the people who deny …",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=62&verse=5"
+    },
+    {
+      reference: "Qur'an 74:50",
+      arabic: "كَأَنَّهُمْ حُمُرٌ مُّسْتَنفِرَةٌ",
+      focusWord: "حُمُرٌ",
+      lemma: "حِمَار",
+      use: "headword",
+      morphology: "Noun, plural, nominative",
+      translation: "As if they (were) donkeys frightened,",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=74&verse=50"
     }
   ]
 };
