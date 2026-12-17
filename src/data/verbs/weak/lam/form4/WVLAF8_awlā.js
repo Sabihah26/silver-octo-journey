@@ -179,19 +179,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of وَلِيَ, a final-weak verb from و-ل-ي. It means to entrust something to someone or assign them responsibility.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 53:33",
-      arabic: "أَفَرَءَيْتَ ٱلَّذِى تَوَلَّىٰ",
-      focusWord: "تَوَلَّىٰ",
-      lemma: "أَوْلَى",
-      use: "related word",
-      morphology: "Form V perfect, third-person masculine singular, a related verb from the same root و-ل-ي",
-      translation: "Did you see the one who turned away",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=53&verse=33"
-    }
-  ]
+  notes: "Form IV of وَلِيَ, a final-weak verb from و-ل-ي. It means to entrust something to someone or assign them responsibility."
 };

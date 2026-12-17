@@ -198,6 +198,17 @@ export default {
       translation: "And said those who disbelieve, \"(Do) not listen to this Quran, and make noise therein, so that you may overcome.\"",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=41&verse=26"
+    },
+    {
+      reference: "Qur'an 88:11",
+      arabic: "لَّا تَسْمَعُ فِيهَا لَٰغِيَةً",
+      focusWord: "لَٰغِيَةً",
+      lemma: "لَغَا",
+      use: "related word",
+      morphology: "Active participle, feminine singular accusative (لَاغِيَة “idle talk”), a related word",
+      translation: "Not they will hear therein vain talk.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=88&verse=11"
     }
   ]
 };

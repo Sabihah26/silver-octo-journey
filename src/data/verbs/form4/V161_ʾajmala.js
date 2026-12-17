@@ -178,19 +178,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ج-م-ل, sound (أَجْمَلَ – يُجْمِلُ). It means to sum up or summarise. Derived words: إِجْمَالًا “overall”, إِجْمَالِيّ “total”, فِي المُجْمَلِ “on the whole”. Not to be confused with أَجْمَلُ “more beautiful”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 70:5",
-      arabic: "فَٱصْبِرْ صَبْرًا جَمِيلًا",
-      focusWord: "جَمِيلًا",
-      lemma: "أَجْمَلَ",
-      use: "related word",
-      morphology: "Adjective from the same root ج-م-ل",
-      translation: "So be patient with a beautiful patience.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=70&verse=5"
-    }
-  ]
+  notes: "Form IV of ج-م-ل, sound (أَجْمَلَ – يُجْمِلُ). It means to sum up or summarise. Derived words: إِجْمَالًا “overall”, إِجْمَالِيّ “total”, فِي المُجْمَلِ “on the whole”. Not to be confused with أَجْمَلُ “more beautiful”."
 };

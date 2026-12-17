@@ -179,19 +179,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of د-ر-ج, sound (أَدْرَجَ – يُدْرِجُ). It means to include, insert or list (فِي / ضِمْنَ). Related: إِدْرَاج “insertion”, مُدْرَج “listed”, دَرَجَة “degree”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 3:163",
-      arabic: "هُمْ دَرَجَٰتٌ عِندَ ٱللَّهِ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ",
-      focusWord: "دَرَجَٰتٌ",
-      lemma: "أَدْرَجَ",
-      use: "related word",
-      morphology: "Noun from the same root د-ر-ج",
-      translation: "They are in ranks with Allah, and Allah sees what they do.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=163"
-    }
-  ]
+  notes: "Form IV of د-ر-ج, sound (أَدْرَجَ – يُدْرِجُ). It means to include, insert or list (فِي / ضِمْنَ). Related: إِدْرَاج “insertion”, مُدْرَج “listed”, دَرَجَة “degree”."
 };

@@ -196,6 +196,17 @@ export default {
       translation: "And they sought victory and disappointed every tyrant obstinate.",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=14&verse=15"
+    },
+    {
+      reference: "Qur'an 8:19",
+      arabic: "إِن تَسْتَفْتِحُوا۟ فَقَدْ جَآءَكُمُ ٱلْفَتْحُ وَإِن تَنتَهُوا۟ فَهُوَ خَيْرٌ …",
+      focusWord: "تَسْتَفْتِحُوا۟",
+      lemma: "اِسْتَفْتَحَ",
+      use: "headword",
+      morphology: "Form X imperfect, second-person masculine plural, jussive",
+      translation: "If you ask for victory then certainly has come to you the victory. And if you desist, then it (is) good …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=8&verse=19"
     }
   ]
 };

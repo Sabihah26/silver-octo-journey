@@ -180,19 +180,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of خ-ل-ل, doubled (أَخَلَّ – يُخِلُّ; أَخْلَلْتُ). It means to breach or violate (بِـ) a promise, contract or duty, or to upset a balance or order. Related: إِخْلَال “breach”, خَلَل “defect”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 25:28",
-      arabic: "يَٰوَيْلَتَىٰ لَيْتَنِى لَمْ أَتَّخِذْ فُلَانًا خَلِيلًا",
-      focusWord: "خَلِيلًا",
-      lemma: "أَخَلَّ",
-      use: "related word",
-      morphology: "Noun from the same root خ-ل-ل",
-      translation: "Oh, woe to me! I wish I had not taken so-and-so as a close friend.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=25&verse=28"
-    }
-  ]
+  notes: "Form IV of خ-ل-ل, doubled (أَخَلَّ – يُخِلُّ; أَخْلَلْتُ). It means to breach or violate (بِـ) a promise, contract or duty, or to upset a balance or order. Related: إِخْلَال “breach”, خَلَل “defect”."
 };

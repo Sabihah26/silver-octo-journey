@@ -181,19 +181,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form II from ه-و-ي, a root weak in its last two radicals, built on هَوَاء “air”. It means to ventilate or air out. The masdar تَهْوِيَة “ventilation” is very common.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 20:81",
-      arabic: "كُلُوا۟ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْ وَلَا تَطْغَوْا۟ فِيهِ فَيَحِلَّ عَلَيْكُمْ غَضَبِى وَمَن يَحْلِلْ عَلَيْهِ غَضَبِى فَقَدْ هَوَىٰ",
-      focusWord: "هَوَىٰ",
-      lemma: "هَوَى",
-      use: "related word",
-      morphology: "Form I perfect, third-person masculine singular, a related verb from the same root ه-و-ي",
-      translation: "Eat of (the) good things which We have provided you and (do) not transgress therein, lest should descend upon you My Anger. And whoever on whom descends My Anger, indeed, he (has) perished.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=20&verse=81"
-    }
-  ]
+  notes: "Form II from ه-و-ي, a root weak in its last two radicals, built on هَوَاء “air”. It means to ventilate or air out. The masdar تَهْوِيَة “ventilation” is very common."
 };

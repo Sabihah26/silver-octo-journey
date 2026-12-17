@@ -183,19 +183,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of أ-ث-ر, hamzated (أَثَّرَ – يُؤَثِّرُ). It means to affect, influence or move someone (فِي / عَلَى). The one affected uses تَأَثَّرَ بِـ. Related: تَأْثِير “influence, effect”, مُؤَثِّر “influential; influencer”, أَثَر “trace, effect”, آثَار “antiquities”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 79:38",
-      arabic: "وَءَاثَرَ ٱلْحَيَوٰةَ ٱلدُّنْيَا",
-      focusWord: "وَءَاثَرَ",
-      lemma: "آثَرَ",
-      use: "related word",
-      morphology: "Form IV perfect, third-person masculine singular, a related verb from the same root أ-ث-ر",
-      translation: "And preferred the life (of) the world,",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=79&verse=38"
-    }
-  ]
+  notes: "Form II of أ-ث-ر, hamzated (أَثَّرَ – يُؤَثِّرُ). It means to affect, influence or move someone (فِي / عَلَى). The one affected uses تَأَثَّرَ بِـ. Related: تَأْثِير “influence, effect”, مُؤَثِّر “influential; influencer”, أَثَر “trace, effect”, آثَار “antiquities”."
 };

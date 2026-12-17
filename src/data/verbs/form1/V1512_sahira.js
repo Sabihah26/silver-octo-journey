@@ -178,19 +178,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form I of س-ه-ر, “to stay up late”. The vocabulary book's form: تَسْهَرُ “she stays up (late) at night”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 79:14",
-      arabic: "فَإِذَا هُم بِٱلسَّاهِرَةِ",
-      focusWord: "بِٱلسَّاهِرَةِ",
-      lemma: "سَهِرَ",
-      use: "related word",
-      morphology: "Noun from the same root س-ه-ر",
-      translation: "And behold! They (will be) awakened.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=79&verse=14"
-    }
-  ]
+  notes: "Form I of س-ه-ر, “to stay up late”. The vocabulary book's form: تَسْهَرُ “she stays up (late) at night”."
 };

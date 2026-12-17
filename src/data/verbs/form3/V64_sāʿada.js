@@ -185,19 +185,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form III of س-ع-د, sound (سَاعَدَ – يُسَاعِدُ). It means to help someone (direct object) with something (فِي / عَلَى). مُسَاعَدَة “help, aid” and مُسَاعِد “assistant” are very common. The same root gives سَعِيد “happy”.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 11:105",
-      arabic: "يَوْمَ يَأْتِ لَا تَكَلَّمُ نَفْسٌ إِلَّا بِإِذْنِهِۦ فَمِنْهُمْ شَقِىٌّ وَسَعِيدٌ",
-      focusWord: "وَسَعِيدٌ",
-      lemma: "سَعِيد",
-      use: "related word",
-      morphology: "Adjective سَعِيد “happy, blessed”, from the same root س-ع-د",
-      translation: "(The) Day (it) comes not will speak a soul except by His leave. Then among them (will be the) wretched, and (the) glad.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=11&verse=105"
-    }
-  ]
+  notes: "Form III of س-ع-د, sound (سَاعَدَ – يُسَاعِدُ). It means to help someone (direct object) with something (فِي / عَلَى). مُسَاعَدَة “help, aid” and مُسَاعِد “assistant” are very common. The same root gives سَعِيد “happy”."
 };

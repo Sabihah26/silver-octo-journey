@@ -182,19 +182,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form VIII of ه-م-م, “to care about, take care of, be interested in (بِـ)”. Synonym اِعْتَنَى بِـ.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 12:24",
-      arabic: "وَلَقَدْ هَمَّتْ بِهِۦ وَهَمَّ بِهَا لَوْلَآ أَن رَّءَا بُرْهَٰنَ رَبِّهِۦ كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ",
-      focusWord: "وَهَمَّ",
-      lemma: "اِهْتَمَّ",
-      use: "related word",
-      morphology: "Form I perfect, third-person masculine singular, a related verb from the same root ه-م-م",
-      translation: "And certainly she did desire him, and he would have desired her, if not that he saw the proof (of) his Lord. Thus, that We might avert from him the evil and the immorality. Indeed, he (was) of Our slaves the sincere.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=12&verse=24"
-    }
-  ]
+  notes: "Form VIII of ه-م-م, “to care about, take care of, be interested in (بِـ)”. Synonym اِعْتَنَى بِـ."
 };

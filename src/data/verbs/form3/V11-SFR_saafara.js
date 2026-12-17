@@ -182,19 +182,5 @@ export default {
   },
 
   audio: "",
-  notes: "This verb is usually intransitive; its passive forms are uncommon.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 74:34",
-      arabic: "وَٱلصُّبْحِ إِذَآ أَسْفَرَ",
-      focusWord: "أَسْفَرَ",
-      lemma: "سَافَرَ",
-      use: "related word",
-      morphology: "Form IV perfect, third-person masculine singular, a related verb from the same root س-ف-ر",
-      translation: "And the morning when it brightens,",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=74&verse=34"
-    }
-  ]
+  notes: "This verb is usually intransitive; its passive forms are uncommon."
 };

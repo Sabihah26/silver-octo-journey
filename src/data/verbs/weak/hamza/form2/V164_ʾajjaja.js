@@ -180,19 +180,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form II of أ-ج-ج, hamzated (أَجَّجَ – يُؤَجِّجُ). It means to stoke a fire, and usually to stir up or inflame anger or conflict. Related: تَأَجَّجَ “to flare up”. Opposite: أَخْمَدَ.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 56:70",
-      arabic: "لَوْ نَشَآءُ جَعَلْنَٰهُ أُجَاجًا فَلَوْلَا تَشْكُرُونَ",
-      focusWord: "أُجَاجًا",
-      lemma: "أَجَّجَ",
-      use: "related word",
-      morphology: "Noun from the same root أ-ج-ج",
-      translation: "If We willed, We could make it salty; so why are you not grateful?",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=56&verse=70"
-    }
-  ]
+  notes: "Form II of أ-ج-ج, hamzated (أَجَّجَ – يُؤَجِّجُ). It means to stoke a fire, and usually to stir up or inflame anger or conflict. Related: تَأَجَّجَ “to flare up”. Opposite: أَخْمَدَ."
 };

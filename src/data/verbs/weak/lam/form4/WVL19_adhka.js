@@ -182,19 +182,5 @@ export default {
   },
 
   audio: "",
-  notes: "",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 5:3",
-      arabic: "… وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ …",
-      focusWord: "ذَكَّيْتُمْ",
-      lemma: "أَذْكَى",
-      use: "related word",
-      morphology: "Form II perfect, second-person masculine plural, a related verb from the same root ذ-ك-و",
-      translation: "… and that which has a fatal fall, and that which is gored by horns, and that which ate (it) the wild animal except what you slaughtered, and what is sacrificed on the stone altars, and that you seek division by divining arrows - …",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=5&verse=3"
-    }
-  ]
+  notes: ""
 };

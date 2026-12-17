@@ -180,19 +180,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form I from ن-و-ي, a root weak in its last two radicals. It means to intend or plan, and in worship to make the niyya (intention). It follows the i-pattern (يَنْوِي). The masdar نِيَّة “intention” is very common.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 6:95",
-      arabic: "إِنَّ ٱللَّهَ فَالِقُ ٱلْحَبِّ وَٱلنَّوَىٰ يُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَمُخْرِجُ ٱلْمَيِّتِ مِنَ ٱلْحَىِّ ذَٰلِكُمُ ٱللَّهُ فَأَنَّىٰ تُؤْفَكُونَ",
-      focusWord: "وَٱلنَّوَىٰ",
-      lemma: "نَوًى",
-      use: "related word",
-      morphology: "Noun from the same root ن-و-ي",
-      translation: "Indeed, Allah (is the) Cleaver (of) the grain and the date-seed. He brings forth the living from the dead and brings forth the dead from the living. That (is) Allah, so how are you deluded?",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=6&verse=95"
-    }
-  ]
+  notes: "Form I from ن-و-ي, a root weak in its last two radicals. It means to intend or plan, and in worship to make the niyya (intention). It follows the i-pattern (يَنْوِي). The masdar نِيَّة “intention” is very common."
 };

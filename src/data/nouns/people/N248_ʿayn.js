@@ -66,6 +66,17 @@ export default {
       translation: "… (one) who will nurse and rear him?\" So We returned you to your mother that may be cooled her eyes and not she grieves. And you killed a man, but We saved you from the distress, …",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=20&verse=40"
+    },
+    {
+      reference: "Qur'an 26:134",
+      arabic: "وَجَنَّٰتٍ وَعُيُونٍ",
+      focusWord: "وَعُيُونٍ",
+      lemma: "عَيْن",
+      use: "headword",
+      morphology: "Noun, feminine plural genitive indefinite (عُيُون “springs”)",
+      translation: "And gardens and springs.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=26&verse=134"
     }
   ]
 };

@@ -176,19 +176,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form VIII of ف-ت-ح, “to open, inaugurate”. Form I فَتَحَ is V27. Not in the Qur'an in Form VIII.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 8:19",
-      arabic: "إِن تَسْتَفْتِحُوا۟ فَقَدْ جَآءَكُمُ ٱلْفَتْحُ وَإِن تَنتَهُوا۟ فَهُوَ خَيْرٌ …",
-      focusWord: "تَسْتَفْتِحُوا۟",
-      lemma: "اِفْتَتَحَ",
-      use: "related word",
-      morphology: "Form X imperfect jussive, second-person masculine plural, a related verb from the same root ف-ت-ح",
-      translation: "If you ask for victory then certainly has come to you the victory. And if you desist, then it (is) good …",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=8&verse=19"
-    }
-  ]
+  notes: "Form VIII of ف-ت-ح, “to open, inaugurate”. Form I فَتَحَ is V27. Not in the Qur'an in Form VIII."
 };

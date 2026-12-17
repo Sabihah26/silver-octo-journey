@@ -181,19 +181,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV from ع-د-و, final-weak. It means to infect or pass on a disease (with بِـ for the disease), and figuratively to pass on a mood or habit. The active participle مُعْدٍ “contagious” and the noun عَدْوَى “infection” are very common.",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 2:194",
-      arabic: "ٱلشَّهْرُ ٱلْحَرَامُ بِٱلشَّهْرِ ٱلْحَرَامِ وَٱلْحُرُمَٰتُ قِصَاصٌ فَمَنِ ٱعْتَدَىٰ عَلَيْكُمْ فَٱعْتَدُوا۟ عَلَيْهِ بِمِثْلِ مَا ٱعْتَدَىٰ عَلَيْكُمْ …",
-      focusWord: "ٱعْتَدَىٰ",
-      lemma: "اِعْتَدَى",
-      use: "related word",
-      morphology: "Form VIII perfect, third-person masculine singular, a related verb from the same root ع-د-و",
-      translation: "The month [the] sacred (is) for the month [the] sacred, and for all the violations (is) legal retribution. Then whoever transgressed upon you then you transgress on him in (the) same manner (as) he transgressed upon you. …",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=2&verse=194"
-    }
-  ]
+  notes: "Form IV from ع-د-و, final-weak. It means to infect or pass on a disease (with بِـ for the disease), and figuratively to pass on a mood or habit. The active participle مُعْدٍ “contagious” and the noun عَدْوَى “infection” are very common."
 };

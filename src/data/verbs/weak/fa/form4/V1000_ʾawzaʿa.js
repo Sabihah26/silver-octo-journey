@@ -189,6 +189,17 @@ export default {
       translation: "So he smiled - laughing at her speech and said, \"My Lord! Grant me (the) power that I may thank You (for) Your Favor which You have bestowed on me and on …",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=27&verse=19"
+    },
+    {
+      reference: "Qur'an 46:15",
+      arabic: "… بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةً قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ …",
+      focusWord: "أَوْزِعْنِىٓ",
+      lemma: "أَوْزَعَ",
+      use: "headword",
+      morphology: "Form IV imperative",
+      translation: "… he reaches his maturity and reaches forty year(s), he says, \"My Lord, grant me (the) power that I may be grateful (for) Your favor which You have bestowed upon me and upon …",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=46&verse=15"
     }
   ]
 };

@@ -58,6 +58,17 @@ export default {
       translation: "Those who believed and emigrated and strove in (the) way (of) Allah with their wealth and their lives (are) greater (in) rank near Allah. And those - they (are) the successful.",
       source: "Quranic Arabic Corpus",
       sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=9&verse=20"
+    },
+    {
+      reference: "Qur'an 3:163",
+      arabic: "هُمْ دَرَجَٰتٌ عِندَ ٱللَّهِ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ",
+      focusWord: "دَرَجَٰتٌ",
+      lemma: "دَرَجَة",
+      use: "headword",
+      morphology: "Noun, feminine plural nominative indefinite",
+      translation: "They are in ranks with Allah, and Allah sees what they do.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=3&verse=163"
     }
   ]
 };

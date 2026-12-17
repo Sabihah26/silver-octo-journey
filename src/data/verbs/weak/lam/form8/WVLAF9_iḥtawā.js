@@ -182,19 +182,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form VIII from ح-و-ي. The root has adjacent weak wāw and yāʾ radicals (lafīf maqrūn); the verb is commonly used with عَلَى to mean “to contain.”",
-
-  quranExamples: [
-    {
-      reference: "Qur'an 87:5",
-      arabic: "فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ",
-      focusWord: "أَحْوَىٰ",
-      lemma: "اِحْتَوَى",
-      use: "related word",
-      morphology: "Adjective from the same root ح-و-ي",
-      translation: "And then makes it stubble, dark.",
-      source: "Quranic Arabic Corpus",
-      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=87&verse=5"
-    }
-  ]
+  notes: "Form VIII from ح-و-ي. The root has adjacent weak wāw and yāʾ radicals (lafīf maqrūn); the verb is commonly used with عَلَى to mean “to contain.”"
 };
