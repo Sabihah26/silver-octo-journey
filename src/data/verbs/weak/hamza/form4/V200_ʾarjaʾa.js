@@ -178,5 +178,18 @@ export default {
   },
 
   audio: "",
-  notes: "Form IV of ر-ج-أ, hamzated (أَرْجَأَ – يُرْجِئُ). It means to postpone or defer (formal); إِرْجَاءُ التَّنْفِيذِ “stay of execution”. Everyday synonym: أَجَّلَ."
+  notes: "Form IV of ر-ج-أ, hamzated (أَرْجَأَ – يُرْجِئُ). It means to postpone or defer (formal); إِرْجَاءُ التَّنْفِيذِ “stay of execution”. Everyday synonym: أَجَّلَ. In the Qur'an it occurs without the hamza in the reading of Ḥafṣ (أَرْجَى – يُرْجِي): أَرْجِهْ وَأَخَاهُ “postpone [the matter of] him and his brother” (7:111, 26:36), تُرْجِي مَن تَشَاءُ مِنْهُنَّ “you may defer whom you will of them” (33:51), and مُرْجَوْنَ لِأَمْرِ اللَّهِ “deferred for the decree of Allah” (9:106); other readers recite these with hamza (أَرْجِئْهُ, تُرْجِئُ, مُرْجَؤُونَ).",
+  quranExamples: [
+    {
+      reference: "Qur'an 7:111",
+      arabic: "قَالُوٓا۟ أَرْجِهْ وَأَخَاهُ وَأَرْسِلْ فِى ٱلْمَدَآئِنِ حَٰشِرِينَ",
+      focusWord: "أَرْجِهْ",
+      lemma: "أَرْجَأَ",
+      use: "verb",
+      morphology: "Form IV imperative, second-person masculine singular (أَرْجَى, read without hamza by Ḥafṣ)",
+      translation: "They said, \"Postpone him and his brother, and send in the cities gatherers.",
+      source: "Quranic Arabic Corpus",
+      sourceUrl: "https://corpus.quran.com/wordbyword.jsp?chapter=7&verse=111"
+    }
+  ]
 };

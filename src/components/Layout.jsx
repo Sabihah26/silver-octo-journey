@@ -2,12 +2,14 @@
 import React from "react";
 import Navbar from "./Navbar";
 import BackToTop from "./BackToTop";
+import RouteMeta from "./RouteMeta";
 import { Outlet } from "react-router-dom";
 import { isSupabaseConfigured } from "../supabase";
 
 export default function Layout() {
   return (
     <>
+      <RouteMeta />
       <Navbar />
 
       {!isSupabaseConfigured && (

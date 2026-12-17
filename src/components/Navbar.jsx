@@ -97,7 +97,7 @@ export default function Navbar() {
           className={({ isActive }) => isActive ? "nav-btn active" : "nav-btn"}
         >
           <span className="nav-icon">👤</span>
-          <span>{user ? "Account" : "Sign in"}</span>
+          <span>{user ? "Account" : "Sign in / Create account"}</span>
         </NavLink>
 
       </div>

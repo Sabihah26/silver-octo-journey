@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /auth
+Disallow: /billing
+Disallow: /dev/
+
+Sitemap: https://www.arabicdictionary.online/sitemap.xml

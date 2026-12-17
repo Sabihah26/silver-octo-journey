@@ -82,6 +82,7 @@ serve(async (req) => {
         is_premium: premiumStatuses.has(subscription.status),
         subscription_status: subscription.status,
         subscription_period_end: periodEnd(subscription),
+        auto_renew: !subscription.cancel_at_period_end && !subscription.cancel_at,
         updated_at: new Date().toISOString(),
       })
       .eq("id", userId);
@@ -96,6 +97,11 @@ serve(async (req) => {
       const session = event.data.object as Stripe.Checkout.Session;
       const subscriptionId = idOf(session.subscription);
       const userId = session.metadata?.supabase_user_id || session.client_reference_id || null;
+      // "Pay for one year": stop the subscription renewing. Done only here, at purchase,
+      // so a customer who later turns renewal back on in the portal is not overridden.
+      if (subscriptionId && session.metadata?.auto_renew === "false") {
+        await stripe.subscriptions.update(subscriptionId, { cancel_at_period_end: true });
+      }
       if (subscriptionId) await syncSubscription(subscriptionId, userId);
     } else if (subscriptionEvents.has(event.type)) {
       const subscription = event.data.object as Stripe.Subscription;

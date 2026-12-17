@@ -5,6 +5,7 @@ import React from "react";
 import { Link, Outlet, useParams } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import { FREE_LIMIT } from "../data/access";
+import { findWord, wordBasics } from "../utils/seo";
 
 const LABELS = {
   verb: { plural: "verbs", list: "/verbs" },
@@ -21,12 +22,32 @@ export default function PremiumGate({ type }) {
   if (loading) return <p style={styles.checking}>Checking your access…</p>;
 
   const label = LABELS[type];
+  // The word itself, its meaning and root stay visible (for learners and
+  // search engines); everything else on the page is Premium.
+  const word = wordBasics(type, findWord(type, id));
   return (
     <div style={styles.page}>
       <div style={styles.card}>
+        {word?.arabic && (
+          <div style={styles.preview}>
+            <h1 style={styles.arabic} lang="ar" dir="rtl">{word.arabic}</h1>
+            <p style={styles.tr}>
+              {word.tr}{word.present ? ` – ${word.present}` : ""}
+            </p>
+            <p style={styles.meaning}>{word.english}</p>
+            <p style={styles.facts}>
+              {[word.form, word.root && <>Root <span lang="ar">{word.root}</span></>, word.plural && <>Plural <span lang="ar">{word.plural}</span></>]
+                .filter(Boolean)
+                .map((f, i) => <span key={i}>{i > 0 && " · "}{f}</span>)}
+            </p>
+          </div>
+        )}
         <div style={styles.icon}>🔒</div>
-        <h1 style={styles.title}>This word is part of Premium</h1>
+        <h2 style={styles.title}>
+          {word?.arabic ? "The full entry is part of Premium" : "This word is part of Premium"}
+        </h2>
         <p style={styles.text}>
+          {word?.arabic && "Example sentences, all forms and Qur'an examples are in Premium. "}
           The free tier includes {FREE_LIMIT} {label.plural}. Upgrade to unlock
           every {type}, with all conjugations, flashcards and quizzes.
         </p>
@@ -45,6 +66,11 @@ const styles = {
     borderRadius: 20, background: "rgba(255,255,255,0.08)",
     border: "1px solid rgba(255,255,255,0.2)", color: "white",
   },
+  preview: { paddingBottom: 18, marginBottom: 18, borderBottom: "1px solid rgba(255,255,255,0.2)" },
+  arabic: { fontSize: 44, margin: "0 0 4px", fontFamily: "'Noto Naskh Arabic', serif", fontWeight: 600 },
+  tr: { fontSize: 17, fontStyle: "italic", opacity: 0.8, margin: "0 0 8px" },
+  meaning: { fontSize: 19, margin: "0 0 8px" },
+  facts: { fontSize: 15, opacity: 0.75, margin: 0 },
   icon: { fontSize: 52, marginBottom: 8 },
   title: { fontSize: 24, margin: "0 0 10px" },
   text: { fontSize: 16, opacity: 0.85, lineHeight: 1.5, margin: "0 0 22px" },

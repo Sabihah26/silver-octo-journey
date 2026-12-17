@@ -155,7 +155,7 @@ export default {
 ```
 - `form` must be a label the engine understands (`"Form I"` … `"Form X"`). Two files use `"Form Iq (quadriliteral)"`, which `conjugate()` **cannot** handle (it logs "Invalid form" and returns empty tables).
 - `verbType` values in use: sound, hollow, defective, assimilated, hamzated, doubled, plus a few non-standard ones (`weak-initial`, `weak-medial`, `reduplicated-quadriliteral`). Prefer the six standard values.
-- `overrides` is how the data corrects the engine. **Always pass `verb.overrides` to `conjugate()`.**
+- `overrides` is how the data corrects the engine. **Always pass `verb.overrides` to `conjugate()`.** Besides the lemma keys it takes `imperative` (the verb's own 2ms spelling, e.g. أَيْقِنْ), `pastOnly: true` (لَيْسَ) and `noImperative: true` (verbs with no imperative in use, such as كَادَ – يَكَادُ and مَا زَالَ: the imperative table comes back empty and the tense page says so).
 
 ### 4.2 Adjectives: one file per adjective, auto-loaded
 - Files live in `src/data/adjectives/<category>/A<n>_<translit>.js` (e.g. `size/A1_kabīr.js`). `data/adjectives.js` gathers them with `require.context` (like `verbs.js`), keeps entries with `type: "adjective"`, and sorts them by ID. There's no registry: add a file and it appears.
@@ -175,6 +175,7 @@ export default {
 - Object shape: `id, type: "noun", arabic, transliteration, english, root, gender, singular, dual, plural, singularTr, dualTr, pluralTr, pluralType, pluralPattern, definite, definiteTr, category, topics[], notes, examples.{beginner,medium,advanced}[]{ar,en,tr}`, optional `quranExamples`.
   - `pluralType` is `broken | sound feminine | sound masculine | collective` (or `""` when there's no plural). For `broken`, `pluralPattern` is the فعل pattern (`أَفْعَال`, `مَفَاعِل`…), or `"irregular"` (مَرَايَا). `collective` means `singular` is "one item" (تُفَّاحَة) and `plural` is the collective (تُفَّاح).
   - `definite` / `definiteTr` give the word with ال (`الشَّمْس` / `ash-shams`). They're only set for one-word nouns; phrases explain this in `notes`.
+  - Optional `properNoun: true` marks a proper name (places, countries, Islamic names: مَكَّة N644, الكَعْبَة N645, اليَابَان N653 …). These have empty `dual`, `plural`, `definite` and `definiteTr`, `pluralType: "none"`; `NounPage.jsx` then shows "A proper name (اِسْمُ عَلَمٍ)" instead of the no-dual/no-plural note and hides the "With “the”" box.
   - `root`: fill it in for every noun that has an Arabic root (loan words like طَمَاطِم, دُولَاب may stay `""`). The noun page uses it for "From the same root".
   - `dual`: leave it `""` only for mass/abstract nouns (مَاء, حَلِيب, صَبْر). The page then says "No dual in normal use".
   - `notes`: a real learner note (pattern, gender quirks, common phrases, Quran sense), not a definition.
@@ -239,12 +240,18 @@ Noun categories: household, people, food, nature, school, places, abstract, tool
 | Misc | `/about`, `/contact`, `/report-error`, `/admin` (GA4 placeholders), `/dev/tests`, `/dev/inspector` (the last three are admin-only via `AdminRoute`) |
 | 404 | inline `*` route |
 
-Navbar links: Home, Verbs (`/verbs/categories`), Nouns (`/nouns/categories`), Adjectives (`/adjectives/category`), Adverbs, About, Contact, Report Error, Premium (`/billing`), Sign in/Account (`/auth`).
+Navbar links: Home, Verbs (`/verbs/categories`), Nouns (`/nouns/categories`), Adjectives (`/adjectives/category`), Adverbs, About, Contact, Report Error, Premium (`/billing`), Sign in / Create account (shows "Account" when signed in; `/auth`).
 
 **Unrouted / dead pages** (only referenced by the unused `AppRoutes.jsx` or nothing at all): AchievementsPage, ActiveParticiplePage, AdverbCategoryList, AdverbTimePlacePage, CompareVerbs, Dashboard, DictionaryPage, ExamplesPage, Flashcards{Imperative,Moods,PassivePast,PassivePresent,Present}Page, FormCharts, GrammarPage, Imperative(Negative)Page, Masdar(Patterns)Page, MasteryDashboard, MixedFlashcardsPage, MultiTopic{AITrainer,Flashcards,Quiz,Select,Study}, Passive{Participle,Past,Present}Page, PastPage, PresentPage, PresentMoodsPage, ProgressDashboardPage, QuizPage, RecommendedPage, RootAnalysisPage, RootFinder, RootPage, RootPattern(Explorer)Page, SRSQueue, SavedWordsPage, SearchResultsList/Page, StudyAllPage, StudyMode, StudyWeakPage, StudyDuePage, VerbDetailPage, VerbSummary, WeakVerbSummaryPage, WordPage.
 → Before building a "new" feature, check whether one of these already half-implements it (e.g. roots explorer, grammar pages, per-tense flashcards). Before deleting any, confirm with the user.
 
 ---
+
+### Search engines (SEO)
+- `components/RouteMeta.jsx` (in `Layout`) sets the page title, description, canonical link and `robots` tag on every route change. The rules live in `utils/seo.js`: word pages get "<Arabic> (<transliteration>) – <meaning> | Arabic <type>", list and category pages get their own titles, and personal/account pages (`/auth`, `/billing`, `/admin`, `/dev`, `/recent`, `/favourites`, `/study/settings`, `/study/mastery`) and unknown word IDs are `noindex`. Canonical links use https://www.arabicdictionary.online.
+- Locked word pages (`PremiumGate`) still show the Arabic, transliteration, meaning, root (and verb form or noun plural) above the upgrade card, so learners and Google see what the word is. Everything else stays Premium.
+- `public/sitemap.xml` is generated by `scripts/seo/build-sitemap.cjs` (`npm run sitemap`), which runs automatically as `prebuild` on every build, so new words are included with no extra step. It is gitignored. `public/robots.txt` points to it and blocks `/admin`, `/auth`, `/billing`, `/dev/`.
+- Added 2026-12-13. Next step for the owner: add the site to Google Search Console and submit the sitemap.
 
 ## 7. State & persistence
 
@@ -261,10 +268,10 @@ Navbar links: Home, Verbs (`/verbs/categories`), Nouns (`/nouns/categories`), Ad
 ## 8. Auth, Premium & billing
 
 Flow:
-1. `/auth` (`AuthPage.jsx`): Supabase email auth.
+1. `/auth` (`AuthPage.jsx`): Supabase email auth. Two tabs: "New here? Create account" and "Already have an account? Sign in" (default; `?mode=signup` opens Create account). The email link is a text link under Sign in; it returns to `/auth?mode=magic&redirect=…` so an expired link can be explained. Live site: https://www.arabicdictionary.online (Supabase Site URL; `localhost:3000` is an allowed redirect, `localhost:3001` is not).
 2. On sign-up, a DB trigger `handle_new_user` inserts a row in `public.profiles`.
 3. `PremiumContext` listens to `onAuthStateChange` and reads `profiles.is_premium, is_admin, is_complimentary, stripe_customer_id` (RLS: a user can select only their own row). It exposes `isPremium` (paying), `isAdmin`, `isComplimentary` and `hasFullAccess` (any of the three).
-4. `startCheckout()` → Edge Function `create-checkout-session` (JWT required) → Stripe Checkout URL → redirect.
+4. Signed-out visitors to `/billing` get "Create account to upgrade" (`/auth?mode=signup&redirect=/billing`) or "I already have an account". Then `startCheckout()` → Edge Function `create-checkout-session` (JWT required) → Stripe Checkout URL → redirect.
 5. `stripe-webhook` (signature-verified, service-role) updates `is_premium`, `subscription_status`, `subscription_period_end`, etc. Premium = status `active`, `trialing` or `past_due` (`past_due` keeps access while Stripe retries a failed renewal).
 6. `openCustomerPortal()` → `create-customer-portal` → Stripe billing portal.
 
@@ -274,7 +281,7 @@ Rules:
 - Client gating is cosmetic, because all data ships in the JS bundle.
 
 ### Free tier (word gating)
-- **Who:** full access = paying, admin or complimentary. Free = signed out, or signed in without any of those. Signed-out visitors get the same free words.
+- **Who:** full access = paying, admin or complimentary. On the owner's computer under `npm start` (NODE_ENV development) every word is unlocked without signing in (`OWNER_LOCAL_PREVIEW` in `PremiumContext.jsx`); `npm run build` is always production, so the live site is unaffected. Free = signed out, or signed in without any of those. Signed-out visitors get the same free words.
 - **What's free:** the fixed ID list in `data/freeWords.js` (25 verbs spread across forms, 25 nouns, 25 adjectives and 25 adverbs across categories; the last 6 adjectives and 5 adverbs were added on 2026-11-29). The free-words banner (`FreeTierBanner`) is on the verb, noun, adjective and adverb list pages. It is fixed on purpose: adding words never changes what free users already have. Edit it by hand. `data/access.js` exposes `isFreeItem`, `freeListOf`, `FREE_LIMIT`.
 - **`useWordAccess()`** (`hooks/useWordAccess.js`): `allVerbs/allNouns/allAdjectives/allAdverbs` for **browse lists** (locked words still show, dimmed, with 🔒 via `components/WordLink.jsx`); `verbs/nouns/adjectives/adverbs` (the accessible subset) for **study, flashcard, quiz and word-of-the-day pools**; `isLocked(type, id)`.
 - **Detail routes** (`/verb/:id/*`, `/noun/:id`, `/adjectives/:id`, `/adverbs/:id`) are wrapped in `components/PremiumGate.jsx`, which shows an upgrade card for locked words. `components/FreeTierBanner.jsx` ("25 of N are free") sits on the main list pages.
@@ -326,4 +333,5 @@ Rules:
 10. The README is outdated boilerplate with a repeated garbled "silver-octo-journey" heading.
 11. Stray files and folders: `check-ids.js/` (empty dir), `src/pages/src/pages/`, `src/pages/SRS Engine (Spaced Repetition)`, `src/hooks/useSRS` (empty), the PNG in `src/`.
 12. Duplicate utilities: `extractRoot.js` exists in both `utils/` and `styles/`, there are two dashboards and multiple saved-word stores.
+16. `/topics/:topic` (`TopicNounList`) crashes (blank page) because it reads a `category` param the route doesn't have. Nothing links to it (the topic tiles go to `/topics/:topic/study`). Found 2026-12-13.
 13. Uncommitted work at survey time: Supabase v2 migration, billing/auth pages, Edge Functions and migrations, and the weak-verb folder restructure. All of it is staged as modified or untracked and not yet committed.

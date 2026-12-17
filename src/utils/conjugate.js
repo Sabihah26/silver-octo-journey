@@ -805,6 +805,9 @@ if (form === "I" && overrides && overrides.form1VowelClass) {
   if (isVowelled(overrides.imperative) && imperative14 && imperative14["2ms"]) {
     imperative14 = applyImperativeSpelling(imperative14, overrides.imperative);
   }
+  // ⭐ Verbs with no imperative in use (كَادَ – يَكَادُ, مَا زَالَ): empty table,
+  // so pages say "has no imperative form" instead of showing invented forms.
+  if (overrides.noImperative) imperative14 = {};
   const negativePast14 = buildNegativePast(past14);
   const negativePresent14 = buildNegativePresent(present14);
   const future_sa14 = buildFuture(present14, "س");

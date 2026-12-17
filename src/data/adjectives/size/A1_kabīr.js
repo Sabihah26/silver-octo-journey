@@ -28,7 +28,7 @@ export default {
     }
   ],
 
-  notes: "",
+  notes: "Comparative/superlative أَكْبَر “bigger, older; biggest”, feminine كُبْرَى “the greatest; the elder (female)” (plural كُبْرَيَات): الأُخْتُ الكُبْرَى “the eldest sister”, المُدُنُ الكُبْرَى “the major cities”. اللّٰهُ أَكْبَرُ “Allah is the Greatest”. Opposite صَغِير (A2), feminine elative صُغْرَى. Qur'an: لَقَدْ رَأَىٰ مِنْ آيَاتِ رَبِّهِ الْكُبْرَىٰ “he certainly saw some of the greatest signs of his Lord” (53:18); فَإِذَا جَاءَتِ الطَّامَّةُ الْكُبْرَىٰ “then when the greatest catastrophe comes” (79:34).",
 
   quranExamples: [
     {

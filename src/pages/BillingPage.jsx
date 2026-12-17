@@ -1,12 +1,18 @@
 // src/pages/BillingPage.jsx
 import React, { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { usePremium } from "../context/PremiumContext";
 
 export default function BillingPage() {
-  const { isPremium, isAdmin, isComplimentary, hasFullAccess, user, loading, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
+  const { isPremium, isAdmin, isComplimentary, user, loading, hasStripeCustomer, periodEnd, autoRenew, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
+  const periodEndText = periodEnd
+    ? new Date(periodEnd).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
+    : null;
   // Admin/complimentary access is granted in Supabase, not paid for.
   const grantedAccess = !isPremium && (isAdmin || isComplimentary);
+  // Not hasFullAccess: that is always true under npm start, even with no subscription.
+  const hasAccountAccess = isPremium || grantedAccess;
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [message, setMessage] = useState("");
   const [actionLoading, setActionLoading] = useState(false);
@@ -46,7 +52,7 @@ export default function BillingPage() {
 
   return (
     <div style={pageContainer}>
-      <h1 style={title}>{hasFullAccess ? "Premium Active" : "Go Premium"}</h1>
+      <h1 style={title}>{hasAccountAccess ? "Premium Active" : "Go Premium"}</h1>
       <p style={subtitle}>
         Unlock all verbs, nouns, adverbs, examples, grammar lessons, quizzes,
         flashcards, and saved words.
@@ -55,7 +61,7 @@ export default function BillingPage() {
       {message && <p style={statusMessage}>{message}</p>}
 
       <div style={card}>
-        <h2 style={planTitle}>Yearly Subscription</h2>
+        <h2 style={planTitle}>Yearly Access</h2>
         <p style={price}>£75 / year</p>
 
         <ul style={featureList}>
@@ -71,6 +77,15 @@ export default function BillingPage() {
             Your account has full access ({isAdmin ? "admin" : "complimentary"}). No payment needed.
           </p>
         ) : isPremium ? (
+          <>
+          {isPremium && periodEndText && (
+            <p style={renewalNote}>
+              {autoRenew === false
+                ? <>Paid until <strong>{periodEndText}</strong>. It will not renew automatically.</>
+                : <>Renews automatically on <strong>{periodEndText}</strong>.</>}
+              {" "}You can change this under Manage Subscription.
+            </p>
+          )}
           <button
             style={primaryBtn}
             disabled={loading || actionLoading}
@@ -78,18 +93,49 @@ export default function BillingPage() {
           >
             Manage Subscription
           </button>
+          </>
+        ) : !user ? (
+          <>
+            <p style={optionNote}>
+              You need an account first, so we know whose words to unlock. After that you'll come back here to pay.
+            </p>
+            <button style={primaryBtn} disabled={loading} onClick={() => navigate("/auth?mode=signup&redirect=/billing")}>
+              Create account to upgrade
+            </button>
+            <button style={secondaryBtn} disabled={loading} onClick={() => navigate("/auth?redirect=/billing")}>
+              I already have an account
+            </button>
+          </>
         ) : (
-          <button
-            style={primaryBtn}
-            disabled={loading || actionLoading}
-            onClick={() => runAction(startCheckout)}
-          >
-            {user ? "Upgrade Now" : "Sign in to Upgrade"}
-          </button>
+          <>
+            <button
+              style={primaryBtn}
+              disabled={loading || actionLoading}
+              onClick={() => runAction(() => startCheckout({ autoRenew: true }))}
+            >
+              Subscribe – renews every year
+            </button>
+            <p style={optionNote}>£75 now, then £75 each year until you cancel.</p>
+
+            <button
+              style={secondaryBtn}
+              disabled={loading || actionLoading}
+              onClick={() => runAction(() => startCheckout({ autoRenew: false }))}
+            >
+              Pay for 1 year only
+            </button>
+            <p style={optionNote}>£75 once. Access ends after a year unless you pay again.</p>
+
+            {hasStripeCustomer && (
+              <button style={linkBtn} disabled={loading || actionLoading} onClick={() => runAction(openCustomerPortal)}>
+                View past payments and invoices
+              </button>
+            )}
+          </>
         )}
 
         <p style={smallNote}>
-          Secure payment via Stripe. Auto-renews yearly.
+          Secure payment via Stripe.
         </p>
       </div>
 
@@ -158,6 +204,38 @@ const primaryBtn = {
   color: "white",
   cursor: "pointer",
   width: "100%",
+};
+
+const secondaryBtn = {
+  ...primaryBtn,
+  marginTop: 16,
+  background: "white",
+  color: "#28a745",
+  border: "2px solid #28a745",
+};
+
+const linkBtn = {
+  display: "block",
+  margin: "14px auto 0",
+  background: "none",
+  border: "none",
+  color: "#1a6fd1",
+  textDecoration: "underline",
+  fontSize: 14,
+  cursor: "pointer",
+};
+
+const optionNote = {
+  margin: "6px 0 0",
+  fontSize: 14,
+  color: "#555",
+  textAlign: "center",
+};
+
+const renewalNote = {
+  fontSize: 15,
+  color: "#333",
+  margin: "6px 0 4px",
 };
 
 const smallNote = {

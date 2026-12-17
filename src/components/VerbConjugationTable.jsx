@@ -227,7 +227,7 @@ const PresentTense = ({ c }) => {
 
 const Imperative = ({ c }) => {
   const imp = c.tables?.imperative;
-  if (!imp) return null;
+  if (!imp || Object.keys(imp).length === 0) return null;
 
   return (
     <div style={styles.tableWrapper}>
