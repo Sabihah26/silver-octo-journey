@@ -57,6 +57,7 @@ import NounPage from "./pages/NounPage";
 import AdverbList from "./pages/AdverbList";
 import GrammarPage from "./pages/GrammarPage";
 import GrammarLessonPage from "./pages/GrammarLessonPage";
+import PhrasesPage from "./pages/PhrasesPage";
 import AdverbPage from "./pages/AdverbPage";
 
 // ⭐ VERB CATEGORY SYSTEM (NEW)
@@ -199,6 +200,8 @@ export default function App() {
             <Route path="/adverbs" element={<AdverbList />} />
             <Route path="/grammar" element={<GrammarPage />} />
             <Route path="/grammar/:slug" element={<GrammarLessonPage />} />
+            <Route path="/phrases" element={<PhrasesPage />} />
+            <Route path="/phrases/:slug" element={<PhrasesPage />} />
             <Route element={<PremiumGate type="adverb" />}><Route path="/adverbs/:id" element={<AdverbPage />} /></Route>
 
             {/* ⭐ ADVERB CATEGORY SYSTEM (NEW) */}

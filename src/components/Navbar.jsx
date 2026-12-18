@@ -65,6 +65,14 @@ export default function Navbar() {
           <span>Grammar</span>
         </NavLink>
 
+        <NavLink
+          to="/phrases"
+          className={({ isActive }) => isActive ? "nav-btn active" : "nav-btn"}
+        >
+          <span className="nav-icon">💬</span>
+          <span>Phrases</span>
+        </NavLink>
+
         {/* ⭐ ABOUT PAGE */}
         <NavLink 
           to="/about" 
