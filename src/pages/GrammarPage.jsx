@@ -2,46 +2,52 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
+import lessons from "../data/grammarLessons";
+
 export default function GrammarPage() {
-  const topics = [
-    {
-      id: 1,
-      title: "Verb Forms (الأوزان)",
-      description:
-        "Overview of Form I–X with patterns, meanings, and common usage.",
-    },
-    {
-      id: 2,
-      title: "Nominal Sentences (الجملة الاسمية)",
-      description:
-        "How to build sentences without verbs using مبتدأ and خبر.",
-    },
-    {
-      id: 3,
-      title: "Verbal Sentences (الجملة الفعلية)",
-      description:
-        "Word order, subject, object, and agreement in verbal sentences.",
-    },
-    {
-      id: 4,
-      title: "Definiteness (المعرفة والنكرة)",
-      description:
-        "Using ال, proper nouns, and context to mark definiteness.",
-    },
+  const comingSoon = [
+    "Nominal Sentences (الجملة الاسمية)",
+    "Verbal Sentences (الجملة الفعلية)",
+    "Definiteness (المعرفة والنكرة)",
   ];
 
   return (
     <div style={pageContainer}>
       <h1 style={title}>Grammar Lessons</h1>
       <p style={subtitle}>
-        Learn the core structures of Arabic step by step.
+        Short lessons on how Arabic verbs change, with tables and examples.
       </p>
 
       <div style={{ marginTop: 20 }}>
-        {topics.map((t) => (
-          <div key={t.id} style={card}>
-            <h2 style={topicTitle}>{t.title}</h2>
-            <p style={topicDesc}>{t.description}</p>
+        <Link to="/forms" style={{ textDecoration: "none", color: "inherit" }}>
+          <div style={card}>
+            <h2 style={topicTitle}>Verb Forms (الأوزان)</h2>
+            <p style={topicDesc}>Forms I–X with patterns, meanings and usage.</p>
+          </div>
+        </Link>
+        {lessons.map((l) => (
+          <Link
+            key={l.slug}
+            to={`/grammar/${l.slug}`}
+            style={{ textDecoration: "none", color: "inherit" }}
+          >
+            <div style={card}>
+              <h2 style={topicTitle}>
+                {l.title}{" "}
+                <span dir="rtl" style={{ fontSize: 18, opacity: 0.75 }}>
+                  {l.arabic}
+                </span>
+              </h2>
+              <p style={topicDesc}>
+                <strong>{l.level}</strong> · {l.summary}
+              </p>
+            </div>
+          </Link>
+        ))}
+        {comingSoon.map((t) => (
+          <div key={t} style={{ ...card, opacity: 0.55 }}>
+            <h2 style={topicTitle}>{t}</h2>
+            <p style={topicDesc}>Coming soon.</p>
           </div>
         ))}
       </div>
@@ -77,6 +83,7 @@ const card = {
   borderRadius: 8,
   background: "#f8fffa",
   border: "1px solid #d6f5dd",
+  color: "#1a1a1a",
 };
 
 const topicTitle = {
