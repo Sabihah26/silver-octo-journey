@@ -163,5 +163,5 @@ export default {
   },
 
   audio: "",
-  notes: "Form V of س-و-ل. Qur'an 2:273 quoted from memory."
+  notes: "Form V of س-و-ل."
 };
