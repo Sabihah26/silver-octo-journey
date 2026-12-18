@@ -1,9 +1,7 @@
 import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
 import Stripe from "npm:stripe@17.7.0";
 import { createClient } from "npm:@supabase/supabase-js@2.49.1";
-
-// Same rule as stripe-webhook: these statuses mean the customer already has Premium.
-const premiumStatuses = new Set(["active", "trialing", "past_due"]);
+import { premiumStatuses } from "../_shared/billing.ts";
 
 function allowedOrigin(origin: string | null) {
   const allowedOrigins = (Deno.env.get("ALLOWED_ORIGINS") || "")

@@ -37,6 +37,22 @@ async function invokeBillingFunction(name, fallback, body = {}) {
   return data.url;
 }
 
+// Ask the server to re-read this user's subscription straight from Stripe, so
+// Premium never depends on the webhook alone. Returns true when Premium.
+async function syncFromStripe() {
+  const { data: { session } } = await supabase.auth.getSession();
+  if (!session?.access_token) return false;
+  const { data, error } = await supabase.functions.invoke("sync-subscription", {
+    headers: { Authorization: `Bearer ${session.access_token}` },
+    body: {},
+  });
+  if (error) {
+    console.error("sync-subscription failed:", await functionErrorMessage(error, error.message));
+    return false;
+  }
+  return data?.premium === true;
+}
+
 export function PremiumProvider({ children }) {
   const [isPremium, setIsPremium] = useState(false);
   const [user, setUser] = useState(null);
@@ -80,6 +96,23 @@ export function PremiumProvider({ children }) {
     }
 
     const premium = data?.is_premium === true;
+
+    // A Stripe customer who shows as not Premium (webhook late or missed), or whose
+    // paid period has ended (cancellation missed): check Stripe directly, once per
+    // browser session.
+    const periodOver = premium && data?.subscription_period_end &&
+      Date.parse(data.subscription_period_end) < Date.now();
+    const syncKey = `premium-sync-${sessionUser.id}`;
+    if (
+      data?.stripe_customer_id &&
+      (!premium || periodOver) &&
+      !window.sessionStorage.getItem(syncKey)
+    ) {
+      window.sessionStorage.setItem(syncKey, "1");
+      if (await syncFromStripe()) return refreshPremium(sessionUser);
+      if (periodOver) return refreshPremium(sessionUser);
+    }
+
     setIsPremium(premium);
     setHasStripeCustomer(Boolean(data?.stripe_customer_id));
     setIsAdmin(data?.is_admin === true);
@@ -149,6 +182,13 @@ export function PremiumProvider({ children }) {
     }
   };
 
+  // Re-read Premium from Stripe now (after checkout, or "Refresh my access").
+  const syncPremium = useCallback(async () => {
+    if (!isSupabaseConfigured || !userRef.current) return false;
+    await syncFromStripe();
+    return refreshPremium();
+  }, [refreshPremium]);
+
   const openCustomerPortal = async () => {
     if (!isSupabaseConfigured) {
       throw new Error("The customer portal is unavailable because Supabase is not configured.");
@@ -190,6 +230,7 @@ export function PremiumProvider({ children }) {
         startCheckout,
         openCustomerPortal,
         refreshPremium,
+        syncPremium,
       }}
     >
       {children}

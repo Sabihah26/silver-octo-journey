@@ -274,9 +274,10 @@ Flow:
 4. Signed-out visitors to `/billing` get "Create account to upgrade" (`/auth?mode=signup&redirect=/billing`) or "I already have an account". Then `startCheckout()` → Edge Function `create-checkout-session` (JWT required) → Stripe Checkout URL → redirect.
 5. `stripe-webhook` (signature-verified, service-role) updates `is_premium`, `subscription_status`, `subscription_period_end`, etc. Premium = status `active`, `trialing` or `past_due` (`past_due` keeps access while Stripe retries a failed renewal).
 6. `openCustomerPortal()` → `create-customer-portal` → Stripe billing portal.
+7. `sync-subscription` (JWT required) re-reads the signed-in user's subscriptions straight from Stripe and writes the same fields as the webhook (shared code: `supabase/functions/_shared/billing.ts`). `PremiumContext` calls it once per browser session for a Stripe customer who shows as not Premium or whose period has ended; `/billing` calls it after checkout and from "Already paid? Refresh my access". "Pay for 1 year only" is applied there too (subscription metadata `auto_renew = "false"`, marked `one_year_applied` once done).
 
 Rules:
-- **Premium status is only written server-side** by the webhook. The client never writes `profiles`. Keep it that way.
+- **Premium status is only written server-side** by the webhook or `sync-subscription`. The client never writes `profiles`. Keep it that way.
 - `is_admin` / `is_complimentary` are set **by hand** in the Supabase Table Editor (migration `20261123000000_profile_access_flags.sql`). Stripe never touches them. Users can't write `profiles` (RLS has no update policy).
 - Client gating is cosmetic, because all data ships in the JS bundle.
 

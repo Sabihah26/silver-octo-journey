@@ -8,7 +8,7 @@ How Premium works end to end, and what is still needed to switch it on. Status a
 1. User signs in at `/auth`. The `handle_new_user` trigger creates their `public.profiles` row.
 2. On `/billing`, **Upgrade Now** calls `create-checkout-session`, which redirects to Stripe Checkout (yearly subscription). It refuses if the customer already has an active subscription, and closes any older checkout page the customer still has open, so nobody can pay twice.
 3. Stripe sends events to `stripe-webhook`, which sets `profiles.is_premium` (true while the status is `active`, `trialing` or `past_due`). It looks at all of the customer's subscriptions, so cancelling a duplicate or an ended one never removes access from a paid one.
-4. `/billing?status=success` polls `profiles` until Premium shows up.
+4. `/billing?status=success` polls `profiles` until Premium shows up, and asks Stripe directly through `sync-subscription` on the first and fifth try. The app also calls `sync-subscription` once per browser session for any Stripe customer who shows as not Premium (or whose paid period has ended), and `/billing` has an "Already paid? Refresh my access" link. So Premium does not depend on the webhook alone.
 5. **Manage Subscription** calls `create-customer-portal`, which opens the Stripe billing portal (cancel at period end, update card, invoices).
 
 ## Current state
@@ -19,7 +19,7 @@ How Premium works end to end, and what is still needed to switch it on. Status a
 | `ALLOWED_ORIGINS` | ✅ `http://localhost:3000`, `http://localhost:3001`, `https://www.arabicdictionary.online`, `https://arabicdictionary.online` (set 2026-11-29) |
 | Stripe webhook endpoint (new account) | ⬜ check it exists, with the events below |
 | Stripe customer portal (new account) | ⬜ Settings → Billing → Customer portal → activate (cancel at period end, no plan switching) |
-| Edge Functions | ⬜ redeploy `create-checkout-session` and `stripe-webhook` after the 2026-12-18 changes |
+| Edge Functions | ⬜ deploy all four (`create-checkout-session`, `create-customer-portal`, `stripe-webhook`, new `sync-subscription`) after the 2026-12-18 changes |
 | DB migrations (`profiles`, RLS, trigger, grants) | ✅ applied to remote |
 | Front end (`BillingPage`, `AuthPage`, `PremiumModal`, `PremiumContext`) | ✅ wired |
 | Auth: email + password sign-up/sign-in, email-link login, forgot/reset password | ✅ in `/auth`; email confirmation is required (`mailer_autoconfirm: false`) |
@@ -33,7 +33,7 @@ How Premium works end to end, and what is still needed to switch it on. Status a
 
 ### 1. Webhook endpoint (Stripe)
 - URL: `https://bdwpavckdqqmionygyvf.supabase.co/functions/v1/stripe-webhook`
-- Events from: your account. Payload style: snapshot. API version: the default (latest); the code handles newer versions.
+- Events from: your account. Payload style: snapshot or thin (both are handled). API version: the default (latest); the code handles newer versions.
 - Events:
   `checkout.session.completed`, `checkout.session.async_payment_succeeded`,
   `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`,
@@ -53,9 +53,9 @@ supabase secrets set --project-ref bdwpavckdqqmionygyvf STRIPE_SECRET_KEY=sk_...
 
 ### 3. Deploy functions (re-run after any function change)
 ```powershell
-supabase functions deploy create-checkout-session create-customer-portal stripe-webhook --project-ref bdwpavckdqqmionygyvf
+npx supabase functions deploy create-checkout-session create-customer-portal stripe-webhook sync-subscription --project-ref bdwpavckdqqmionygyvf
 ```
-`config.toml` already sets `verify_jwt = false` for `stripe-webhook` (Stripe can't send a Supabase JWT, so the function checks the Stripe signature instead) and `true` for the other two.
+`config.toml` already sets `verify_jwt = false` for `stripe-webhook` (Stripe can't send a Supabase JWT, so the function checks the Stripe signature instead) and `true` for the others. Shared billing rules live in `supabase/functions/_shared/billing.ts`, which is bundled into each function at deploy, so redeploy every function that imports it after changing it.
 
 ### 4. Test
 - **Prefer Stripe test mode first**: use a test `sk_test_…` key, a test-mode copy of the price, and a test webhook. Then pay with card `4242 4242 4242 4242`.

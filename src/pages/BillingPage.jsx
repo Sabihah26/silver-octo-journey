@@ -4,7 +4,7 @@ import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { usePremium } from "../context/PremiumContext";
 
 export default function BillingPage() {
-  const { isPremium, isAdmin, isComplimentary, user, loading, hasStripeCustomer, periodEnd, autoRenew, startCheckout, openCustomerPortal, refreshPremium } = usePremium();
+  const { isPremium, isAdmin, isComplimentary, user, loading, hasStripeCustomer, periodEnd, autoRenew, startCheckout, openCustomerPortal, refreshPremium, syncPremium } = usePremium();
   const periodEndText = periodEnd
     ? new Date(periodEnd).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
     : null;
@@ -23,7 +23,10 @@ export default function BillingPage() {
       let attempts = 0;
       const poll = window.setInterval(async () => {
         attempts += 1;
-        const premium = await refreshPremium();
+        // Ask Stripe directly on the first and fifth try, in case the webhook is slow.
+        const premium = attempts === 1 || attempts === 5
+          ? await syncPremium()
+          : await refreshPremium();
         if (premium) {
           setMessage("Your Premium subscription is active.");
           window.clearInterval(poll);
@@ -36,7 +39,14 @@ export default function BillingPage() {
     } else if (searchParams.get("status") === "cancelled") {
       setMessage("Checkout was cancelled. You have not been charged.");
     }
-  }, [searchParams, refreshPremium]);
+  }, [searchParams, refreshPremium, syncPremium]);
+
+  const refreshAccess = () => runAction(async () => {
+    const premium = await syncPremium();
+    setMessage(premium
+      ? "Your Premium subscription is active."
+      : "No active subscription was found for this account. If you have just paid, wait a minute and try again.");
+  });
 
   const runAction = async (action) => {
     setActionLoading(true);
@@ -127,9 +137,14 @@ export default function BillingPage() {
             <p style={optionNote}>£75 once. Access ends after a year unless you pay again.</p>
 
             {hasStripeCustomer && (
-              <button style={linkBtn} disabled={loading || actionLoading} onClick={() => runAction(openCustomerPortal)}>
-                View past payments and invoices
-              </button>
+              <>
+                <button style={linkBtn} disabled={loading || actionLoading} onClick={refreshAccess}>
+                  Already paid? Refresh my access
+                </button>
+                <button style={linkBtn} disabled={loading || actionLoading} onClick={() => runAction(openCustomerPortal)}>
+                  View past payments and invoices
+                </button>
+              </>
             )}
           </>
         )}
