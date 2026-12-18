@@ -22,6 +22,9 @@ const WORD_ROUTES = [
 ];
 
 const PAGE_TITLES = {
+  "/terms": ["Terms of Service", "The terms for using Arabic Dictionary and buying Premium."],
+  "/privacy": ["Privacy Policy", "What personal data Arabic Dictionary collects, why, and your rights."],
+  "/refunds": ["Refund Policy", "Arabic Dictionary Premium refunds and cancelling renewal."],
   "/": null, // home uses the plain site name
   "/verbs": ["Arabic verbs", "Arabic verbs by root and form, each with full conjugation tables, masdar, participles and example sentences."],
   "/verbs/categories": ["Arabic verbs by topic", "Arabic verbs grouped by topic, with conjugations and example sentences."],

@@ -281,6 +281,11 @@ Rules:
 - `is_admin` / `is_complimentary` are set **by hand** in the Supabase Table Editor (migration `20261123000000_profile_access_flags.sql`). Stripe never touches them. Users can't write `profiles` (RLS has no update policy).
 - Client gating is cosmetic, because all data ships in the JS bundle.
 
+### Legal pages and the cancellation waiver
+- `/terms`, `/privacy`, `/refunds` live in `pages/LegalPages.jsx`. Business details (trading name, the sole trader's name, postal address, email) are in `data/legal.js`, and every site page has a footer linking to them (`components/Layout.jsx`).
+- Premium is sold as non-refundable, which UK law only allows with the buyer's express consent before paying: the tick-box on `/billing`. `create-checkout-session` refuses without `waiverAccepted: true` and records the consent in Stripe metadata. Bump `TERMS_VERSION` when the Terms change in a way that matters for buyers.
+- The privacy page lists Google Analytics, Supabase, Stripe and Resend. Update it whenever a new service or kind of data is added.
+
 ### Free tier (word gating)
 - **Who:** full access = paying, admin or complimentary. On the owner's computer under `npm start` (NODE_ENV development) every word is unlocked without signing in (`OWNER_LOCAL_PREVIEW` in `PremiumContext.jsx`); `npm run build` is always production, so the live site is unaffected. Free = signed out, or signed in without any of those. Signed-out visitors get the same free words.
 - **What's free:** the fixed ID list in `data/freeWords.js` (25 verbs spread across forms, 25 nouns, 25 adjectives and 25 adverbs across categories; the last 6 adjectives and 5 adverbs were added on 2026-11-29). The free-words banner (`FreeTierBanner`) is on the verb, noun, adjective and adverb list pages. It is fixed on purpose: adding words never changes what free users already have. Edit it by hand. `data/access.js` exposes `isFreeItem`, `freeListOf`, `FREE_LIMIT`.

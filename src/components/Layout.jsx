@@ -3,7 +3,7 @@ import React from "react";
 import Navbar from "./Navbar";
 import BackToTop from "./BackToTop";
 import RouteMeta from "./RouteMeta";
-import { Outlet } from "react-router-dom";
+import { Link, Outlet } from "react-router-dom";
 import { isSupabaseConfigured } from "../supabase";
 
 export default function Layout() {
@@ -31,7 +31,29 @@ export default function Layout() {
         <Outlet />
       </main>
 
+      <footer style={footer}>
+        <Link to="/terms" style={footerLink}>Terms</Link>
+        <Link to="/privacy" style={footerLink}>Privacy</Link>
+        <Link to="/refunds" style={footerLink}>Refunds</Link>
+        <Link to="/contact" style={footerLink}>Contact</Link>
+        <Link to="/sources" style={footerLink}>Sources</Link>
+        <span style={{ opacity: 0.6 }}>© {new Date().getFullYear()} Arabic Dictionary</span>
+      </footer>
+
       <BackToTop />
     </>
   );
 }
+
+const footer = {
+  display: "flex",
+  flexWrap: "wrap",
+  justifyContent: "center",
+  gap: "8px 22px",
+  padding: "22px 16px 28px",
+  borderTop: "1px solid rgba(255,255,255,0.12)",
+  fontSize: 14,
+  color: "white",
+};
+
+const footerLink = { color: "#8cb9e5", textDecoration: "none" };

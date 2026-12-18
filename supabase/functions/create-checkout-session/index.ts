@@ -36,6 +36,19 @@ serve(async (req) => {
     const body = await req.json().catch(() => ({}));
     const autoRenew = body?.autoRenew !== false;
 
+    // Premium starts at once, so UK law lets the 14-day cancellation right be waived
+    // only with the buyer's express consent, given before paying (the tick-box on /billing).
+    if (body?.waiverAccepted !== true) {
+      throw new Error("Please tick the box to confirm Premium starts straight away before paying.");
+    }
+    const termsVersion = String(body?.termsVersion || "unknown").slice(0, 40);
+    // Saved on the checkout session and the subscription as a record of that consent.
+    const consentMetadata = {
+      cancellation_waiver: "accepted",
+      waiver_accepted_at: new Date().toISOString(),
+      terms_version: termsVersion,
+    };
+
     const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
     const supabaseAnonKey = Deno.env.get("SUPABASE_ANON_KEY")!;
     const stripeSecret = Deno.env.get("STRIPE_SECRET_KEY");
@@ -141,11 +154,20 @@ serve(async (req) => {
       success_url: new URL("/billing?status=success", origin).toString(),
       cancel_url: new URL("/billing?status=cancelled", origin).toString(),
       client_reference_id: user.id,
-      metadata: { supabase_user_id: user.id, auto_renew: String(autoRenew) },
+      metadata: { supabase_user_id: user.id, auto_renew: String(autoRenew), ...consentMetadata },
       subscription_data: {
-        metadata: { supabase_user_id: user.id, auto_renew: String(autoRenew) },
+        metadata: { supabase_user_id: user.id, auto_renew: String(autoRenew), ...consentMetadata },
       },
       allow_promotion_codes: true,
+      custom_text: {
+        submit: {
+          message: "Premium starts as soon as you pay. As you agreed, the 14-day cancellation " +
+            "right does not apply and the fee is non-refundable. " +
+            (autoRenew
+              ? "It renews every year until you cancel under Manage Subscription."
+              : "It does not renew."),
+        },
+      },
     });
 
     return new Response(JSON.stringify({ url: checkout.url }), {

@@ -63,6 +63,13 @@ npx supabase functions deploy create-checkout-session create-customer-portal str
 - Check: after Checkout, `/billing` flips to "Premium Active". `profiles.is_premium` is true. Cancelling in the portal sets `subscription_status` (Premium stays until the period ends, then a `customer.subscription.deleted` event turns it off).
 - Function logs: Supabase Dashboard → Edge Functions → logs.
 
+## Cancellation waiver and legal pages (added 2026-12-18)
+- `/terms`, `/privacy` and `/refunds` (`src/pages/LegalPages.jsx`) take the business details from `src/data/legal.js`. Fill in `ownerName` and `address` there: UK law asks a sole trader trading under a business name to show both.
+- `/billing` has a required tick-box: Premium starts at once and the buyer gives up the 14-day cancellation right, so the fee is non-refundable. `create-checkout-session` refuses without it (`waiverAccepted: true`) and saves `cancellation_waiver`, `waiver_accepted_at` and `terms_version` (from `TERMS_VERSION` in `legal.js`) on the checkout session and subscription.
+- **Deploy order:** put the website live first, then deploy `create-checkout-session`. The other way round, the old website doesn't send the tick-box answer and checkout is refused until the site updates.
+- Stripe Dashboard → Settings → Business → Public details: add the Terms (`/terms`) and Refund (`/refunds`) links. Settings → Billing → Subscriptions and emails: turn on emails about upcoming renewals.
+- If you refund a payment, also cancel that subscription in the Stripe Dashboard, as the Refund policy says Premium for a refunded payment ends.
+
 ## Access rules (added 2026-11-23)
 - **Full access:** paying (`is_premium`, set by the webhook for `active`, `trialing` and `past_due`), `is_admin`, or `is_complimentary`.
 - **Free:** everyone else, including signed-out visitors: 25 verbs, 25 nouns, all adjectives and adverbs (`src/data/freeWords.js`). Locked words show with 🔒 in lists. Opening one shows an upgrade card.

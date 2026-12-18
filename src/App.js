@@ -116,6 +116,7 @@ import VerbQuiz from "./pages/VerbQuiz";
 import AboutPage from "./pages/AboutPage";
 import SourcesPage from "./pages/SourcesPage";       // ← NEW
 import ContactPage from "./pages/ContactPage";   // ← NEW
+import { TermsPage, PrivacyPage, RefundPage } from "./pages/LegalPages";
 
 // ⭐ NEW REPORT ERROR PAGE
 import ReportErrorPage from "./pages/ReportErrorPage";   // ← ADDED
@@ -270,6 +271,9 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/sources" element={<SourcesPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/terms" element={<TermsPage />} />
+            <Route path="/privacy" element={<PrivacyPage />} />
+            <Route path="/refunds" element={<RefundPage />} />
 
             {/* ⭐ NEW REPORT ERROR ROUTE */}
             <Route path="/report-error" element={<ReportErrorPage />} />

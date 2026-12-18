@@ -16,6 +16,9 @@ export default function BillingPage() {
   const [searchParams] = useSearchParams();
   const [message, setMessage] = useState("");
   const [actionLoading, setActionLoading] = useState(false);
+  // Required before paying: Premium starts at once, so the 14-day cancellation right is waived.
+  const [waiverAccepted, setWaiverAccepted] = useState(false);
+  const payDisabled = loading || actionLoading || !waiverAccepted;
 
   useEffect(() => {
     if (searchParams.get("status") === "success") {
@@ -118,19 +121,34 @@ export default function BillingPage() {
           </>
         ) : (
           <>
+            <label style={waiverBox}>
+              <input
+                type="checkbox"
+                checked={waiverAccepted}
+                onChange={(e) => setWaiverAccepted(e.target.checked)}
+                style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0 }}
+              />
+              <span>
+                I want Premium to start straight away. I understand that I lose my 14-day right to
+                cancel once it starts, so the fee is non-refundable. I agree to the{" "}
+                <Link to="/terms" style={inlineLink}>Terms</Link> and{" "}
+                <Link to="/refunds" style={inlineLink}>Refund policy</Link>.
+              </span>
+            </label>
+
             <button
-              style={primaryBtn}
-              disabled={loading || actionLoading}
-              onClick={() => runAction(() => startCheckout({ autoRenew: true }))}
+              style={payDisabled ? { ...primaryBtn, ...disabledBtn } : primaryBtn}
+              disabled={payDisabled}
+              onClick={() => runAction(() => startCheckout({ autoRenew: true, waiverAccepted }))}
             >
               Subscribe – renews every year
             </button>
             <p style={optionNote}>£75 now, then £75 each year until you cancel.</p>
 
             <button
-              style={secondaryBtn}
-              disabled={loading || actionLoading}
-              onClick={() => runAction(() => startCheckout({ autoRenew: false }))}
+              style={payDisabled ? { ...secondaryBtn, ...disabledBtn } : secondaryBtn}
+              disabled={payDisabled}
+              onClick={() => runAction(() => startCheckout({ autoRenew: false, waiverAccepted }))}
             >
               Pay for 1 year only
             </button>
@@ -228,6 +246,25 @@ const secondaryBtn = {
   color: "#28a745",
   border: "2px solid #28a745",
 };
+
+const waiverBox = {
+  display: "flex",
+  gap: 10,
+  alignItems: "flex-start",
+  margin: "6px 0 4px",
+  padding: "12px 14px",
+  borderRadius: 8,
+  background: "#f4f8f4",
+  border: "1px solid #cfe3cf",
+  fontSize: 14,
+  lineHeight: 1.5,
+  color: "#333",
+  cursor: "pointer",
+};
+
+const inlineLink = { color: "#1a6fd1" };
+
+const disabledBtn = { opacity: 0.5, cursor: "not-allowed" };
 
 const linkBtn = {
   display: "block",

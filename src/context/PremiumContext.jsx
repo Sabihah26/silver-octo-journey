@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { isSupabaseConfigured, supabase } from "../supabase";
+import { TERMS_VERSION } from "../data/legal";
 
 const PremiumContext = createContext();
 
@@ -159,7 +160,8 @@ export function PremiumProvider({ children }) {
   }, [refreshPremium]);
 
   // autoRenew false = pay for one year only, with no automatic renewal.
-  const startCheckout = async ({ autoRenew = true } = {}) => {
+  // waiverAccepted: the buyer ticked "access starts now, I lose my 14-day right to cancel".
+  const startCheckout = async ({ autoRenew = true, waiverAccepted = false } = {}) => {
     if (!isSupabaseConfigured) {
       throw new Error("Premium checkout is unavailable because Supabase is not configured.");
     }
@@ -174,7 +176,7 @@ export function PremiumProvider({ children }) {
       const url = await invokeBillingFunction(
         "create-checkout-session",
         "Could not start Stripe checkout.",
-        { autoRenew }
+        { autoRenew, waiverAccepted, termsVersion: TERMS_VERSION }
       );
       window.location.assign(url);
     } finally {
