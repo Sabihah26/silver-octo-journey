@@ -157,7 +157,7 @@ export default {
     rich: {
       ar: "اِسْتَعْصَى القُفْلُ عَلَى المِفْتَاحِ، فَاتَّصَلْنَا بِالنَّجَّارِ لِيَفْتَحَ البَابَ.",
       en: "The lock wouldn't give to the key, so we called the carpenter to open the door.",
-      tr: "istaʿṣā al-qufl ʿalā al-miftāḥi, fa-ittaṣalnā bin-najjāri li-yaftaḥa al-bāba",
+      tr: "istaʿṣā al-quflu ʿalā al-miftāḥi, fa-ittaṣalnā bin-najjāri li-yaftaḥa al-bāba",
       audio: ""
     }
   },
