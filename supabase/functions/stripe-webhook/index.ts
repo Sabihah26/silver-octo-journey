@@ -61,6 +61,18 @@ serve(async (req) => {
     return new Response(`Webhook signature verification failed: ${message}`, { status: 400 });
   }
 
+  // "Thin" event destinations send only a reference to the object, which this code
+  // can't use. Fail loudly so the problem shows in Stripe instead of a silent 200.
+  // deno-lint-ignore no-explicit-any
+  const raw = event as any;
+  if (raw.object === "v2.core.event" || String(event.type).startsWith("v1.")) {
+    console.error(`Thin Stripe event ${event.type} received; the destination must use snapshot payloads.`);
+    return new Response(
+      "Thin events are not supported. In Stripe, create the event destination with payload style 'Snapshot'.",
+      { status: 400 },
+    );
+  }
+
   const admin = createClient(Deno.env.get("SUPABASE_URL")!, serviceRoleKey);
 
   const findUserByCustomer = async (customerId: string | null) => {
@@ -82,9 +94,9 @@ serve(async (req) => {
       fallbackUserId ||
       await findUserByCustomer(customerId);
 
+    // Throwing makes the webhook answer 500, so Stripe retries and the failure is visible.
     if (!userId) {
-      console.warn(`No Supabase user found for subscription ${eventSubscription.id}`);
-      return;
+      throw new Error(`No Supabase user found for subscription ${eventSubscription.id}`);
     }
 
     // A customer can have more than one subscription (an old ended one, or a
@@ -94,7 +106,7 @@ serve(async (req) => {
       : [];
     const subscription = currentSubscription(all.length ? all : [eventSubscription]);
 
-    const { error } = await admin
+    const { data: updated, error } = await admin
       .from("profiles")
       .update({
         stripe_customer_id: customerId,
@@ -105,8 +117,13 @@ serve(async (req) => {
         auto_renew: !subscription.cancel_at_period_end && !subscription.cancel_at,
         updated_at: new Date().toISOString(),
       })
-      .eq("id", userId);
+      .eq("id", userId)
+      .select("id");
     if (error) throw error;
+    if (!updated?.length) throw new Error(`No profile row for user ${userId}`);
+    console.log(
+      `Synced ${subscription.id} (${subscription.status}) to user ${userId}; premium=${premiumStatuses.has(subscription.status)}`,
+    );
   };
 
   try {
@@ -132,9 +149,15 @@ serve(async (req) => {
       const subscriptionId = idOf(invoice.subscription) ||
         idOf(invoice.parent?.subscription_details?.subscription);
       if (subscriptionId) await syncSubscription(subscriptionId, null);
+    } else {
+      console.log(`Ignored Stripe event ${event.type}`);
+      return new Response(JSON.stringify({ received: true, ignored: event.type }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      });
     }
 
-    return new Response(JSON.stringify({ received: true }), {
+    return new Response(JSON.stringify({ received: true, synced: event.type }), {
       status: 200,
       headers: { "Content-Type": "application/json" },
     });
