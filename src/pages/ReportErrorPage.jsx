@@ -1,6 +1,7 @@
 // src/pages/ReportErrorPage.jsx
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import { MESSAGE_LIMITS, OWNER_EMAIL, sendMessage } from "../utils/sendMessage";
 
 export default function ReportErrorPage() {
   const [form, setForm] = useState({
@@ -9,19 +10,29 @@ export default function ReportErrorPage() {
     errorLocation: "",
     description: "",
     email: "",
+    website: "", // honeypot: hidden from people, filled in by spam bots
   });
 
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
 
   const handleChange = (e) =>
     setForm({ ...form, [e.target.name]: e.target.value });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
-
-    // Later you can send this to Supabase or email
-    console.log("Error report submitted:", form);
+    if (sending) return;
+    setError("");
+    setSending(true);
+    try {
+      await sendMessage({ kind: "error_report", ...form });
+      setSubmitted(true);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -109,6 +120,7 @@ export default function ReportErrorPage() {
               value={form.itemNumber}
               onChange={handleChange}
               style={inputStyle}
+              maxLength={MESSAGE_LIMITS.itemNumber}
               required
             />
 
@@ -140,6 +152,7 @@ export default function ReportErrorPage() {
               value={form.description}
               onChange={handleChange}
               style={{ ...inputStyle, height: 120 }}
+              maxLength={MESSAGE_LIMITS.message}
               required
             />
 
@@ -149,14 +162,36 @@ export default function ReportErrorPage() {
             </label>
             <input
               name="email"
+              type="email"
               placeholder="your email"
               value={form.email}
               onChange={handleChange}
               style={inputStyle}
+              maxLength={MESSAGE_LIMITS.email}
+              autoComplete="email"
+            />
+            <input
+              name="website"
+              value={form.website}
+              onChange={handleChange}
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              style={honeypotStyle}
             />
 
-            <button type="submit" style={buttonStyle}>
-              Submit Report
+            {error && (
+              <p role="alert" style={errorStyle}>
+                {error}
+              </p>
+            )}
+
+            <button
+              type="submit"
+              style={{ ...buttonStyle, opacity: sending ? 0.6 : 1 }}
+              disabled={sending}
+            >
+              {sending ? "Sending…" : "Submit Report"}
             </button>
           </form>
         )}
@@ -178,10 +213,11 @@ export default function ReportErrorPage() {
             textAlign: "center",
             fontSize: 26,
             fontWeight: 600,
-            color: "#f59e0b",
           }}
         >
-          aarabic.dictionary@gmail.com
+          <a href={`mailto:${OWNER_EMAIL}`} style={{ color: "#f59e0b" }}>
+            {OWNER_EMAIL}
+          </a>
         </p>
 
         {/* BACK LINK */}
@@ -219,6 +255,25 @@ const inputStyle = {
   borderRadius: 10,
   border: "none",
   fontSize: 18,
+};
+
+const errorStyle = {
+  background: "rgba(239, 68, 68, 0.15)",
+  border: "1px solid #ef4444",
+  color: "#fecaca",
+  padding: "10px 14px",
+  borderRadius: 10,
+  fontSize: 18,
+  marginBottom: 10,
+};
+
+// Off-screen rather than display:none, which some bots skip.
+const honeypotStyle = {
+  position: "absolute",
+  left: "-10000px",
+  width: 1,
+  height: 1,
+  opacity: 0,
 };
 
 const buttonStyle = {

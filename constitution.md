@@ -291,7 +291,9 @@ Rules:
 
 ### Reports
 - `components/ReportIssue.jsx` inserts `{ description }` into a Supabase **`reports`** table. That table has **no migration in the repo**, so it was presumably created manually.
-- `send-report-email` emails reports via Resend. It has no JWT check and no input validation.
+- `/contact` (`ContactPage`) and `/report-error` (`ReportErrorPage`) send through `utils/sendMessage.js` → Edge Function `send-report-email`, which emails the owner via Resend (`RESEND_API_KEY`; recipient `REPORT_TO_EMAIL`, default aarabicdictionary@gmail.com; Reply-To is the sender's email) and stores a best-effort copy in `reports.description`. A form shows "Thank you" only after Resend has accepted the email; anything else shows an error, and the "email us directly" address stays on the page.
+- `send-report-email` has no JWT (visitors are anonymous). Instead it accepts only `ALLOWED_ORIGINS`, validates and length-limits every field (limits shared with `utils/sendMessage.js`), drops a hidden `website` honeypot, and rate-limits to 5 messages per IP per 10 min and 60 per hour overall via `public.message_rate_limits` (migration `20261218000000_message_rate_limits.sql`; it stores hashed IPs only). If that table is missing it logs and still sends.
+- `ReportIssue.jsx` (floating button) still inserts straight into `reports` from the browser and sends no email.
 
 ---
 
@@ -330,7 +332,7 @@ Rules:
 15. ~~`/adjectives` (`pages/AdjectiveList.jsx`) was a copy of the adverb list~~ Fixed 2026-11-29: it now lists adjectives, with search (Arabic, transliteration, English) and category filters built from the data. The category page also gained the missing "Appearance" tile.
 8. `/admin` and `/dev/*` are now admin-only in the app, but this is client-side; any data they read needs its own RLS. `ga4.js` returns placeholders.
 14. ~~`/flashcards` crashed ("Objects are not valid as a React child")~~ Fixed 2026-11-25: verb cards now use `arabic.past` / `english.simple`, and `?start=<id>` matches string IDs.
-9. The `reports` table has no migration. `send-report-email` is unauthenticated.
+9. The `reports` table has no migration (its real columns were never checked; code relies only on `id`, `description`, `created_at`). `send-report-email` is hardened (origin allowlist, validation, rate limit; see §8 Reports) but still has no JWT, by design.
 10. The README is outdated boilerplate with a repeated garbled "silver-octo-journey" heading.
 11. Stray files and folders: `check-ids.js/` (empty dir), `src/pages/src/pages/`, `src/pages/SRS Engine (Spaced Repetition)`, `src/hooks/useSRS` (empty), the PNG in `src/`.
 12. Duplicate utilities: `extractRoot.js` exists in both `utils/` and `styles/`, there are two dashboards and multiple saved-word stores.
