@@ -6,10 +6,14 @@ import { loadStudyProgress } from "../utils/studyStorage";
 import logo from "../assets/logo.png";
 import "./HomePage.css";
 import useWordAccess from "../hooks/useWordAccess";
+import { usePremium } from "../context/PremiumContext";
 
 export default function HomePage() {
   const { verbs, nouns, adverbs, adjectives } = useWordAccess();
   const navigate = useNavigate();
+  // Paid, admin or complimentary. Not hasFullAccess, which is always true under npm start.
+  const { isPremium, isAdmin, isComplimentary } = usePremium();
+  const hasAccountAccess = isPremium || isAdmin || isComplimentary;
 
   const [query, setQuery] = useState("");
   const [showSuggestions, setShowSuggestions] = useState(false);
@@ -508,7 +512,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ⭐ PREMIUM ⭐ */}
+      {/* ⭐ PREMIUM ⭐ (hidden for accounts that already have access) */}
+      {!hasAccountAccess && (
       <section
         style={{ maxWidth: 1100, margin: "0 auto", padding: "0 20px 80px" }}
       >
@@ -563,6 +568,7 @@ export default function HomePage() {
 
         </div>
       </section>
+      )}
     </div>
   );
 }
