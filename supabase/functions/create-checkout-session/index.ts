@@ -2,6 +2,9 @@ import { serve } from "https://deno.land/std@0.224.0/http/server.ts";
 import Stripe from "npm:stripe@17.7.0";
 import { createClient } from "npm:@supabase/supabase-js@2.49.1";
 
+// Same rule as stripe-webhook: these statuses mean the customer already has Premium.
+const premiumStatuses = new Set(["active", "trialing", "past_due"]);
+
 function allowedOrigin(origin: string | null) {
   const allowedOrigins = (Deno.env.get("ALLOWED_ORIGINS") || "")
     .split(",")
@@ -74,12 +77,26 @@ serve(async (req) => {
     }
 
     const stripe = new Stripe(stripeSecret);
-    let customerId = profile.stripe_customer_id;
+    let customerId: string | null = profile.stripe_customer_id;
+
+    // A saved customer can be missing or deleted in this Stripe account (for example
+    // one created under an earlier Stripe account). Then make a new one.
+    if (customerId) {
+      try {
+        const existing = await stripe.customers.retrieve(customerId);
+        if (existing.deleted) customerId = null;
+      } catch (error) {
+        if ((error as { code?: string })?.code !== "resource_missing") throw error;
+        customerId = null;
+      }
+    }
+
     if (!customerId) {
-      const customer = await stripe.customers.create({
-        email: user.email,
-        metadata: { supabase_user_id: user.id },
-      });
+      // The idempotency key stops a double click from creating two customers.
+      const customer = await stripe.customers.create(
+        { email: user.email, metadata: { supabase_user_id: user.id } },
+        { idempotencyKey: `create-customer-${user.id}-${user.email ?? ""}` },
+      );
       customerId = customer.id;
 
       const { error: updateError } = await admin
@@ -91,6 +108,32 @@ serve(async (req) => {
         })
         .eq("id", user.id);
       if (updateError) throw updateError;
+    }
+
+    // Never sell a second subscription. The webhook may not have updated the
+    // profile yet, so ask Stripe directly.
+    const subscriptions = await stripe.subscriptions.list({
+      customer: customerId,
+      status: "all",
+      limit: 20,
+    });
+    if (subscriptions.data.some((s) => premiumStatuses.has(s.status))) {
+      throw new Error(
+        "You already have an active subscription. Reload this page, or use Manage Subscription.",
+      );
+    }
+
+    // Close any checkout page this customer still has open (another tab, an
+    // earlier click), so only the newest one can take a payment.
+    const openSessions = await stripe.checkout.sessions.list({
+      customer: customerId,
+      status: "open",
+      limit: 20,
+    });
+    for (const session of openSessions.data) {
+      await stripe.checkout.sessions.expire(session.id).catch((error) => {
+        console.warn(`Could not expire checkout session ${session.id}:`, error);
+      });
     }
 
     const checkout = await stripe.checkout.sessions.create({

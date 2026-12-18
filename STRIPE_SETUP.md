@@ -1,24 +1,27 @@
 # Stripe Premium: Setup Checklist
 
-How Premium works end to end, and what is still needed to switch it on. Status as of **2026-11-22**.
+How Premium works end to end, and what is still needed to switch it on. Status as of **2026-12-18**.
+
+> **New Stripe account (2026-12-18).** The account used in November was replaced. Its price (`price_1UeYoE…`) and webhook (`we_1UeZvz…`) are no longer used. Customer IDs saved in `profiles.stripe_customer_id` from the old account are replaced automatically the next time that user starts checkout.
 
 ## Flow
 1. User signs in at `/auth`. The `handle_new_user` trigger creates their `public.profiles` row.
-2. On `/billing`, **Upgrade Now** calls `create-checkout-session`, which redirects to Stripe Checkout (subscription, £75/yr).
-3. Stripe sends events to `stripe-webhook`, which sets `profiles.is_premium` (true while the status is `active`/`trialing`).
+2. On `/billing`, **Upgrade Now** calls `create-checkout-session`, which redirects to Stripe Checkout (yearly subscription). It refuses if the customer already has an active subscription, and closes any older checkout page the customer still has open, so nobody can pay twice.
+3. Stripe sends events to `stripe-webhook`, which sets `profiles.is_premium` (true while the status is `active`, `trialing` or `past_due`). It looks at all of the customer's subscriptions, so cancelling a duplicate or an ended one never removes access from a paid one.
 4. `/billing?status=success` polls `profiles` until Premium shows up.
 5. **Manage Subscription** calls `create-customer-portal`, which opens the Stripe billing portal (cancel at period end, update card, invoices).
 
 ## Current state
 | Piece | Status |
 |---|---|
-| Stripe product "Full Access", price `price_1UeYoECzGEol4uq8F18REZXj` (£75/year, GBP, tax-inclusive, **live**) | ✅ exists |
-| Stripe customer portal config | ✅ exists (cancel at period end, no plan switching) |
-| Stripe webhook endpoint | ✅ `we_1UeZvzCzGEol4uq8FmYsmt1V` (live, API version `2026-07-29.dahlia`; the code re-fetches subscriptions with the SDK's pinned version, so this is fine) |
-| DB migrations (`profiles`, RLS, trigger, grant) | ✅ applied to remote |
-| Edge Functions deployed | ✅ `create-checkout-session`, `create-customer-portal`, `stripe-webhook` deployed 2026-11-22 |
-| Edge Function secrets | ✅ `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_ID`, `ALLOWED_ORIGINS` (`http://localhost:3000`, `http://localhost:3001`, `https://www.arabicdictionary.online`, `https://arabicdictionary.online`, set 2026-11-29) |
-| Front end (`BillingPage`, `AuthPage`, `PremiumModal`, `PremiumContext`) | ✅ wired, build passes |
+| Stripe price `price_1Uo2Ew3z6Y7UJp6tFAcYFVNl` (new account) | ✅ saved as `STRIPE_PRICE_ID` (2026-12-18) |
+| Edge Function secrets `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | ✅ updated 2026-12-18 for the new account |
+| `ALLOWED_ORIGINS` | ✅ `http://localhost:3000`, `http://localhost:3001`, `https://www.arabicdictionary.online`, `https://arabicdictionary.online` (set 2026-11-29) |
+| Stripe webhook endpoint (new account) | ⬜ check it exists, with the events below |
+| Stripe customer portal (new account) | ⬜ Settings → Billing → Customer portal → activate (cancel at period end, no plan switching) |
+| Edge Functions | ⬜ redeploy `create-checkout-session` and `stripe-webhook` after the 2026-12-18 changes |
+| DB migrations (`profiles`, RLS, trigger, grants) | ✅ applied to remote |
+| Front end (`BillingPage`, `AuthPage`, `PremiumModal`, `PremiumContext`) | ✅ wired |
 | Auth: email + password sign-up/sign-in, email-link login, forgot/reset password | ✅ in `/auth`; email confirmation is required (`mailer_autoconfirm: false`) |
 
 ## Auth settings to check (Supabase Dashboard → Authentication → URL Configuration)
@@ -30,7 +33,7 @@ How Premium works end to end, and what is still needed to switch it on. Status a
 
 ### 1. Webhook endpoint (Stripe)
 - URL: `https://bdwpavckdqqmionygyvf.supabase.co/functions/v1/stripe-webhook`
-- API version: `2025-02-24.acacia` (matches `stripe@17.7.0`; the code also handles newer versions)
+- Events from: your account. Payload style: snapshot. API version: the default (latest); the code handles newer versions.
 - Events:
   `checkout.session.completed`, `checkout.session.async_payment_succeeded`,
   `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`,
@@ -41,14 +44,14 @@ How Premium works end to end, and what is still needed to switch it on. Status a
 ### 2. Secrets (Supabase)
 `SUPABASE_URL`, `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY` are provided automatically to Edge Functions. Set the rest **yourself** in a terminal, so keys never pass through chat:
 ```powershell
-supabase secrets set --project-ref bdwpavckdqqmionygyvf STRIPE_PRICE_ID=price_1UeYoECzGEol4uq8F18REZXj ALLOWED_ORIGINS="http://localhost:3000,https://YOUR-DOMAIN"
+supabase secrets set --project-ref bdwpavckdqqmionygyvf STRIPE_PRICE_ID=price_1Uo2Ew3z6Y7UJp6tFAcYFVNl ALLOWED_ORIGINS="http://localhost:3000,https://YOUR-DOMAIN"
 ```
 ```powershell
 supabase secrets set --project-ref bdwpavckdqqmionygyvf STRIPE_SECRET_KEY=sk_... STRIPE_WEBHOOK_SECRET=whsec_...
 ```
 `ALLOWED_ORIGINS` must list every origin the app is served from (exact match, no trailing slash). Otherwise checkout fails with "This app origin is not allowed."
 
-### 3. Deploy functions (done; re-run after any function change)
+### 3. Deploy functions (re-run after any function change)
 ```powershell
 supabase functions deploy create-checkout-session create-customer-portal stripe-webhook --project-ref bdwpavckdqqmionygyvf
 ```
@@ -56,6 +59,7 @@ supabase functions deploy create-checkout-session create-customer-portal stripe-
 
 ### 4. Test
 - **Prefer Stripe test mode first**: use a test `sk_test_…` key, a test-mode copy of the price, and a test webhook. Then pay with card `4242 4242 4242 4242`.
+- **Testing on the live account without paying:** Stripe Dashboard → Product catalogue → Coupons → create a 100%-off coupon (duration: once) with a promotion code limited to 1 use. Checkout already accepts promotion codes. Afterwards, cancel that test subscription in the Dashboard.
 - Check: after Checkout, `/billing` flips to "Premium Active". `profiles.is_premium` is true. Cancelling in the portal sets `subscription_status` (Premium stays until the period ends, then a `customer.subscription.deleted` event turns it off).
 - Function logs: Supabase Dashboard → Edge Functions → logs.
 

@@ -21,6 +21,19 @@ function periodEnd(subscription: Stripe.Subscription): string | null {
   return seconds ? new Date(seconds * 1000).toISOString() : null;
 }
 
+// The subscription that decides access: one that gives Premium (latest end date
+// first), otherwise the most recently created.
+function currentSubscription(subscriptions: Stripe.Subscription[]): Stripe.Subscription {
+  const endOf = (s: Stripe.Subscription) => Date.parse(periodEnd(s) ?? "") || 0;
+  return [...subscriptions].sort((a, b) => {
+    const premiumA = premiumStatuses.has(a.status) ? 1 : 0;
+    const premiumB = premiumStatuses.has(b.status) ? 1 : 0;
+    if (premiumA !== premiumB) return premiumB - premiumA;
+    if (premiumA) return endOf(b) - endOf(a);
+    return b.created - a.created;
+  })[0];
+}
+
 function idOf(value: string | { id: string } | null | undefined): string | null {
   if (!value) return null;
   return typeof value === "string" ? value : value.id;
@@ -61,18 +74,25 @@ serve(async (req) => {
     return data?.id ?? null;
   };
 
-  // Always re-fetch the subscription so out-of-order events can't overwrite newer state.
+  // Always re-fetch from Stripe so out-of-order events can't overwrite newer state.
   const syncSubscription = async (subscriptionId: string, fallbackUserId: string | null) => {
-    const subscription = await stripe.subscriptions.retrieve(subscriptionId);
-    const customerId = idOf(subscription.customer);
-    const userId = subscription.metadata?.supabase_user_id ||
+    const eventSubscription = await stripe.subscriptions.retrieve(subscriptionId);
+    const customerId = idOf(eventSubscription.customer);
+    const userId = eventSubscription.metadata?.supabase_user_id ||
       fallbackUserId ||
       await findUserByCustomer(customerId);
 
     if (!userId) {
-      console.warn(`No Supabase user found for subscription ${subscription.id}`);
+      console.warn(`No Supabase user found for subscription ${eventSubscription.id}`);
       return;
     }
+
+    // A customer can have more than one subscription (an old ended one, or a
+    // duplicate). Premium follows the best of them, not just the one in this event.
+    const all = customerId
+      ? (await stripe.subscriptions.list({ customer: customerId, status: "all", limit: 100 })).data
+      : [];
+    const subscription = currentSubscription(all.length ? all : [eventSubscription]);
 
     const { error } = await admin
       .from("profiles")
