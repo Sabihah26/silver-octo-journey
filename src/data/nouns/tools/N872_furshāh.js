@@ -16,7 +16,7 @@ export default {
   pluralPattern: "فُعَل",
   definite: "الفُرْشَاة",
   definiteTr: "al-furshāh",
-  category: "household",
+  category: "tools",
   topics: [
     "house",
     "grooming",

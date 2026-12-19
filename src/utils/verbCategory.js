@@ -12,11 +12,29 @@ const RULES = {
   religion: /religion|worship|prayer|faith|belief|purity|guidance|revelation|creation|charity/,
   daily: /daily|home|routine|household|sleep|clothes|clothing|shopping|cleaning|everyday|living/,
   state: /feeling|emotion|character|condition|state|existence|change|description|qualit|colou?r|size|health|personality|behaviou?r|grief|hope/,
-  perception: /sense|perception|light|visibility|seeing|hearing|smell|taste|listening|appearance/,
-  worktools: /work|business|industry|building|construction|tools|farming|agriculture|technology|office|money|economy|trade|admin|management|organisation|crafts/,
   communication: /communication|speech|speaking|media|news|language|expression|gestures|reporting|information|instructions|advice|interpretation/,
   action: /food|cooking|kitchen|eating|drink|meal|action|sport|conflict|fire|crime|war|damage|competition|power|control|safety|emergenc|accident|disaster|play|leisure/,
 };
+
+// Sense verbs (sight, hearing, smell, taste, touch), listed explicitly so the
+// Perception page always holds them whatever their topic says.
+const norm = (x) =>
+  (x || "")
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, "")
+    .replace(/[أإآٱ]/g, "ا")
+    .replace(/ى/g, "ي");
+const PERCEPTION = new Set(
+  [
+    // sight
+    "رأى", "نظر", "شاهد", "لاحظ", "راقب", "حدق", "أبصر", "بصر", "تفرج", "رمق", "تأمل", "لمح", "بصر", "تراءى", "آنس", "عمي",
+    // hearing
+    "سمع", "استمع", "تنصت", "أصغى", "أنصت", "أسمع", "تسمع", "استرق", "صم", "أصم",
+    // smell & taste
+    "شم", "ذاق", "تذوق",
+    // touch & bodily sense
+    "لمس", "تلمس", "تحسس", "شعر", "أحس", "حس", "مس",
+  ].map(norm)
+);
 
 export function verbCategories(v) {
   const text = [v.superTopic, ...(v.topics || [])].join(" | ").toLowerCase();
@@ -27,6 +45,7 @@ export function verbCategories(v) {
     // example, so Religion is decided by the verb's main topic alone.
     if (re.test(key === "religion" ? main : text)) cats.add(key);
   }
+  if (PERCEPTION.has(norm(v.arabic?.past))) cats.add("perception");
   if (v.verbType && v.verbType !== "sound") cats.add("weak");
   return [...cats];
 }
