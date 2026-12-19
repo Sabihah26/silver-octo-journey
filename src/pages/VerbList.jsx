@@ -81,7 +81,7 @@ export default function VerbList() {
     <div style={styles.page}>
       {/* ⭐ NEW — dynamic title */}
       <h1 style={styles.title}>
-        {category ? `Verbs · ${category}` : "Verbs"}
+        {category ? `Verbs · ${category === "state" ? "feelings & states" : category}` : "Verbs"}
       </h1>
 
       <FreeTierBanner type="verb" />
