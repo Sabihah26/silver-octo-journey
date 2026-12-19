@@ -16,7 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الدِّرْع",
   definiteTr: "ad-dirʿ",
-  category: "abstract",
+  category: "weapons",
   topics: [
     "sport"
   ],

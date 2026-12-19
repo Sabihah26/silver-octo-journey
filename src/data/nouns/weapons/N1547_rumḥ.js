@@ -16,7 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الرُّمْح",
   definiteTr: "ar-rumḥ",
-  category: "tools",
+  category: "weapons",
   topics: [
     "sport",
     "history"

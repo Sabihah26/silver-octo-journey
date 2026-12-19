@@ -16,7 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الطَّلْقَة",
   definiteTr: "aṭ-ṭalqa",
-  category: "abstract",
+  category: "weapons",
   topics: [
     "army",
     "weapons",

@@ -16,7 +16,7 @@ export default {
   pluralPattern: "فَوَاعِيل",
   definite: "الصَّارُوخ",
   definiteTr: "aṣ-ṣārūkh",
-  category: "transport",
+  category: "weapons",
   topics: [
     "space",
     "technology",
