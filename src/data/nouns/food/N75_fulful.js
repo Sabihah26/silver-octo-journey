@@ -18,6 +18,7 @@ export default {
   definiteTr: "al-fulful",
   category: "food",
   topics: [
+    "vegetables",
     "ingredients"
   ],
   notes: "A mass noun from the four-letter root ف-ل-ف-ل. فُلْفُلٌ أَسْوَدُ “black pepper”, فُلْفُلٌ حَارٌّ “chilli”. The plural فَلَافِل is where the name of the dish falafel comes from.",

@@ -19,7 +19,7 @@ export default {
   category: "food",
   topics: [
     "food",
-    "fruit"
+    "fruits"
   ],
   notes: "Mulberries; berries in general (collective; one: تُوتَة). Phrases: تُوتٌ أَحْمَرُ / شَامِيٌّ “red/black mulberries”, تُوتٌ أَزْرَقُ “blueberries”, تُوتُ العُلَّيْقِ “raspberries”, شَجَرَةُ التُّوتِ “mulberry tree”. The silkworm feeds on mulberry leaves (see حَرِير, N1089). Strawberries are فَرَاوْلَة (N85). Not in the Qur'an.",
   examples: {

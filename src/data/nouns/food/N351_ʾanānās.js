@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-ʾanānās",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective loanword: أَنَانَاس “pineapple(s)”; one pineapple is أَنَانَاسَة or حَبَّةُ أَنَانَاسٍ. عَصِيرُ أَنَانَاسٍ “pineapple juice”, شَرَائِحُ الأَنَانَاسِ “pineapple slices”. Not in the Qur'an.",
   examples: {

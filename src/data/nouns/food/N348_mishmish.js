@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-mishmish",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: مِشْمِش “apricots”, one apricot is مِشْمِشَة. مِشْمِش مُجَفَّف “dried apricots”, مُرَبَّى المِشْمِشِ “apricot jam”. قَمَرُ الدِّينِ is a sheet of dried apricot paste, made into a drink in Ramadan. Not in the Qur'an.",
   examples: {

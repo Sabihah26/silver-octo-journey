@@ -18,7 +18,7 @@ export default {
   definiteTr: "ar-rummān",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: رُمَّان “pomegranates”, one pomegranate is رُمَّانَة. حَبُّ الرُّمَّانِ “pomegranate seeds”, عَصِيرُ رُمَّانٍ “pomegranate juice”. In the Qur'an among the fruits of Paradise: فِيهِمَا فَاكِهَةٌ وَنَخْلٌ وَرُمَّانٌ “in them are fruit, date palms and pomegranates” (55:68), and with olives (6:99, 6:141).",
   examples: {

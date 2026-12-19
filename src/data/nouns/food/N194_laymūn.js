@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-laymūn",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: لَيْمُون is “lemons”, one lemon is لَيْمُونَة. Also written لَيْمُون / لِيمُون; in the Levant a lemon is often called حَامِض. عَصِيرُ لَيْمُونٍ “lemon juice”, لَيْمُونٌ بِالنَّعْنَاعِ “lemon and mint drink”. ل is a sun letter: اللَّيْمُون al-laymūn. Not in the Qur’an.",
   examples: {

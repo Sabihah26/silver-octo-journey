@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-kummathrā",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: كُمَّثْرَى “pears”, one pear is كُمَّثْرَاة (also حَبَّةُ كُمَّثْرَى). Synonym: إِجَّاص (collective), one pear إِجَّاصَة. Not in the Qur'an.",
   examples: {

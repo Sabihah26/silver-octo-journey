@@ -18,6 +18,7 @@ export default {
   definiteTr: "ath-thūm",
   category: "food",
   topics: [
+    "vegetables",
     "ingredients"
   ],
   notes: "A collective noun: ثُوم “garlic”, ثُومَة “a bulb or clove of garlic”. Many commentators take the Quran's فُوم (2:61) to mean garlic.",

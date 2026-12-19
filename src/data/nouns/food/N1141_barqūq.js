@@ -19,7 +19,7 @@ export default {
   category: "food",
   topics: [
     "food",
-    "fruit"
+    "fruits"
   ],
   notes: "Plums (collective; one: بَرْقُوقَة). Compare خَوْخ “peach” (N95) and كُمَّثْرَى “pear” (N349). Dried plums: قَرَاصِيَا / بَرْقُوقٌ مُجَفَّفٌ “prunes”. Not in the Qur'an.",
   examples: {

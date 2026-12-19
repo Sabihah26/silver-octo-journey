@@ -19,7 +19,7 @@ export default {
   category: "food",
   topics: [
     "food",
-    "fruit"
+    "fruits"
   ],
   notes: "Guava (collective; also جُوَافَة). A tropical fruit widely grown in Egypt; عَصِيرُ الجَوَافَةِ “guava juice”. Not in the Qur'an.",
   examples: {

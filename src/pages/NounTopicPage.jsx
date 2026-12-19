@@ -7,6 +7,9 @@ const topicsByCategory = {
   food: [
     "vegetables",
     "fruits",
+    "dishes",
+    "seafood",
+    "dairy",
     "drinks",
     "ingredients",
     "meals",

@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-burtuqāl",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: بُرْتُقَال is “oranges”, one orange is بُرْتُقَالَة. The name comes from Portugal (البُرْتُغَال), which brought sweet oranges to the Mediterranean. The colour orange is بُرْتُقَالِيّ. عَصِيرُ بُرْتُقَالٍ “orange juice”. Not in the Qur’an.",
   examples: {

@@ -18,7 +18,7 @@ export default {
   definiteTr: "at-tīn",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: تِين “figs”, one fig is تِينَة. شَجَرَةُ التِّينِ “fig tree”, تِين مُجَفَّف “dried figs”. Sūrat al-Tīn (95) opens with an oath by it: وَالتِّينِ وَالزَّيْتُونِ “by the fig and the olive” (95:1).",
   examples: {
