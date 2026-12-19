@@ -6,6 +6,7 @@ import { Link, useParams } from "react-router-dom";
 import useWordAccess from "../hooks/useWordAccess";
 import WordLink from "../components/WordLink";
 import FreeTierBanner from "../components/FreeTierBanner";
+import { verbInCategory } from "../utils/verbCategory";
 
 // ⭐ WEAK VERB HELPERS ⭐
 const WEAK_LETTERS = ["و", "ي", "ا"];
@@ -52,7 +53,7 @@ export default function VerbList() {
 
   // ⭐ FIXED — correct category filtering logic
   const categoryFiltered = category
-    ? verbs.filter((v) => v.categories?.includes(category))
+    ? verbs.filter((v) => verbInCategory(v, category))
     : verbs;
 
   // ⭐ EXISTING — search filter (applied after category filter)

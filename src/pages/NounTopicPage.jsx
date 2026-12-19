@@ -16,8 +16,14 @@ const topicsByCategory = {
     "kitchen-items",
   ],
 
+  animals: [
+    "birds",
+    "insects",
+    "sea",
+    "farm",
+  ],
+
   nature: [
-    "animals",
     "plants",
     "flowers",
     "weather",

@@ -31,7 +31,6 @@ const topics = [
   { key: "rooms", label: "Rooms", emoji: "🚪" },
   { key: "appliances", label: "Appliances", emoji: "🔌" },
   { key: "cleaning", label: "Cleaning", emoji: "🧹" },
-  { key: "animals", label: "Animals", emoji: "🐾" },
   { key: "plants", label: "Plants", emoji: "🌿" },
   { key: "landscapes", label: "Landscapes", emoji: "🏞️" },
   { key: "weather", label: "Weather", emoji: "🌦️" },
