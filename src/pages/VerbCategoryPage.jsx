@@ -10,7 +10,7 @@ const categories = [
   { key: "social", label: "Social Verbs", icon: "🤝" },
   { key: "thinking", label: "Thinking Verbs", icon: "🧠" },
   { key: "education", label: "Education Verbs", icon: "📚" },
-  { key: "food", label: "Food Verbs", icon: "🍽️" },
+  { key: "religion", label: "Religion Verbs", icon: "🕌" },
   { key: "daily", label: "Daily Verbs", icon: "🗓️" },
   { key: "weak", label: "Weak Verbs", icon: "🌙" },
   { key: "state", label: "State Verbs", icon: "🏛️" },
