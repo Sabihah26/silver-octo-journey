@@ -18,7 +18,7 @@ export default {
   definiteTr: "ash-shammām",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: شَمَّام “melons (cantaloupe, musk melon)”, one melon is شَمَّامَة. The name comes from شَمَّ “to smell”, because of its strong scent. Also called البِطِّيخ الأَصْفَر “yellow melon”, as opposed to البَطِّيخ (الأَحْمَر) “watermelon”. Not in the Qur'an.",
   examples: {

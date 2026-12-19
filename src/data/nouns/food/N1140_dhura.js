@@ -18,6 +18,7 @@ export default {
   definiteTr: "adh-dhura",
   category: "food",
   topics: [
+    "vegetables",
     "food",
     "farming"
   ],

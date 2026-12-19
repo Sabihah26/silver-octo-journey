@@ -19,7 +19,7 @@ export default {
   category: "food",
   topics: [
     "food",
-    "fruit",
+    "fruits",
     "Ramadan"
   ],
   notes: "Dates, especially dried ripe dates (collective; one date: تَمْرَة). Plural تُمُور (kinds of dates). Fresh ripe dates are رُطَب; the date palm is نَخْلَة (plural نَخْل). Famous kinds: عَجْوَة (of Madinah), سُكَّرِيّ, مَجْدُول. Ḥadīth: إِذَا أَفْطَرَ أَحَدُكُمْ فَلْيُفْطِرْ عَلَى تَمْرٍ، فَإِنْ لَمْ يَجِدْ فَلْيُفْطِرْ عَلَى مَاءٍ فَإِنَّهُ طَهُورٌ “when one of you breaks his fast, let him break it with dates; if he cannot find any, then with water, for it is purifying” (Abū Dāwūd, Tirmidhī); اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ “protect yourselves from the Fire even with half a date (in charity)” (Bukhārī, Muslim); مَنْ تَصَبَّحَ كُلَّ يَوْمٍ سَبْعَ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرَّهُ فِي ذٰلِكَ اليَوْمِ سُمٌّ وَلَا سِحْرٌ (Bukhārī, Muslim). The Qur'an has رُطَب (19:25) and نَخْل, not تَمْر.",

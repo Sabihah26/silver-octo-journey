@@ -18,6 +18,7 @@ export default {
   definiteTr: "al-yaqṭīn",
   category: "food",
   topics: [
+    "vegetables",
     "food",
     "plants",
     "Qur'an"

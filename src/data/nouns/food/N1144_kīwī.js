@@ -19,7 +19,7 @@ export default {
   category: "food",
   topics: [
     "food",
-    "fruit"
+    "fruits"
   ],
   notes: "Kiwi fruit (loanword; also the kiwi bird). Indeclinable. Not in the Qur'an.",
   examples: {

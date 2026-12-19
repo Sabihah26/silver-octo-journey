@@ -18,6 +18,14 @@ const BlueFolderIcon = () => (
 
 /* ⭐ Updated topics with emojis */
 const topics = [
+  { key: "vegetables", label: "Vegetables", emoji: "🥕" },
+  { key: "fruits", label: "Fruits", emoji: "🍎" },
+  { key: "drinks", label: "Drinks", emoji: "🥤" },
+  { key: "dishes", label: "Dishes", emoji: "🍲" },
+  { key: "seafood", label: "Seafood", emoji: "🐟" },
+  { key: "dairy", label: "Dairy", emoji: "🧀" },
+  { key: "birds", label: "Birds", emoji: "🐦" },
+  { key: "insects", label: "Insects", emoji: "🐞" },
   { key: "kitchen", label: "Kitchen", emoji: "🍽️" },
   { key: "furniture", label: "Furniture", emoji: "🪑" },
   { key: "rooms", label: "Rooms", emoji: "🚪" },

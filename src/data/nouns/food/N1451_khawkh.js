@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-khawkh",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "Collective; one fruit خَوْخَة. In the Levant خَوْخ is peach (also دُرَّاق), in Egypt it is plum. MSA plum: بَرْقُوق.",
   examples: {

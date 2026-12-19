@@ -3,7 +3,7 @@ export default {
   type: "noun",
   arabic: "فَاكِهَة",
   transliteration: "fākiha",
-  english: "fruit",
+  english: "fruits",
   root: "ف-ك-ه",
   gender: "f",
   singular: "فَاكِهَة",

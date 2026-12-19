@@ -18,7 +18,7 @@ export default {
   definiteTr: "ad-durrāq",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "Peach, the word used in the Levant; one peach is دُرَّاقَة. Elsewhere the peach is خَوْخ, though in the Levant خَوْخ means “plum”.",
   examples: {

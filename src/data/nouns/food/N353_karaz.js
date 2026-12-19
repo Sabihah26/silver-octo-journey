@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-karaz",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A collective noun: كَرَز “cherries”, one cherry is كَرَزَة (also حَبَّةُ كَرَزٍ). كَعْكَةُ الكَرَزِ “cherry cake”, شَجَرَةُ الكَرَزِ “cherry tree”. The sour variety is وَشْنَة. Not in the Qur'an.",
   examples: {

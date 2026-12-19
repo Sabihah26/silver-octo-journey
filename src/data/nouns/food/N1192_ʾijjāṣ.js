@@ -19,7 +19,7 @@ export default {
   category: "food",
   topics: [
     "food",
-    "fruit"
+    "fruits"
   ],
   notes: "Collective for pears; one pear is إِجَّاصَة. In the Levant and Gulf كُمَّثْرَى is also used; in Egypt كُمِّثْرَى.",
   examples: {

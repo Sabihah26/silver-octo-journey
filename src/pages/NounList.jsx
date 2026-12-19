@@ -39,6 +39,17 @@ export default function NounList() {
           : "Nouns"}
       </h1>
 
+      {category && (
+        <div style={{ textAlign: "center", marginBottom: 16 }}>
+          <Link
+            to={topic ? `/nouns/category/${category}` : `/nouns/category/${category}/topics`}
+            style={{ color: "#93c5fd", textDecoration: "underline", fontSize: "16px" }}
+          >
+            {topic ? `← All ${category}` : "Browse by topic →"}
+          </Link>
+        </div>
+      )}
+
       <FreeTierBanner type="noun" />
 
       <input

@@ -18,7 +18,7 @@ export default {
   definiteTr: "al-mānjū",
   category: "food",
   topics: [
-    "fruit"
+    "fruits"
   ],
   notes: "A loanword that does not change for number: مَانْجُو “mango, mangoes”; one mango is حَبَّةُ مَانْجُو or ثَمَرَةُ مَانْجُو. Also spelt مَانْجَا / مَانْغُو. عَصِيرُ مَانْجُو “mango juice”. Not in the Qur'an.",
   examples: {
