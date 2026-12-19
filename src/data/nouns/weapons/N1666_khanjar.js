@@ -16,7 +16,7 @@ export default {
   pluralPattern: "",
   definite: "الخَنْجَر",
   definiteTr: "al-khanjar",
-  category: "tools",
+  category: "weapons",
   topics: [
     "clothing",
     "culture"

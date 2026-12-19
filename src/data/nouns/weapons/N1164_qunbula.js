@@ -16,7 +16,7 @@ export default {
   pluralPattern: "فَعَالِل",
   definite: "القُنْبُلَة",
   definiteTr: "al-qunbula",
-  category: "tools",
+  category: "weapons",
   topics: [
     "war",
     "weapons"

@@ -29,6 +29,7 @@ const categories = [
   { key: "school", label: "School", icon: "📚" },
   { key: "abstract", label: "Abstract", icon: "🧠" },
   { key: "tools", label: "Tools", icon: "🛠" },
+  { key: "weapons", label: "Weapons", icon: "🗡️" },
 ];
 
 export default function NounCategoryPage() {
