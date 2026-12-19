@@ -15,7 +15,6 @@ const categories = [
   { key: "weak", label: "Weak Verbs", icon: "🌙" },
   { key: "state", label: "State Verbs", icon: "🏛️" },
   { key: "perception", label: "Perception Verbs", icon: "👁️" },
-  { key: "worktools", label: "Work & Tools Verbs", icon: "🛠️" },
     { key: "communication", label: "Communication Verbs", icon: "💬" },
 ];
 

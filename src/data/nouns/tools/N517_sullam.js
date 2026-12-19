@@ -16,7 +16,7 @@ export default {
   pluralPattern: "فَعَالِل",
   definite: "السُّلَّم",
   definiteTr: "as-sullam",
-  category: "household",
+  category: "tools",
   topics: [
     "home",
     "building",
