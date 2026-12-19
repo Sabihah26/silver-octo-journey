@@ -22,6 +22,7 @@ const categories = [
   { key: "animals", label: "Animals", icon: "🐾" },
   { key: "household", label: "Household", icon: "🏠" },
   { key: "places", label: "Places", icon: "🌍" },
+  { key: "transport", label: "Transport", icon: "🚗" },
   { key: "nature", label: "Nature", icon: "🌿" },
   { key: "people", label: "People", icon: "👥" },
   { key: "work", label: "Work", icon: "💼" },
