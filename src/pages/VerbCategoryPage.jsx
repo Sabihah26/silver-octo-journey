@@ -13,7 +13,7 @@ const categories = [
   { key: "religion", label: "Religion Verbs", icon: "🕌" },
   { key: "daily", label: "Daily Verbs", icon: "🗓️" },
   { key: "weak", label: "Weak Verbs", icon: "🌙" },
-  { key: "state", label: "State Verbs", icon: "🏛️" },
+  { key: "state", label: "Feelings & States", icon: "💗" },
   { key: "perception", label: "Perception Verbs", icon: "👁️" },
     { key: "communication", label: "Communication Verbs", icon: "💬" },
 ];
